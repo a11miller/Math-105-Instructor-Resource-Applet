@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="MATH 105 Instructor Course Studio: planning and teaching aid for Math 105, 105E, and 105T instructors at Bridgewater State University.">
+<title>MATH 105 Instructor Course Studio</title>
+<link rel="stylesheet" href="./assets/css/app.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="brand"><a href="#/" class="brand-link">MATH 105 <span>Instructor Course Studio</span></a></div>
+  <nav class="primary-nav" aria-label="Primary">
+    <ul>
+      <li><a href="#/plan" data-nav="plan">Plan</a></li>
+      <li><a href="#/lessons" data-nav="lessons">Teach</a></li>
+      <li><a href="#/lab" data-nav="lab">Demonstrate</a></li>
+      <li><a href="#/tsection" data-nav="tsection">105T</a></li>
+      <li><a href="#/resources" data-nav="resources">Resources</a></li>
+      <li><a href="#/essentials" data-nav="essentials">Essentials</a></li>
+    </ul>
+  </nav>
+  <div class="header-tools">
+    <div class="mode-switch" role="group" aria-label="Display mode">
+      <button type="button" data-mode="instructor" aria-pressed="true">Instructor</button>
+      <button type="button" data-mode="projector" aria-pressed="false">Projector</button>
+      <button type="button" data-mode="student" aria-pressed="false">Student</button>
+    </div>
+    <form class="search" role="search" id="search-form">
+      <label for="search-input" class="visually-hidden">Search lessons, outcomes, tools, and resources</label>
+      <input id="search-input" type="search" placeholder="Search" autocomplete="off">
+    </form>
+  </div>
+</header>
+<nav class="breadcrumbs" aria-label="Breadcrumb" id="breadcrumbs"></nav>
+<main id="main" tabindex="-1">
+  <noscript><p class="notice">This app needs JavaScript. All of its content is public; restricted course files are in the instructor Blackboard page.</p></noscript>
+  <p class="loading">Loading…</p>
+</main>
+<div id="live" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+<footer class="site-footer">
+  <p><a href="#/about">About, accessibility, and privacy</a> · <a href="#/about/data">Data on this device</a> · <span id="version"></span></p>
+  <p class="public-note">This site is public. Restricted course files (keys, quizzes, exams) are only in the instructor Blackboard page.</p>
+</footer>
+<script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
