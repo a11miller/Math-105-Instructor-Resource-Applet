@@ -1,0 +1,539 @@
+{
+ "id": "GF-04",
+ "proto": 1,
+ "representative": "Linear versus exponential growth",
+ "title": "Exponential growth; linear vs exponential",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-E1",
+  "GF-E2",
+  "GF-E3"
+ ],
+ "reviewOutcomes": [
+  "GF-L1",
+  "GF-L2"
+ ],
+ "bigIdea": "Linear growth adds the same amount each step; exponential growth multiplies by the same factor each step. A constant percent change produces exponential growth, which can start slower than linear growth but eventually passes it.",
+ "whyItMatters": "Population, prices, tuition, and savings change by percents, not fixed amounts. Telling the two patterns apart lets students judge claims like \"it only grows 3% a year\" and choose the right model for a decision (course objectives OBJ-1 and OBJ-3).",
+ "prerequisites": [
+  "Linear models from GF-01: recursive P_t = P_(t−1) + d and explicit P_t = P_0 + d·t",
+  "Converting a percent to a decimal (3% = 0.03) and finding a percent of a number",
+  "Using the exponent key on a calculator, with the base in parentheses",
+  "Reading values from a table and a graph"
+ ],
+ "prereqLessons": [
+  "GF-01",
+  "GF-02"
+ ],
+ "materials": [
+  {
+   "resource": "gf-010",
+   "use": "Guided practice during Explore or as the handout"
+  },
+  {
+   "resource": "gf-013",
+   "use": "Practice problems (in class or homework)"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet reference"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: exponential growth section"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Growth Models chapter"
+  }
+ ],
+ "technology": "Growth Explorer presets \"two-towns\" and \"classify-tables\"; scientific or graphing calculator.",
+ "terms": [
+  "growth rate r",
+  "growth multiplier (1 + r)",
+  "recursive form",
+  "explicit form",
+  "constant difference",
+  "constant ratio"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"Exponential growth is always faster.\"",
+   "why": "Students picture the steep end of the curve.",
+   "response": "Compare year 1: Town A gains 800 people, Town B only 600 (20,600 total). Exponential growth starts slower here and passes linear growth in year 20."
+  },
+  {
+   "error": "Using the percent as the multiplier: P_t = 20,000(0.03)^t.",
+   "why": "\"Grows by 3%\" is heard as \"times 3%\".",
+   "response": "Ask what happens in year 2: 20,000(0.03)^2 = 18 people. A town cannot shrink to 18 people by growing. The multiplier is 1 + r = 1.03."
+  },
+  {
+   "error": "Entering 3 for r instead of 0.03.",
+   "why": "Percent-to-decimal conversion is skipped.",
+   "response": "Have students say \"3 percent means 3 per hundred, 0.03\" and check that year 1 is about 3% more than year 0."
+  },
+  {
+   "error": "Checking differences instead of ratios to test for exponential growth.",
+   "why": "Linear tests are familiar from GF-01.",
+   "response": "Put the \"change\" and \"ratio\" columns side by side: one is constant for linear data, the other for exponential data."
+  },
+  {
+   "error": "Calculator order of operations: computing (20,000·1.03)^t.",
+   "why": "Typing (20000×1.03)^2, or reading the formula strictly left to right.",
+   "response": "Show that (20,000·1.03)^2 = 424,360,000, far too large. The exponent applies only to the multiplier: 20,000 × (1.03^t)."
+  }
+ ],
+ "facilitation": [
+  "What stays the same from one year to the next in Town A? In Town B?",
+  "Town B grows 3% a year. 3% of what? Why does that amount change each year?",
+  "Which town is larger after 1 year? After 30 years? What changed?",
+  "Looking only at a table, how can you tell whether growth is linear or exponential?",
+  "Why is multiplying by 1.03 twenty times the same as multiplying by 1.03^20?",
+  "If someone says a price \"grows linearly at 3% a year,\" what is wrong with that sentence?",
+  "What would a negative growth rate, such as r = −0.15, mean for a car's value?"
+ ],
+ "demo": {
+  "tool": "Growth Explorer",
+  "presets": [
+   {
+    "id": "two-towns",
+    "title": "Two towns: +800 per year vs +3% per year",
+    "inputs": {
+     "P0": 20000,
+     "d": 800,
+     "r": 0.03,
+     "steps": 30
+    },
+    "explore": "Move the year slider from 0 to 30; turn on the change and ratio columns.",
+    "explain": "Shows P_t = 20,000 + 800t and P_t = 20,000(1.03)^t with each substitution, and the recursive steps for years 1–3. Populations are rounded to the nearest person.",
+    "interpret": "\"During which year does Town B first have more people than Town A?\" (Year 20; the curves cross at about t = 19.53.)",
+    "evaluate": "Predict which town is larger at t = 10 and at t = 25 before revealing. (t = 10: A 28,000, B 26,878; t = 25: B is larger.)"
+   },
+   {
+    "id": "classify-tables",
+    "title": "Linear or exponential?",
+    "inputs": {
+     "tables": [
+      [
+       50,
+       60,
+       72,
+       86.4
+      ],
+      [
+       50,
+       60,
+       70,
+       80
+      ]
+     ]
+    },
+    "explore": "Show two tables with the same first two values.",
+    "explain": "Computes differences and ratios for each table.",
+    "interpret": "Which table has a constant ratio? What is r?",
+    "evaluate": "Predict the next value in each table, then reveal."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Town A",
+    "instructor": "Project: \"Town A has 20,000 people and gains 800 each year.\" Ask for the recursive and explicit forms and the population after 5 years.",
+    "students": "Write P_t = P_(t−1) + 800 and P_t = 20,000 + 800t; find P_5 = 24,000.",
+    "slide": "Town A: 20,000 people, +800 per year. Write both forms. Find P_5."
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "A town that grows by a percent",
+    "instructor": "Introduce Town B: 20,000 people, growing 3% per year. Work year 1 and year 2 aloud: 3% of 20,000 is 600; 3% of 20,600 is 618. Name the multiplier 1.03.",
+    "students": "Compute year 1 (20,600) and year 2 (21,218); explain why the gain grew from 600 to 618.",
+    "prompts": [
+     "3% of what?",
+     "Why is the second gain bigger than the first?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Table race",
+    "instructor": "Pairs extend both towns to year 5 with change and ratio columns. Then open Growth Explorer \"two-towns\" and run to year 30.",
+    "students": "Complete the table (Town B year 5 = 23,185); notice constant differences for A and constant ratios for B; predict when B passes A.",
+    "demo": "two-towns"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Explicit form and how to tell the models apart",
+    "instructor": "Derive P_t = P_0(1 + r)^t from repeated multiplication. Post the comparison: linear adds d, exponential multiplies by (1 + r); straight line vs curve; constant difference vs constant ratio.",
+    "students": "Copy the comparison chart; use the explicit form to find Town B in year 10 (26,878) and compare with Town A (28,000).",
+    "prompts": [
+     "Why is 1.03 multiplied 10 times the same as 1.03^10?"
+    ]
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Classify and model",
+    "instructor": "Show two short tables from the \"classify-tables\" preset, then assign two problems from gf-013.",
+    "students": "Classify each table, find d or r, and write the explicit form.",
+    "demo": "classify-tables"
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket; preview that next class solves exponential models for time.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Town A",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Write both forms; find P_5 = 24,000."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "A town that grows by a percent",
+    "instructor": "Introduce Town B and work years 1 and 2 aloud; name the multiplier 1.03. Ask students to predict which town wins in the long run and record the class vote.",
+    "students": "Compute 20,600 and 21,218; vote on a prediction."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Table race and demo",
+    "instructor": "Pairs build the 5-year table with change and ratio columns; then run Growth Explorer \"two-towns\" to year 30 in Projector layout.",
+    "students": "Complete the table (year 3 = 21,855, year 4 = 22,510, year 5 = 23,185); check the class prediction.",
+    "demo": "two-towns"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Explicit form; telling models apart",
+    "instructor": "Derive P_t = P_0(1 + r)^t; post the comparison chart; show the graph shapes; address the \"0.03 vs 1.03\" error with the year-2 example.",
+    "students": "Use the explicit form for year 20: A = 36,000, B = 36,122. Explain the 0.03 vs 1.03 error in one sentence."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Stations",
+    "instructor": "Three stations: (1) classify tables, (2) a decay model: a $24,000 car loses 15% of its value each year, (3) gf-013 problems. Circulate with the facilitation prompts.",
+    "students": "Station 2: write P_t = 24,000(0.85)^t and find the value after 3 years ($14,739.00). Rotate every 6–7 minutes.",
+    "demo": "classify-tables"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "When does B pass A?",
+    "instructor": "Use the Interpret tab: B passes A during year 20 (crossing near t = 19.53). Ask what this means for a town planning schools.",
+    "students": "Compare year 19 (A 35,200, B 35,070) with year 20 (A 36,000, B 36,122) and explain."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Town B has 20,000 people and grows 3% per year. What is its population after 3 years?",
+   "answer": "About 21,855 people (20,000 × 1.03^3, rounded to the nearest person)."
+  },
+  {
+   "prompt": "Is this table linear or exponential: 50, 60, 72, 86.4? Find the rate.",
+   "answer": "Exponential: each ratio is 1.20 (for example 86.4 ÷ 72 = 1.20), so r = 0.20, or 20%."
+  },
+  {
+   "prompt": "In P_t = 5,000(1.07)^t, what do 5,000 and 1.07 mean?",
+   "answer": "5,000 is the starting amount P_0; 1.07 is the multiplier, so the amount grows 7% each step."
+  },
+  {
+   "prompt": "Write the recursive form for Town B.",
+   "answer": "P_t = 1.03·P_(t−1), with P_0 = 20,000."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Table 1: 2,500; 2,650; 2,800; 2,950. Table 2: 2,500; 2,650; 2,809; 2,977.54. Which table is linear and which is exponential? How can you tell?",
+   "answer": "Table 1 is linear (adds 150 each step). Table 2 is exponential (multiplies by 1.06 each step)."
+  },
+  {
+   "prompt": "Write the explicit formula for each table.",
+   "answer": "Table 1: P_t = 2,500 + 150t. Table 2: P_t = 2,500(1.06)^t."
+  },
+  {
+   "prompt": "Find each value at t = 10. Which is larger?",
+   "answer": "Table 1: 4,000. Table 2: 4,477.12. The exponential model is larger."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Two quick items: write the explicit linear form for \"starts at 300, adds 25 each week\"; convert 4.5% to a decimal and to a multiplier."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Show three worked solutions for Town B in year 2, each with one error: (a) 20,000(0.03)^2 = 18; (b) (20,000·1.03)^2 = 424,360,000; (c) 20,000(1 + 3)^2. Students find, explain, and fix each error; the correct value is 21,218."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: a streaming service has 45,000 subscribers and grows 4% per month; write both forms. Students then do: a club has 120 members and grows 10% per year; write both forms and find year 3."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-013",
+   "note": "Exponential Growth Practice Problems"
+  },
+  {
+   "resource": "gf-010",
+   "note": "Guided worksheet, remaining items"
+  }
+ ],
+ "accessibility": [
+  "Growth Explorer graphs have a \"Show as table\" view; the two towns are marked with different point shapes and labels, not only color.",
+  "Read formulas aloud in words (\"twenty thousand times one point zero three to the t\").",
+  "The comparison chart is a two-column table, not a diagram, so screen readers read it in order.",
+  "Handwritten notes gf-033 (image-only) are not used; pt-001 is the accessible equivalent."
+ ],
+ "note105T": "Students often use 0.03 instead of 1.03 as the multiplier; use the error-analysis set in the T-hour extension.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-E1": "Understand exponential growth in recursive, explicit, and visual form.",
+  "GF-E2": "Differentiate between linear and exponential growth.",
+  "GF-E3": "Model exponential growth applications using a recursive or explicit formula.",
+  "GF-L1": "Understand linear growth in recursive, explicit, and visual form.",
+  "GF-L2": "Model linear growth applications using a recursive or explicit growth formula."
+ },
+ "resources": [
+  "gf-010",
+  "gf-013",
+  "gf-029",
+  "pt-001",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 25
+ },
+ "mathChecks": [
+  {
+   "id": "GF04-A5",
+   "quantity": "Town A after 5 years",
+   "value": "24,000",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 800 five times",
+   "passed": true
+  },
+  {
+   "id": "GF04-B1",
+   "quantity": "Town B after 1 year",
+   "value": "20,600",
+   "computedBy": "P_0(1.03)^1",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B2",
+   "quantity": "Town B after 2 years",
+   "value": "21,218",
+   "computedBy": "P_0(1.03)^2",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B3",
+   "quantity": "Town B after 3 years",
+   "value": "21,855",
+   "computedBy": "P_0(1.03)^3",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B4",
+   "quantity": "Town B after 4 years",
+   "value": "22,510",
+   "computedBy": "P_0(1.03)^4",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B5",
+   "quantity": "Town B after 5 years",
+   "value": "23,185",
+   "computedBy": "P_0(1.03)^5",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-A10",
+   "quantity": "Town A after 10 years",
+   "value": "28,000",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B10",
+   "quantity": "Town B after 10 years",
+   "value": "26,878",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-A20",
+   "quantity": "Town A after 20 years",
+   "value": "36,000",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B20",
+   "quantity": "Town B after 20 years",
+   "value": "36,122",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-A30",
+   "quantity": "Town A after 30 years",
+   "value": "44,000",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B30",
+   "quantity": "Town B after 30 years",
+   "value": "48,545",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-B19",
+   "quantity": "Town B after 19 years",
+   "value": "35,070",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-A19",
+   "quantity": "Town A after 19 years",
+   "value": "35,200",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-YR",
+   "quantity": "First whole year Town B is larger",
+   "value": "20",
+   "computedBy": "scan t = 1, 2, … until B > A",
+   "checkedBy": "Newton root of B(t) − A(t), rounded up",
+   "passed": true
+  },
+  {
+   "id": "GF04-CR",
+   "quantity": "Crossing time (years)",
+   "value": "19.53",
+   "computedBy": "bisection on B(t) − A(t)",
+   "checkedBy": "Newton's method",
+   "passed": true
+  },
+  {
+   "id": "GF04-R1",
+   "quantity": "Ratio in table 50, 60, 72, 86.4",
+   "value": "1.20",
+   "computedBy": "60/50",
+   "checkedBy": "72/60 and 86.4/72",
+   "passed": true
+  },
+  {
+   "id": "GF04-R2",
+   "quantity": "Ratio check 86.4/72",
+   "value": "1.20",
+   "computedBy": "86.4/72",
+   "checkedBy": "constant ratio 1.2",
+   "passed": true
+  },
+  {
+   "id": "GF04-E10L",
+   "quantity": "Exit: linear model at t = 10",
+   "value": "4,000",
+   "computedBy": "2,500 + 150·10",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-E10E",
+   "quantity": "Exit: exponential model at t = 10",
+   "value": "4,477.12",
+   "computedBy": "2,500(1.06)^10",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-E3E",
+   "quantity": "Exit table: exponential value at t = 3",
+   "value": "2,977.54",
+   "computedBy": "2,500(1.06)^3",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-E2E",
+   "quantity": "Exit table: exponential value at t = 2",
+   "value": "2,809",
+   "computedBy": "2,500(1.06)^2",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-D3",
+   "quantity": "Car worth $24,000 losing 15% per year, after 3 years",
+   "value": "$14,739.00",
+   "computedBy": "24,000(0.85)^3",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF04-W1",
+   "quantity": "Wrong: using 0.03 as the multiplier, year 2",
+   "value": "18",
+   "computedBy": "20,000(0.03)^2",
+   "checkedBy": "hand: 20,000 × 0.0009",
+   "passed": true
+  },
+  {
+   "id": "GF04-W2",
+   "quantity": "Wrong: (20,000·1.03)^2 order-of-operations error",
+   "value": "424,360,000",
+   "computedBy": "(20,600)^2",
+   "checkedBy": "20,600 × 20,600",
+   "passed": true
+  }
+ ]
+}

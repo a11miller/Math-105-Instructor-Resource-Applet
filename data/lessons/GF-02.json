@@ -1,0 +1,444 @@
+{
+ "id": "GF-02",
+ "title": "Solving linear growth models",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-L2",
+  "GF-L3"
+ ],
+ "reviewOutcomes": [
+  "GF-L1"
+ ],
+ "bigIdea": "P_t = P_0 + d·t links four quantities. Knowing any three, we can solve for the fourth with inverse operations: P_0 = P_t − d·t, d = (P_t − P_0)/t, and t = (P_t − P_0)/d. When a question asks for the first whole step, round t up.",
+ "whyItMatters": "Real questions run backward: \"When will the pantry reach 1,000 cans?\" \"How fast did the town grow?\" \"How much was in the account to begin with?\" Solving the model answers them, and the same algebra solves simple interest (GF-03).",
+ "prerequisites": [
+  "Explicit linear form P_t = P_0 + d·t (GF-01)",
+  "Solving one-step and two-step equations with inverse operations",
+  "Rounding, and knowing when a context needs a whole number"
+ ],
+ "prereqLessons": [
+  "GF-01"
+ ],
+ "materials": [
+  {
+   "resource": "gf-001",
+   "use": "Guided worksheet: solving items"
+  },
+  {
+   "resource": "gf-004",
+   "use": "Practice: linear growth items"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: solving linear models"
+  }
+ ],
+ "technology": "Growth Explorer presets \"pantry-target\", \"town-rate\", and \"savings-start\" (One model mode, Solve for); a calculator.",
+ "terms": [
+  "solve for an unknown",
+  "inverse operation",
+  "initial amount P_0",
+  "growth amount d",
+  "first whole step (round up)"
+ ],
+ "misconceptions": [
+  {
+   "error": "Rounding t to the nearest whole number when the question asks for the first week the target is reached.",
+   "why": "Rounding rules from earlier courses.",
+   "response": "t = 21.71, but week 21 has only 975 cans. The pantry first reaches 1,000 in week 22 (1,010 cans): round up."
+  },
+  {
+   "error": "Using the later time instead of the time between two observations.",
+   "why": "The problem gives \"month 8\", and 8 is the visible number.",
+   "response": "Subscribers went from 1,250 (month 3) to 2,000 (month 8): 5 months passed, so d = 750/5 = 150, not 750/8 = 93.75."
+  },
+  {
+   "error": "Dividing in the wrong order: d = t/(P_t − P_0).",
+   "why": "Unsure which quantity is \"per\" which.",
+   "response": "Use units: d is cans per week, so cans go on top and weeks on the bottom."
+  },
+  {
+   "error": "Subtracting d·t from the wrong side when solving for P_0.",
+   "why": "Moving terms without inverse operations.",
+   "response": "Write one line per step: 410 = P_0 + 25·12, 410 = P_0 + 300, P_0 = 110. Check by substituting."
+  }
+ ],
+ "facilitation": [
+  "Which three of P_0, d, t, and P_t do you know? Which is missing?",
+  "What operation \"undoes\" adding d·t? Dividing by t?",
+  "Does your answer make sense in the story? Check it by substituting.",
+  "Should t be rounded up, down, or left as a decimal here? Why?",
+  "If you know two points, how do you find the time between them?"
+ ],
+ "demo": {
+  "tool": "Growth Explorer",
+  "presets": [
+   {
+    "id": "pantry-target",
+    "title": "When will the pantry reach 1,000 cans?",
+    "inputs": {
+     "P0": 240,
+     "d": 35,
+     "target": 1000
+    },
+    "explore": "Show the table to week 25 and find where it passes 1,000.",
+    "explain": "Shows t = (P_t − P_0)/d = (1,000 − 240)/35 and the rounding-up step.",
+    "interpret": "\"In which week does the pantry first have 1,000 cans?\" (Week 22: t = 21.71; week 21 has 975, week 22 has 1,010.)",
+    "evaluate": "Predict whether doubling d halves the waiting time, then test it."
+   },
+   {
+    "id": "town-rate",
+    "title": "A town grows from 8,400 to 9,600 in 6 years",
+    "inputs": {
+     "P0": 8400,
+     "Pt": 9600,
+     "t": 6
+    },
+    "explore": "Solve for d, then show the table and line.",
+    "explain": "Shows d = (P_t − P_0)/t = (9,600 − 8,400)/6.",
+    "interpret": "\"What does d = 200 mean?\" (The town adds about 200 residents per year.)",
+    "evaluate": "Predict the population after 10 years if the pattern continues (10,400); discuss whether it will."
+   },
+   {
+    "id": "savings-start",
+    "title": "How much was in the jar at the start?",
+    "inputs": {
+     "d": 25,
+     "Pt": 410,
+     "t": 12
+    },
+    "explore": "Solve for P_0, then read P_0 from the graph where t = 0.",
+    "explain": "Shows P_0 = P_t − d·t = 410 − 25·12.",
+    "interpret": "\"What does P_0 = 110 mean?\" (The jar held $110 before the weekly $25.)",
+    "evaluate": "Predict P_0 if the jar held $410 after 10 weeks instead, then check."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval",
+    "instructor": "Ask for the explicit form of the pantry model and the number of cans in week 25.",
+    "students": "P_t = 240 + 35t; P_25 = 1,115.",
+    "slide": "Pantry: 240 cans, +35 per week. Formula? Week 25?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Running the model backward",
+    "instructor": "Ask: \"When will the pantry reach 1,000 cans?\" Collect strategies (guess and check, a table, an equation).",
+    "students": "Set up 240 + 35t = 1,000 and solve: t = 21.71; decide which week answers the question (week 22).",
+    "prompts": [
+     "Is week 21 enough?",
+     "Why round up here?"
+    ],
+    "demo": "pantry-target"
+   },
+   {
+    "min": 14,
+    "type": "Explore",
+    "title": "Solve for d and for P_0",
+    "instructor": "Pairs do two problems: the town (8,400 to 9,600 in 6 years) and the savings jar ($410 after 12 weeks of $25). Check each with the presets \"town-rate\" and \"savings-start\".",
+    "students": "Find d = 200 and P_0 = 110; check each by substituting.",
+    "demo": "town-rate"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Three solving formulas",
+    "instructor": "Post P_0 = P_t − d·t, d = (P_t − P_0)/t, t = (P_t − P_0)/d, each derived from the explicit form by inverse operations. Model a two-point problem.",
+    "students": "Two-point problem: 1,250 subscribers at month 3 and 2,000 at month 8; d = 150, P_0 = 800."
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Mixed solving",
+    "instructor": "Assign gf-004 linear items and the dining-dollars question: when does $480 at −$32 per week reach $0?",
+    "students": "Dining dollars: t = 15 weeks."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "P_25 = 1,115."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Running the model backward",
+    "instructor": "Pose the 1,000-can question; compare strategies; show the \"pantry-target\" preset.",
+    "students": "Solve for t = 21.71; answer week 22.",
+    "demo": "pantry-target"
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Solve for d and for P_0",
+    "instructor": "Pairs do the town and savings-jar problems, then check with the presets.",
+    "students": "d = 200; P_0 = 110.",
+    "demo": "savings-start"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Three solving formulas and two-point problems",
+    "instructor": "Derive the three formulas; model the two-point subscriber problem; address the \"later time vs time between\" error.",
+    "students": "d = 150 (not 93.75); P_0 = 800; month 12: 2,600."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Problem carousel",
+    "instructor": "Four posters, one per unknown (P_0, d, t, and a two-point problem); groups rotate every 5 minutes and check the previous group's work.",
+    "students": "Includes the dining-dollars problem (t = 15)."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Does the answer make sense?",
+    "instructor": "Ask each group to state one answer in a sentence with units.",
+    "students": "Write one answer as a sentence with units."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "A town grew from 8,400 to 9,600 residents in 6 years. Find d.",
+   "answer": "d = (9,600 − 8,400)/6 = 200 residents per year."
+  },
+  {
+   "prompt": "A jar holds $410 after 12 weeks of adding $25 each week. How much was in it at the start?",
+   "answer": "P_0 = 410 − 25·12 = $110."
+  },
+  {
+   "prompt": "A channel had 1,250 subscribers at month 3 and 2,000 at month 8. Find d and P_0.",
+   "answer": "d = 750/5 = 150 per month; P_0 = 1,250 − 150·3 = 800."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A fund grows $180 each month and has $1,340 after 5 months. What was P_0?",
+   "answer": "P_0 = 1,340 − 180·5 = $440."
+  },
+  {
+   "prompt": "When will the fund first reach $3,000?",
+   "answer": "t = (3,000 − 440)/180 = 14.22, so month 15 (month 15 has $3,140)."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Solve two one-step equations: 35t = 760; P − 300 = 110. Say the inverse operation aloud for each."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: solve 240 + 35t = 1,000 one line at a time (t = 21.71, week 22). Students then solve 480 − 32t = 0 (t = 15)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Show the subscriber problem solved with 750/8 = 93.75. Students find the error (time between is 5 months) and fix it (d = 150)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-004",
+   "note": "Linear Growth and Simple Interest Practice"
+  },
+  {
+   "resource": "gf-001",
+   "note": "Linear Growth Models guided worksheet (solving items)"
+  }
+ ],
+ "accessibility": [
+  "Growth Explorer graphs have a \"Show as table\" view and a one-sentence summary that is announced when values change.",
+  "Read formulas aloud in words, for example \"P sub t equals P sub zero plus d times t\".",
+  "Handouts print in black and white; table columns are labeled rather than color-coded.",
+  "Solving steps are shown one line at a time in the Explain tab, which screen readers announce as a numbered list."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-L2": "Model linear growth applications using a recursive or explicit growth formula.",
+  "GF-L3": "Apply algebraic techniques to solving linear growth models for initial amount, growth rate, growth period.",
+  "GF-L1": "Understand linear growth in recursive, explicit, and visual form."
+ },
+ "resources": [
+  "gf-001",
+  "gf-004",
+  "gf-029",
+  "pt-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF02-tP",
+   "quantity": "Pantry reaches 1,000 cans: t",
+   "value": "21.71",
+   "computedBy": "(1,000 − 240)/35",
+   "checkedBy": "bisection on 240 + 35t − 1,000",
+   "passed": true
+  },
+  {
+   "id": "GF02-wP",
+   "quantity": "First whole week with at least 1,000 cans",
+   "value": "22",
+   "computedBy": "round t up",
+   "checkedBy": "scan weeks",
+   "passed": true
+  },
+  {
+   "id": "GF02-w21",
+   "quantity": "Pantry cans in week 21",
+   "value": "975",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF02-w22",
+   "quantity": "Pantry cans in week 22",
+   "value": "1,010",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF02-p25",
+   "quantity": "Pantry cans in week 25",
+   "value": "1,115",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF02-dT",
+   "quantity": "Town growth amount d from 8,400 to 9,600 in 6 years",
+   "value": "200",
+   "computedBy": "(P_t − P_0)/t",
+   "checkedBy": "bisection on d",
+   "passed": true
+  },
+  {
+   "id": "GF02-T10",
+   "quantity": "Town after 10 years",
+   "value": "10,400",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF02-P0s",
+   "quantity": "Savings jar starting amount ($410 after 12 weeks of $25)",
+   "value": "110",
+   "computedBy": "P_t − d·t",
+   "checkedBy": "bisection on P_0",
+   "passed": true
+  },
+  {
+   "id": "GF02-tD",
+   "quantity": "Dining dollars run out: t",
+   "value": "15",
+   "computedBy": "(0 − 480)/(−32)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF02-d2",
+   "quantity": "Two-point problem: d from (3, 1,250) and (8, 2,000)",
+   "value": "150",
+   "computedBy": "change ÷ time between",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF02-p2",
+   "quantity": "Two-point problem: P_0",
+   "value": "800",
+   "computedBy": "1,250 − 150·3",
+   "checkedBy": "2,000 − 150·8",
+   "passed": true
+  },
+  {
+   "id": "GF02-s12",
+   "quantity": "Subscribers at month 12",
+   "value": "2,600",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF02-Wd",
+   "quantity": "Error: using 8 instead of 5 months for d",
+   "value": "93.75",
+   "computedBy": "750/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF02-eP",
+   "quantity": "Exit: fund P_0",
+   "value": "440",
+   "computedBy": "P_t − d·t",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF02-eT",
+   "quantity": "Exit: fund reaches $3,000, t",
+   "value": "14.22",
+   "computedBy": "(3,000 − 440)/180",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF02-eW",
+   "quantity": "Exit: first whole month at $3,000 or more",
+   "value": "15",
+   "computedBy": "round up",
+   "checkedBy": "scan months",
+   "passed": true
+  },
+  {
+   "id": "GF02-e15",
+   "quantity": "Exit: fund in month 15",
+   "value": "3,140",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 17
+ }
+}

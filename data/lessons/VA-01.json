@@ -1,0 +1,477 @@
+{
+ "id": "VA-01",
+ "title": "Preference ballots: plurality and Borda count",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-V1",
+  "VA-V2",
+  "VA-V2a",
+  "VA-V2b",
+  "VA-V4"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "A preference ballot ranks every candidate, and a preference schedule groups identical ballots with their counts. Plurality picks the candidate with the most first-place votes (a majority means more than half); the Borda count gives points for every position, so the same ballots can elect different winners.",
+ "whyItMatters": "Clubs, award committees, and many cities use ranked ballots. Seeing that the method, not just the votes, can decide the winner is the starting point for every question in this unit.",
+ "prerequisites": [
+  "Reading a table with column counts",
+  "Multiplying and adding whole numbers",
+  "The meaning of \"more than half\""
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "va-001",
+   "use": "Voting methods guided worksheet"
+  },
+  {
+   "resource": "va-007",
+   "use": "Voting practice (no fairness questions)"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: voting methods"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Voting Theory chapter"
+  }
+ ],
+ "technology": "Voting Lab preset \"mascot-vote\"; slips of paper for a class ranked-ballot vote (optional).",
+ "terms": [
+  "preference ballot",
+  "preference schedule",
+  "plurality",
+  "majority (more than half)",
+  "Borda count",
+  "points by position"
+ ],
+ "table": {
+  "caption": "Made-up mascot vote: preference schedule (44 voters)",
+  "header": [
+   "Number of voters",
+   "18",
+   "12",
+   "10",
+   "4"
+  ],
+  "rows": [
+   [
+    "1st choice",
+    "A (Owl)",
+    "B (Fox)",
+    "C (Heron)",
+    "D (Bison)"
+   ],
+   [
+    "2nd choice",
+    "B",
+    "C",
+    "B",
+    "C"
+   ],
+   [
+    "3rd choice",
+    "C",
+    "D",
+    "D",
+    "B"
+   ],
+   [
+    "4th choice",
+    "D",
+    "A",
+    "A",
+    "A"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Calling the plurality winner a majority winner.",
+   "why": "\"Most votes\" sounds like \"majority\".",
+   "response": "Owl has the most first-place votes (18), but a majority needs 23 of 44: Owl has only 40.9%."
+  },
+  {
+   "error": "Giving the most Borda points to last place.",
+   "why": "Unsure which way the points run.",
+   "response": "Course convention: with 4 candidates, first place earns 4 points and last place earns 1."
+  },
+  {
+   "error": "Forgetting to multiply by the column count.",
+   "why": "Each column looks like one ballot.",
+   "response": "Owl's 18 first-place ballots are worth 18 × 4 = 72 points, not 4. Owl's total is 98."
+  },
+  {
+   "error": "Assuming every method elects the same winner.",
+   "why": "Elections usually report one winner.",
+   "response": "Here plurality elects Owl, but the Borda count elects Fox (140 points)."
+  }
+ ],
+ "facilitation": [
+  "How many voters ranked Fox first? Second?",
+  "Does anyone have a majority? How do you know?",
+  "Why does Fox win the Borda count without winning plurality?",
+  "Explain the Borda count to a friend in two sentences.",
+  "Which method do you think is fairer here? Why?"
+ ],
+ "demo": {
+  "tool": "Voting Lab",
+  "presets": [
+   {
+    "id": "mascot-vote",
+    "title": "Mascot vote: 44 voters, four mascots (made-up)",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "ABCD",
+       "count": 18
+      },
+      {
+       "rank": "BCDA",
+       "count": 12
+      },
+      {
+       "rank": "CBDA",
+       "count": 10
+      },
+      {
+       "rank": "DCBA",
+       "count": 4
+      }
+     ],
+     "names": {
+      "A": "Owl",
+      "B": "Fox",
+      "C": "Heron",
+      "D": "Bison"
+     }
+    },
+    "explore": "Show the preference schedule and the first-place bar chart; switch to the Borda points table.",
+    "explain": "Tallies first-place votes, then Borda points by position (4, 3, 2, 1) times each column count.",
+    "interpret": "\"Who wins by plurality? By the Borda count?\" (Owl with 18 first-place votes; Fox with 140 points.)",
+    "evaluate": "Predict the Borda winner before revealing, then explain the difference in one sentence."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Rank, don't just pick",
+    "instructor": "Ask students to rank four made-up mascot choices on a slip; collect them.",
+    "students": "Rank the four mascots.",
+    "slide": "Rank the mascots: Owl, Fox, Heron, Bison. 1 = favorite."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Preference schedules",
+    "instructor": "Show the 44-voter mascot schedule; read columns aloud; define majority as more than half.",
+    "students": "44 voters; a majority needs 23. First-place votes: Owl 18, Fox 12, Heron 10, Bison 4.",
+    "demo": "mascot-vote"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Plurality and Borda by hand",
+    "instructor": "Pairs find the plurality winner, then compute Borda points (4, 3, 2, 1) for each mascot.",
+    "students": "Plurality: Owl, with no majority. Borda: Owl 98, Fox 140, Heron 124, Bison 78 (total 440)."
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Same ballots, different winners",
+    "instructor": "Check with the Voting Lab; ask students to describe each method in their own words (VA-V4).",
+    "students": "Write a two-sentence description of each method.",
+    "demo": "mascot-vote"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign va-001 and va-007 items.",
+    "students": "Apply both methods."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Rank, don't just pick",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Rank the mascots."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Preference schedules",
+    "instructor": "Build a preference schedule from the class slips, then show the made-up 44-voter schedule.",
+    "students": "44 voters; majority 23.",
+    "demo": "mascot-vote"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Plurality and Borda by hand",
+    "instructor": "Pairs compute plurality and Borda results for the mascot schedule.",
+    "students": "Borda: Owl 98, Fox 140, Heron 124, Bison 78."
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Same ballots, different winners",
+    "instructor": "Check with the tool; explain the Borda check: total points = voters × (4 + 3 + 2 + 1).",
+    "students": "Total 440.",
+    "demo": "mascot-vote"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Class election",
+    "instructor": "Groups run both methods on the class slips and on va-007 items; each group writes \"in your own words\" descriptions.",
+    "students": "Present one description."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Which method would you use?",
+    "instructor": "Ask which method a club should adopt and why.",
+    "students": "Defend a choice."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "In the mascot vote, does any mascot have a majority of first-place votes?",
+   "answer": "No: a majority needs 23 of 44, and the most is Owl with 18."
+  },
+  {
+   "prompt": "Find Fox's Borda points.",
+   "answer": "18 × 3 + 12 × 4 + 10 × 3 + 4 × 2 = 140."
+  },
+  {
+   "prompt": "Describe the Borda count in your own words.",
+   "answer": "Every ranking earns points, more for higher places; add each candidate's points over all ballots and the most points wins."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Schedule: 9 voters X > Y > Z; 7 voters Y > Z > X; 5 voters Z > Y > X. Who wins by plurality? Is it a majority?",
+   "answer": "X with 9 first-place votes; not a majority (a majority needs 11 of 21)."
+  },
+  {
+   "prompt": "Who wins the Borda count (3, 2, 1 points)?",
+   "answer": "Y with 49 points (X 39, Z 38)."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "What is \"more than half\" of 44? Of 21? Of 30?"
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: Owl's Borda points (98) column by column. Students then compute Heron's (124)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student gives 1 point for first place and another forgets the column counts. Students fix both and compare with the tool."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-001",
+   "note": "Voting Methods guided worksheet"
+  },
+  {
+   "resource": "va-007",
+   "note": "Voting Practice (No Fairness)"
+  }
+ ],
+ "accessibility": [
+  "Preference schedules are tables with headers; ballots can be entered by typing, not only by dragging.",
+  "Candidates are named by letter and word, never only by color.",
+  "Results are announced as text: \"Plurality: B. Borda count: D.\"",
+  "The class ranked-ballot vote can be done on paper, aloud, or with a form; any method that records a full ranking works."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-V1": "Interpret and understand preference ballots and tables.",
+  "VA-V2": "Apply voting methods, including but not limited to:",
+  "VA-V2a": "Plurality method.",
+  "VA-V2b": "Borda Count method.",
+  "VA-V4": "Convey the voting method in their own words."
+ },
+ "resources": [
+  "va-001",
+  "va-007",
+  "pt-004",
+  "oer-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA01-V",
+   "quantity": "Mascot vote: number of voters",
+   "value": "44",
+   "computedBy": "sum of columns",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA01-MJ",
+   "quantity": "Votes needed for a majority",
+   "value": "23",
+   "computedBy": "more than half of 44",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA01-FA",
+   "quantity": "First-place votes for A",
+   "value": "18",
+   "computedBy": "tally",
+   "checkedBy": "filter columns",
+   "passed": true
+  },
+  {
+   "id": "VA01-FB",
+   "quantity": "First-place votes for B",
+   "value": "12",
+   "computedBy": "tally",
+   "checkedBy": "filter columns",
+   "passed": true
+  },
+  {
+   "id": "VA01-FC",
+   "quantity": "First-place votes for C",
+   "value": "10",
+   "computedBy": "tally",
+   "checkedBy": "filter columns",
+   "passed": true
+  },
+  {
+   "id": "VA01-FD",
+   "quantity": "First-place votes for D",
+   "value": "4",
+   "computedBy": "tally",
+   "checkedBy": "filter columns",
+   "passed": true
+  },
+  {
+   "id": "VA01-BA",
+   "quantity": "Borda points for A",
+   "value": "98",
+   "computedBy": "points by position",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA01-BB",
+   "quantity": "Borda points for B",
+   "value": "140",
+   "computedBy": "points by position",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA01-BC",
+   "quantity": "Borda points for C",
+   "value": "124",
+   "computedBy": "points by position",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA01-BD",
+   "quantity": "Borda points for D",
+   "value": "78",
+   "computedBy": "points by position",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA01-BT",
+   "quantity": "Total Borda points",
+   "value": "440",
+   "computedBy": "sum",
+   "checkedBy": "voters × (4 + 3 + 2 + 1)",
+   "passed": true
+  },
+  {
+   "id": "VA01-PCT",
+   "quantity": "Owl's share of first-place votes",
+   "value": "40.9%",
+   "computedBy": "votes/voters",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA01-XP",
+   "quantity": "Exit: plurality winner X with 9 votes",
+   "value": "9",
+   "computedBy": "tally",
+   "checkedBy": "filter",
+   "passed": true
+  },
+  {
+   "id": "VA01-XN",
+   "quantity": "Exit: majority needs",
+   "value": "11",
+   "computedBy": "more than half of 21",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA01-XBX",
+   "quantity": "Exit: Borda points for X",
+   "value": "39",
+   "computedBy": "reference",
+   "checkedBy": "by-position loop",
+   "passed": true
+  },
+  {
+   "id": "VA01-XBY",
+   "quantity": "Exit: Borda points for Y",
+   "value": "49",
+   "computedBy": "reference",
+   "checkedBy": "by-position loop",
+   "passed": true
+  },
+  {
+   "id": "VA01-XBZ",
+   "quantity": "Exit: Borda points for Z",
+   "value": "38",
+   "computedBy": "reference",
+   "checkedBy": "by-position loop",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 17
+ }
+}

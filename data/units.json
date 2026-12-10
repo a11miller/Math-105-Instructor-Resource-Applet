@@ -1,0 +1,135 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "units": [
+  {
+   "code": "GF",
+   "name": "Growth Models and Personal Finance",
+   "required": true,
+   "group": "required",
+   "std50": 15,
+   "lessons": [
+    "GF-01",
+    "GF-02",
+    "GF-03",
+    "GF-04",
+    "GF-05",
+    "GF-06",
+    "GF-07",
+    "GF-08",
+    "GF-09",
+    "GF-10"
+   ],
+   "optionalLessons": [
+    "GF-10"
+   ],
+   "approximateTime": "Unit takes approximately 5 weeks or 15 50 minute blocks. Not all material above is covered. Approximately one third of the semester.",
+   "algebraSkills": [
+    "Manipulation of linear expressions (simplify expressions, combining like terms).",
+    "Solve linear equations algebraically (both in variable and numeric form).",
+    "Manipulate and solve radical equations using root properties.",
+    "Manipulate and solve exponential equations using associated logarithmic models.",
+    "(Potential) Graphic Solutions.",
+    "(Potential) Numerical Solutions."
+   ],
+   "instructorNote": "Decision LO-08: instructors teach all outcomes in this document; disregard the coverage remark."
+  },
+  {
+   "code": "ST",
+   "name": "Statistics",
+   "required": false,
+   "group": "stats-or-prob",
+   "std50": 9,
+   "lessons": [
+    "ST-01",
+    "ST-02",
+    "ST-03",
+    "ST-04",
+    "ST-05",
+    "ST-06"
+   ],
+   "optionalLessons": [],
+   "approximateTime": "Unit takes approximately 3 weeks or 9 50 minute blocks.",
+   "algebraSkills": [
+    "Simplify mathematical expressions",
+    "Evaluate statistics formulas.",
+    "Display data graphically."
+   ],
+   "instructorNote": ""
+  },
+  {
+   "code": "PR",
+   "name": "Probability",
+   "required": false,
+   "group": "stats-or-prob",
+   "std50": 9,
+   "lessons": [
+    "PR-01",
+    "PR-02",
+    "PR-03",
+    "PR-04",
+    "PR-05",
+    "PR-06"
+   ],
+   "optionalLessons": [
+    "PR-06"
+   ],
+   "approximateTime": "Unit takes approximately 3 weeks or 9 50 minute blocks.",
+   "algebraSkills": [
+    "Evaluate mathematical expressions.",
+    "Evaluate probability formulas.",
+    "Compute with rational expressions."
+   ],
+   "instructorNote": ""
+  },
+  {
+   "code": "VA",
+   "name": "Voting and Apportionment",
+   "required": false,
+   "group": "additional",
+   "std50": 12,
+   "lessons": [
+    "VA-01",
+    "VA-02",
+    "VA-03",
+    "VA-04",
+    "VA-05",
+    "VA-06",
+    "VA-07",
+    "VA-08"
+   ],
+   "optionalLessons": [
+    "VA-08"
+   ],
+   "approximateTime": "Unit takes approximately 3-4 weeks or 9-12 50 minute blocks.",
+   "algebraSkills": [
+    "Evaluate mathematical expressions.",
+    "Understand the impact of proportions.",
+    "Graphically interpret boundary drawing."
+   ],
+   "instructorNote": ""
+  },
+  {
+   "code": "FD",
+   "name": "Fair Division",
+   "required": false,
+   "group": "additional",
+   "std50": 8,
+   "lessons": [
+    "FD-01",
+    "FD-02",
+    "FD-03",
+    "FD-04",
+    "FD-05"
+   ],
+   "optionalLessons": [],
+   "approximateTime": "Unit takes approximately 2-3 weeks or 6-9 50 minute blocks.",
+   "algebraSkills": [
+    "Evaluate Expressions",
+    "Solve linear equations.",
+    "Understand and work with proportions."
+   ],
+   "instructorNote": ""
+  }
+ ]
+}

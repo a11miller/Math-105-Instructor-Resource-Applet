@@ -1,0 +1,1405 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "note": "Combined 75-minute plans for the compact form (G2-05).",
+ "combined": [
+  {
+   "id": "GF-01+GF-02",
+   "kind": "combined",
+   "lessons": [
+    "GF-01",
+    "GF-02"
+   ],
+   "title": "Linear growth: build it, then solve it",
+   "unit": "GF",
+   "demoTool": "Growth Explorer",
+   "focus": "Builds the recursive, explicit, and graph forms of linear growth, then solves the explicit form for P_0, d, or t.",
+   "plan": [
+    {
+     "min": 5,
+     "type": "Opener",
+     "title": "Notice and wonder",
+     "instructor": "Project the pantry table 240, 275, 310, 345. Ask what students notice.",
+     "students": "Notice +35 each week; predict week 4 (380).",
+     "slide": "Food pantry: 240, 275, 310, 345, … What comes next?"
+    },
+    {
+     "min": 10,
+     "type": "Launch",
+     "title": "Recursive and explicit forms",
+     "instructor": "Name P_0 = 240 and d = 35; write P_t = P_(t−1) + 35 and P_t = 240 + 35t.",
+     "students": "Week 5 by adding (415); week 10 by the formula (590).",
+     "demo": "food-pantry"
+    },
+    {
+     "min": 12,
+     "type": "Explore",
+     "title": "Table, graph, and a decreasing model",
+     "instructor": "Pairs check weeks 10 and 15 in Growth Explorer, then model dining dollars ($480, −$32 per week).",
+     "students": "Week 15: 765 cans. Dining dollars after 6 weeks: 288.",
+     "demo": "dining-dollars"
+    },
+    {
+     "min": 8,
+     "type": "Consolidate",
+     "title": "Three forms of linear growth",
+     "instructor": "Post recursive, explicit, and graph (straight line: start at P_0, rise d per step).",
+     "students": "From the table 12, 19, 26, 33: P_t = 12 + 7t, P_10 = 82."
+    },
+    {
+     "min": 15,
+     "type": "Explore",
+     "title": "Running the model backward",
+     "instructor": "Pose: when will the pantry reach 1,000 cans? Then pairs solve the town (8,400 to 9,600 in 6 years) and savings-jar problems with the presets.",
+     "students": "t = 21.71, so week 22; d = 200; P_0 = 110.",
+     "demo": "pantry-target"
+    },
+    {
+     "min": 10,
+     "type": "Consolidate",
+     "title": "Three solving formulas",
+     "instructor": "Derive P_0 = P_t − d·t, d = (P_t − P_0)/t, t = (P_t − P_0)/d; model a two-point problem and when to round up.",
+     "students": "Two-point: d = 150, P_0 = 800.",
+     "demo": "town-rate"
+    },
+    {
+     "min": 10,
+     "type": "Practice",
+     "title": "Mixed practice",
+     "instructor": "Assign gf-001 and gf-004 items mixing building and solving.",
+     "students": "Work the items; check by substituting."
+    },
+    {
+     "min": 5,
+     "type": "Exit",
+     "title": "Exit ticket",
+     "instructor": "Give the exit ticket.",
+     "students": "Complete the exit ticket individually."
+    }
+   ],
+   "checks": [
+    {
+     "prompt": "A plant is 4 cm tall and grows 1.5 cm per week. Write the explicit form and find week 6.",
+     "answer": "P_t = 4 + 1.5t; week 6: 13 cm."
+    },
+    {
+     "prompt": "A town grew from 8,400 to 9,600 residents in 6 years. Find d.",
+     "answer": "d = 200 residents per year."
+    }
+   ],
+   "exit": [
+    {
+     "prompt": "A fund grows $180 per month and has $1,340 after 5 months. Find P_0.",
+     "answer": "P_0 = $440."
+    },
+    {
+     "prompt": "When will the fund first reach $3,000?",
+     "answer": "t = 14.22, so month 15."
+    }
+   ],
+   "practice": [
+    {
+     "resource": "gf-001",
+     "note": "Linear Growth Models guided worksheet"
+    },
+    {
+     "resource": "gf-004",
+     "note": "Linear Growth and Simple Interest Practice"
+    }
+   ],
+   "presets": [
+    "food-pantry",
+    "dining-dollars",
+    "pantry-target",
+    "town-rate",
+    "savings-start"
+   ],
+   "note": "Compact form (G2-05): one 75-minute meeting covers both lessons. Use it only when the four-unit, 75-minute pathway needs the time; otherwise teach the two lessons separately. Each lesson's own 105T extension still applies.",
+   "mathChecks": [
+    {
+     "id": "GF01-P4",
+     "quantity": "Food pantry cans after 4 weeks",
+     "value": "380",
+     "computedBy": "P_0 + d·t",
+     "checkedBy": "add 35 repeatedly",
+     "passed": true
+    },
+    {
+     "id": "GF01-P5",
+     "quantity": "Food pantry cans after 5 weeks",
+     "value": "415",
+     "computedBy": "P_0 + d·t",
+     "checkedBy": "add 35 repeatedly",
+     "passed": true
+    },
+    {
+     "id": "GF01-P10",
+     "quantity": "Food pantry cans after 10 weeks",
+     "value": "590",
+     "computedBy": "P_0 + d·t",
+     "checkedBy": "add 35 repeatedly",
+     "passed": true
+    },
+    {
+     "id": "GF01-P15",
+     "quantity": "Food pantry cans after 15 weeks",
+     "value": "765",
+     "computedBy": "P_0 + d·t",
+     "checkedBy": "add 35 repeatedly",
+     "passed": true
+    },
+    {
+     "id": "GF01-D6",
+     "quantity": "Dining dollars after 6 weeks",
+     "value": "288",
+     "computedBy": "480 − 32·6",
+     "checkedBy": "subtract 32 six times",
+     "passed": true
+    },
+    {
+     "id": "GF01-C10",
+     "quantity": "Check table 12, 19, 26, 33: value at t = 10",
+     "value": "82",
+     "computedBy": "12 + 7·10",
+     "checkedBy": "recursive",
+     "passed": true
+    },
+    {
+     "id": "GF02-tP",
+     "quantity": "Pantry reaches 1,000 cans: t",
+     "value": "21.71",
+     "computedBy": "(1,000 − 240)/35",
+     "checkedBy": "bisection on 240 + 35t − 1,000",
+     "passed": true
+    },
+    {
+     "id": "GF02-wP",
+     "quantity": "First whole week with at least 1,000 cans",
+     "value": "22",
+     "computedBy": "round t up",
+     "checkedBy": "scan weeks",
+     "passed": true
+    },
+    {
+     "id": "GF02-dT",
+     "quantity": "Town growth amount d from 8,400 to 9,600 in 6 years",
+     "value": "200",
+     "computedBy": "(P_t − P_0)/t",
+     "checkedBy": "bisection on d",
+     "passed": true
+    },
+    {
+     "id": "GF02-P0s",
+     "quantity": "Savings jar starting amount ($410 after 12 weeks of $25)",
+     "value": "110",
+     "computedBy": "P_t − d·t",
+     "checkedBy": "bisection on P_0",
+     "passed": true
+    },
+    {
+     "id": "GF02-d2",
+     "quantity": "Two-point problem: d from (3, 1,250) and (8, 2,000)",
+     "value": "150",
+     "computedBy": "change ÷ time between",
+     "checkedBy": "bisection",
+     "passed": true
+    },
+    {
+     "id": "GF02-p2",
+     "quantity": "Two-point problem: P_0",
+     "value": "800",
+     "computedBy": "1,250 − 150·3",
+     "checkedBy": "2,000 − 150·8",
+     "passed": true
+    },
+    {
+     "id": "GF01-E6",
+     "quantity": "Exit: plant height after 6 weeks (cm)",
+     "value": "13",
+     "computedBy": "4 + 1.5·6",
+     "checkedBy": "recursive",
+     "passed": true
+    },
+    {
+     "id": "GF02-eP",
+     "quantity": "Exit: fund P_0",
+     "value": "440",
+     "computedBy": "P_t − d·t",
+     "checkedBy": "bisection",
+     "passed": true
+    },
+    {
+     "id": "GF02-eT",
+     "quantity": "Exit: fund reaches $3,000, t",
+     "value": "14.22",
+     "computedBy": "(3,000 − 440)/180",
+     "checkedBy": "bisection",
+     "passed": true
+    },
+    {
+     "id": "GF02-eW",
+     "quantity": "Exit: first whole month at $3,000 or more",
+     "value": "15",
+     "computedBy": "round up",
+     "checkedBy": "scan months",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "ST-02+ST-03",
+   "kind": "combined",
+   "lessons": [
+    "ST-02",
+    "ST-03"
+   ],
+   "title": "Center, range, and the five-number summary",
+   "unit": "ST",
+   "demoTool": "Statistics Explorer",
+   "focus": "Computes mean, median, mode, range, and midrange, then the five-number summary and box plot with the course quartile method.",
+   "plan": [
+    {
+     "min": 5,
+     "type": "Opener",
+     "title": "What is \"average\"?",
+     "instructor": "Ask what \"the average student has 1.5 siblings\" could mean.",
+     "students": "Discuss non-whole averages.",
+     "slide": "\"The average student has 1.5 siblings.\" Meaning?"
+    },
+    {
+     "min": 10,
+     "type": "Launch",
+     "title": "Three centers and the extremes",
+     "instructor": "Compute mean, median, mode, range, and midrange for the 9 game scores.",
+     "students": "Mean 76.33, median 74, mode 71, range 37, midrange 80.5.",
+     "demo": "game-points"
+    },
+    {
+     "min": 10,
+     "type": "Explore",
+     "title": "An unusual value; a frequency table",
+     "instructor": "Pairs change 99 to 79, then find the mean and median of the siblings table.",
+     "students": "With 79: mean 74.11, median 74. Siblings: mean 1.50, median 1.",
+     "demo": "siblings-table"
+    },
+    {
+     "min": 15,
+     "type": "Launch",
+     "title": "Cutting data into quarters",
+     "instructor": "Model the five-number summary for the 11 homework times (median in both halves when n is odd) and draw the box plot.",
+     "students": "20, 32.5, 45, 65, 120.",
+     "demo": "homework-minutes"
+    },
+    {
+     "min": 10,
+     "type": "Explore",
+     "title": "Even n and reading a box plot",
+     "instructor": "Pairs do the ten-value set, then read range, middle half, and quarter counts from a box plot of 40, 55, 62, 70, 95.",
+     "students": "Ten values: 6, 9.5, 14. Box plot: range 55, middle half 15, about 30 of 120 above 70.",
+     "demo": "even-ten"
+    },
+    {
+     "min": 15,
+     "type": "Practice",
+     "title": "Which measure, which display?",
+     "instructor": "Assign st-005 and st-025 items; one prompt asks which center to report and why.",
+     "students": "Compute and justify."
+    },
+    {
+     "min": 5,
+     "type": "Interpret and evaluate",
+     "title": "What a box plot hides",
+     "instructor": "Ask whether the mean can be read from a box plot.",
+     "students": "Explain."
+    },
+    {
+     "min": 5,
+     "type": "Exit",
+     "title": "Exit ticket",
+     "instructor": "Give the exit ticket.",
+     "students": "Complete the exit ticket individually."
+    }
+   ],
+   "checks": [
+    {
+     "prompt": "Find the mean, median, and mode of 62, 68, 71, 71, 74, 77, 80, 85, 99.",
+     "answer": "76.33, 74, 71."
+    },
+    {
+     "prompt": "Find the five-number summary of the 11 homework times.",
+     "answer": "20, 32.5, 45, 65, 120."
+    }
+   ],
+   "exit": [
+    {
+     "prompt": "Commute times 12, 15, 15, 18, 20, 22, 45: find the mean, median, and midrange.",
+     "answer": "Mean 21; median 18; midrange 28.5."
+    },
+    {
+     "prompt": "Find the five-number summary of 4, 7, 8, 10, 12, 13, 15, 18, 30.",
+     "answer": "4, 8, 12, 15, 30."
+    }
+   ],
+   "practice": [
+    {
+     "resource": "st-005",
+     "note": "Measures of Central Tendency"
+    },
+    {
+     "resource": "st-025",
+     "note": "Box and Whisker Plot Worksheet"
+    },
+    {
+     "resource": "st-007",
+     "note": "Measures of Center with Five-Number Summary"
+    }
+   ],
+   "presets": [
+    "game-points",
+    "siblings-table",
+    "homework-minutes",
+    "even-ten"
+   ],
+   "note": "Compact form (G2-05): one 75-minute meeting covers both lessons. Use it only when the four-unit, 75-minute pathway needs the time; otherwise teach the two lessons separately. Each lesson's own 105T extension still applies.",
+   "mathChecks": [
+    {
+     "id": "ST02-gM",
+     "quantity": "Game points: mean",
+     "value": "76.33",
+     "computedBy": "sum/n",
+     "checkedBy": "exact fraction",
+     "passed": true
+    },
+    {
+     "id": "ST02-gMd",
+     "quantity": "Game points: median",
+     "value": "74",
+     "computedBy": "middle value",
+     "checkedBy": "statistics module",
+     "passed": true
+    },
+    {
+     "id": "ST02-gMo",
+     "quantity": "Game points: mode",
+     "value": "71",
+     "computedBy": "tally",
+     "checkedBy": "statistics module",
+     "passed": true
+    },
+    {
+     "id": "ST02-gR",
+     "quantity": "Game points: range",
+     "value": "37",
+     "computedBy": "max − min",
+     "checkedBy": "sorted ends",
+     "passed": true
+    },
+    {
+     "id": "ST02-gMR",
+     "quantity": "Game points: midrange",
+     "value": "80.5",
+     "computedBy": "(max + min)/2",
+     "checkedBy": "sorted ends",
+     "passed": true
+    },
+    {
+     "id": "ST02-gM2",
+     "quantity": "Mean if 99 were 79",
+     "value": "74.11",
+     "computedBy": "sum/n",
+     "checkedBy": "exact fraction",
+     "passed": true
+    },
+    {
+     "id": "ST02-gMd2",
+     "quantity": "Median if 99 were 79",
+     "value": "74",
+     "computedBy": "middle value",
+     "checkedBy": "statistics module",
+     "passed": true
+    },
+    {
+     "id": "ST02-sM",
+     "quantity": "Siblings table: mean",
+     "value": "1.50",
+     "computedBy": "Σ value × frequency / n",
+     "checkedBy": "expanded list",
+     "passed": true
+    },
+    {
+     "id": "ST02-sMd",
+     "quantity": "Siblings table: median",
+     "value": "1",
+     "computedBy": "10th and 11th values",
+     "checkedBy": "statistics module",
+     "passed": true
+    },
+    {
+     "id": "ST03-H0",
+     "quantity": "Homework minutes: minimum",
+     "value": "20",
+     "computedBy": "halves including the median (n odd)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-H1",
+     "quantity": "Homework minutes: Q1",
+     "value": "32.5",
+     "computedBy": "halves including the median (n odd)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-H2",
+     "quantity": "Homework minutes: median",
+     "value": "45",
+     "computedBy": "halves including the median (n odd)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-H3",
+     "quantity": "Homework minutes: Q3",
+     "value": "65",
+     "computedBy": "halves including the median (n odd)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-H4",
+     "quantity": "Homework minutes: maximum",
+     "value": "120",
+     "computedBy": "halves including the median (n odd)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-T1",
+     "quantity": "Ten values: Q1",
+     "value": "6",
+     "computedBy": "halves (n even)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-T2",
+     "quantity": "Ten values: median",
+     "value": "9.5",
+     "computedBy": "halves (n even)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-T3",
+     "quantity": "Ten values: Q3",
+     "value": "14",
+     "computedBy": "halves (n even)",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-BR",
+     "quantity": "Box plot 40, 55, 62, 70, 95: range",
+     "value": "55",
+     "computedBy": "max − min",
+     "checkedBy": "hand",
+     "passed": true
+    },
+    {
+     "id": "ST03-BQ",
+     "quantity": "Box plot: Q3 − Q1",
+     "value": "15",
+     "computedBy": "Q3 − Q1",
+     "checkedBy": "hand",
+     "passed": true
+    },
+    {
+     "id": "ST03-BN",
+     "quantity": "Box plot from 120 scores: about how many above 70",
+     "value": "30",
+     "computedBy": "25% of 120",
+     "checkedBy": "quarter of 120",
+     "passed": true
+    },
+    {
+     "id": "ST02-eM",
+     "quantity": "Exit: commute mean",
+     "value": "21",
+     "computedBy": "sum/n",
+     "checkedBy": "exact fraction",
+     "passed": true
+    },
+    {
+     "id": "ST02-eMd",
+     "quantity": "Exit: commute median",
+     "value": "18",
+     "computedBy": "middle",
+     "checkedBy": "statistics module",
+     "passed": true
+    },
+    {
+     "id": "ST02-eMR",
+     "quantity": "Exit: midrange",
+     "value": "28.5",
+     "computedBy": "(max + min)/2",
+     "checkedBy": "sorted",
+     "passed": true
+    },
+    {
+     "id": "ST03-X0",
+     "quantity": "Exit data: minimum",
+     "value": "4",
+     "computedBy": "halves including the median",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-X1",
+     "quantity": "Exit data: Q1",
+     "value": "8",
+     "computedBy": "halves including the median",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-X2",
+     "quantity": "Exit data: median",
+     "value": "12",
+     "computedBy": "halves including the median",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-X3",
+     "quantity": "Exit data: Q3",
+     "value": "15",
+     "computedBy": "halves including the median",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    },
+    {
+     "id": "ST03-X4",
+     "quantity": "Exit data: maximum",
+     "value": "30",
+     "computedBy": "halves including the median",
+     "checkedBy": "index arithmetic",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "PR-01+PR-02",
+   "kind": "combined",
+   "lessons": [
+    "PR-01",
+    "PR-02"
+   ],
+   "title": "Counting: the counting principle, permutations, and combinations",
+   "unit": "PR",
+   "demoTool": "Probability Workbench",
+   "focus": "Counts outcomes in stages, then distinguishes ordered selections (permutations) from groups (combinations).",
+   "plan": [
+    {
+     "min": 5,
+     "type": "Opener",
+     "title": "How many outfits?",
+     "instructor": "4 shirts and 3 pants: how many outfits?",
+     "students": "12.",
+     "slide": "4 shirts, 3 pants. How many outfits?"
+    },
+    {
+     "min": 10,
+     "type": "Launch",
+     "title": "Tree diagrams and the counting principle",
+     "instructor": "Draw the tree; add shoes; state the principle.",
+     "students": "24 outfits.",
+     "demo": "outfits"
+    },
+    {
+     "min": 12,
+     "type": "Explore",
+     "title": "Codes and plates",
+     "instructor": "Pairs count PINs with and without repeats and 3-letter, 3-digit plates.",
+     "students": "10,000; 5,040; 17,576,000.",
+     "demo": "pin-codes"
+    },
+    {
+     "min": 13,
+     "type": "Launch",
+     "title": "Does order matter?",
+     "instructor": "Officer slates vs committees from 12 members; each committee appears 3! times among the slates.",
+     "students": "1,320 slates; 220 committees.",
+     "demo": "officers-vs-committee"
+    },
+    {
+     "min": 15,
+     "type": "Explore",
+     "title": "Sort and count",
+     "instructor": "Pairs sort scenario cards (race places, toppings, books, playlists, teams) by \"order matters?\" and count each.",
+     "students": "336; 120; 120; 32,760; 1,365.",
+     "demo": "toppings"
+    },
+    {
+     "min": 10,
+     "type": "Consolidate",
+     "title": "Formulas",
+     "instructor": "Write P(n, r) and C(n, r) with factorials; connect to the counting principle.",
+     "students": "Copy the formulas with one example each."
+    },
+    {
+     "min": 5,
+     "type": "Practice",
+     "title": "Worksheet",
+     "instructor": "Assign pr-008 items.",
+     "students": "Decide, then count."
+    },
+    {
+     "min": 5,
+     "type": "Exit",
+     "title": "Exit ticket",
+     "instructor": "Give the exit ticket.",
+     "students": "Complete the exit ticket individually."
+    }
+   ],
+   "checks": [
+    {
+     "prompt": "How many four-digit PINs have no repeated digit?",
+     "answer": "10 × 9 × 8 × 7 = 5,040."
+    },
+    {
+     "prompt": "How many 3-topping pizzas from 10 toppings?",
+     "answer": "C(10, 3) = 120."
+    }
+   ],
+   "exit": [
+    {
+     "prompt": "A café has 3 sizes, 6 flavors, and 2 milks. How many drinks?",
+     "answer": "36."
+    },
+    {
+     "prompt": "Choose 4 of 9 friends for a trip; then seat 4 of 9 in named seats.",
+     "answer": "C(9, 4) = 126; P(9, 4) = 3,024."
+    }
+   ],
+   "practice": [
+    {
+     "resource": "pr-008",
+     "note": "Counting Practice"
+    }
+   ],
+   "presets": [
+    "outfits",
+    "pin-codes",
+    "officers-vs-committee",
+    "toppings"
+   ],
+   "note": "Compact form (G2-05): one 75-minute meeting covers both lessons. Use it only when the four-unit, 75-minute pathway needs the time; otherwise teach the two lessons separately. Each lesson's own 105T extension still applies.",
+   "mathChecks": [
+    {
+     "id": "PR01-O2",
+     "quantity": "Outfits: 4 shirts × 3 pants",
+     "value": "12",
+     "computedBy": "counting principle",
+     "checkedBy": "list every pair",
+     "passed": true
+    },
+    {
+     "id": "PR01-O3",
+     "quantity": "Outfits: 4 shirts × 3 pants × 2 shoes",
+     "value": "24",
+     "computedBy": "counting principle",
+     "checkedBy": "list every triple",
+     "passed": true
+    },
+    {
+     "id": "PR01-P4",
+     "quantity": "Four-digit PINs (repeats allowed)",
+     "value": "10,000",
+     "computedBy": "10^4",
+     "checkedBy": "enumerate",
+     "passed": true
+    },
+    {
+     "id": "PR01-P4n",
+     "quantity": "Four-digit PINs with no repeated digit",
+     "value": "5,040",
+     "computedBy": "10 × 9 × 8 × 7",
+     "checkedBy": "enumerate permutations",
+     "passed": true
+    },
+    {
+     "id": "PR01-LP",
+     "quantity": "Plates: 3 letters then 3 digits",
+     "value": "17,576,000",
+     "computedBy": "26³ × 10³",
+     "checkedBy": "product of six stages",
+     "passed": true
+    },
+    {
+     "id": "PR02-OF",
+     "quantity": "Officers: president, VP, treasurer from 12",
+     "value": "1,320",
+     "computedBy": "P(12, 3)",
+     "checkedBy": "enumerate ordered triples",
+     "passed": true
+    },
+    {
+     "id": "PR02-CM",
+     "quantity": "Committee of 3 from 12",
+     "value": "220",
+     "computedBy": "C(12, 3)",
+     "checkedBy": "enumerate subsets",
+     "passed": true
+    },
+    {
+     "id": "PR02-RC",
+     "quantity": "Top 3 finishers of 8 runners",
+     "value": "336",
+     "computedBy": "P(8, 3)",
+     "checkedBy": "n!/(n − r)!",
+     "passed": true
+    },
+    {
+     "id": "PR02-TP",
+     "quantity": "Choose 3 of 10 toppings",
+     "value": "120",
+     "computedBy": "C(10, 3)",
+     "checkedBy": "factorial formula",
+     "passed": true
+    },
+    {
+     "id": "PR02-BK",
+     "quantity": "Arrange 5 books on a shelf",
+     "value": "120",
+     "computedBy": "5!",
+     "checkedBy": "enumerate",
+     "passed": true
+    },
+    {
+     "id": "PR02-PL",
+     "quantity": "Playlist: order 4 of 15 songs",
+     "value": "32,760",
+     "computedBy": "P(15, 4)",
+     "checkedBy": "factorials",
+     "passed": true
+    },
+    {
+     "id": "PR02-TM",
+     "quantity": "Team: choose 4 of 15 players",
+     "value": "1,365",
+     "computedBy": "C(15, 4)",
+     "checkedBy": "factorials",
+     "passed": true
+    },
+    {
+     "id": "PR01-E1",
+     "quantity": "Exit: drinks 3 sizes × 6 flavors × 2 milks",
+     "value": "36",
+     "computedBy": "counting principle",
+     "checkedBy": "enumerate",
+     "passed": true
+    },
+    {
+     "id": "PR02-E1",
+     "quantity": "Exit: choose 4 of 9 friends",
+     "value": "126",
+     "computedBy": "C(9, 4)",
+     "checkedBy": "enumerate",
+     "passed": true
+    },
+    {
+     "id": "PR02-E2",
+     "quantity": "Exit: 4 of 9 friends in 4 ordered seats",
+     "value": "3,024",
+     "computedBy": "P(9, 4)",
+     "checkedBy": "enumerate",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "VA-05+VA-06",
+   "kind": "combined",
+   "lessons": [
+    "VA-05",
+    "VA-06"
+   ],
+   "title": "Divisor methods: Jefferson, Adams, Webster, and Huntington-Hill",
+   "unit": "VA",
+   "demoTool": "Apportionment Lab",
+   "focus": "Finds modified divisors for the four divisor methods and compares all five methods on one data set.",
+   "plan": [
+    {
+     "min": 5,
+     "type": "Opener",
+     "title": "Retrieval: Hamilton",
+     "instructor": "Ask for the standard divisor and quotas for 30 RAs and four halls.",
+     "students": "168.67; 10.79, 9.01, 5.57, 4.62.",
+     "slide": "5,060 students, 30 RAs. Standard divisor? Quotas?"
+    },
+    {
+     "min": 10,
+     "type": "Launch",
+     "title": "When rounding down is not enough",
+     "instructor": "Lower quotas add to 28; adjust the divisor so rounding down gives 30 (Jefferson).",
+     "students": "28; d = 156.5 gives 11, 9, 6, 4."
+    },
+    {
+     "min": 15,
+     "type": "Explore",
+     "title": "Three rounding rules",
+     "instructor": "Pairs find divisors for Adams (round up) and Webster (round normally), checking with the Lab.",
+     "students": "Adams d = 185: 10, 9, 6, 5. Webster d = 172: 11, 9, 5, 5.",
+     "demo": "halls-three-methods"
+    },
+    {
+     "min": 10,
+     "type": "Launch",
+     "title": "Huntington-Hill",
+     "instructor": "Introduce the geometric-mean cutoff √(L(L + 1)); note that L = 0 gives cutoff 0.",
+     "students": "√2 = 1.414; √90 = 9.487."
+    },
+    {
+     "min": 15,
+     "type": "Explore",
+     "title": "Compare all five methods",
+     "instructor": "Pairs test d = 250 for Huntington-Hill on the council data and compare all five methods.",
+     "students": "Huntington-Hill 9, 8, 2, 1; Webster 10, 8, 1, 1; Adams 9, 8, 2, 1; Jefferson 10, 8, 1, 1; Hamilton 10, 8, 1, 1.",
+     "demo": "council-compare"
+    },
+    {
+     "min": 10,
+     "type": "Consolidate",
+     "title": "In your own words",
+     "instructor": "Students describe one divisor method in their own words and state which groups it favors.",
+     "students": "Write and share."
+    },
+    {
+     "min": 5,
+     "type": "Practice",
+     "title": "Worksheet",
+     "instructor": "Assign va-014 items.",
+     "students": "Find working divisors."
+    },
+    {
+     "min": 5,
+     "type": "Exit",
+     "title": "Exit ticket",
+     "instructor": "Give the exit ticket.",
+     "students": "Complete the exit ticket individually."
+    }
+   ],
+   "checks": [
+    {
+     "prompt": "Show that d = 185 works for Adams's method for the four halls.",
+     "answer": "The quotas round up to 10, 9, 6, 5, which adds to 30."
+    },
+    {
+     "prompt": "Under Huntington-Hill, does 1.44 round up or down?",
+     "answer": "Up: the cutoff is √2 = 1.414."
+    }
+   ],
+   "exit": [
+    {
+     "prompt": "Groups of 430, 340, and 230 share 10 items. Find the Jefferson, Adams, and Webster apportionments.",
+     "answer": "Jefferson 5, 3, 2; Adams 4, 3, 3; Webster 4, 4, 2."
+    },
+    {
+     "prompt": "Under Huntington-Hill, how do 2.47 and 3.46 round?",
+     "answer": "2.47 up (√6 = 2.449); 3.46 down (√12 = 3.464)."
+    }
+   ],
+   "practice": [
+    {
+     "resource": "va-014",
+     "note": "Apportionment Methods guided worksheet"
+    },
+    {
+     "resource": "pt-004",
+     "note": "PreTeXt notes: Voting and Apportionment"
+    }
+   ],
+   "presets": [
+    "halls-three-methods",
+    "council-compare"
+   ],
+   "note": "Compact form (G2-05): one 75-minute meeting covers both lessons. Use it only when the four-unit, 75-minute pathway needs the time; otherwise teach the two lessons separately. Each lesson's own 105T extension still applies.",
+   "mathChecks": [
+    {
+     "id": "VA05-SD",
+     "quantity": "Standard divisor: 5,060 students ÷ 30 RAs",
+     "value": "168.67",
+     "computedBy": "exact fraction",
+     "checkedBy": "decimal",
+     "passed": true
+    },
+    {
+     "id": "VA05-Q0",
+     "quantity": "Standard quota, Maple Hall",
+     "value": "10.79",
+     "computedBy": "population ÷ s.d.",
+     "checkedBy": "population × seats ÷ total",
+     "passed": true
+    },
+    {
+     "id": "VA05-Q1",
+     "quantity": "Standard quota, Oak Hall",
+     "value": "9.01",
+     "computedBy": "population ÷ s.d.",
+     "checkedBy": "population × seats ÷ total",
+     "passed": true
+    },
+    {
+     "id": "VA05-Q2",
+     "quantity": "Standard quota, Pine Hall",
+     "value": "5.57",
+     "computedBy": "population ÷ s.d.",
+     "checkedBy": "population × seats ÷ total",
+     "passed": true
+    },
+    {
+     "id": "VA05-Q3",
+     "quantity": "Standard quota, Cedar Hall",
+     "value": "4.62",
+     "computedBy": "population ÷ s.d.",
+     "checkedBy": "population × seats ÷ total",
+     "passed": true
+    },
+    {
+     "id": "VA05-LQ",
+     "quantity": "Sum of lower quotas",
+     "value": "28",
+     "computedBy": "round down and add",
+     "checkedBy": "hand",
+     "passed": true
+    },
+    {
+     "id": "VA05-dJ",
+     "quantity": "A Jefferson divisor: 156.5 gives",
+     "value": "11, 9, 6, 4",
+     "computedBy": "round down with d = 156.5",
+     "checkedBy": "matches the method",
+     "passed": true
+    },
+    {
+     "id": "VA05-dA",
+     "quantity": "An Adams divisor: 185 gives",
+     "value": "10, 9, 6, 5",
+     "computedBy": "round up with d = 185",
+     "checkedBy": "matches the method",
+     "passed": true
+    },
+    {
+     "id": "VA05-dW",
+     "quantity": "A Webster divisor: 172 gives",
+     "value": "11, 9, 5, 5",
+     "computedBy": "round normally with d = 172",
+     "checkedBy": "matches the method",
+     "passed": true
+    },
+    {
+     "id": "VA06-G1",
+     "quantity": "Geometric mean of 1 and 2",
+     "value": "1.414",
+     "computedBy": "√(1 × 2)",
+     "checkedBy": "math.sqrt",
+     "passed": true
+    },
+    {
+     "id": "VA06-G9",
+     "quantity": "Geometric mean of 9 and 10",
+     "value": "9.487",
+     "computedBy": "√90",
+     "checkedBy": "power",
+     "passed": true
+    },
+    {
+     "id": "VA06-dH",
+     "quantity": "Huntington-Hill with d = 250",
+     "value": "9, 8, 2, 1",
+     "computedBy": "round with geometric means",
+     "checkedBy": "matches the method",
+     "passed": true
+    },
+    {
+     "id": "VA06-Web",
+     "quantity": "Webster",
+     "value": "10, 8, 1, 1",
+     "computedBy": "divisor search",
+     "checkedBy": "highest averages",
+     "passed": true
+    },
+    {
+     "id": "VA06-Ada",
+     "quantity": "Adams",
+     "value": "9, 8, 2, 1",
+     "computedBy": "divisor search",
+     "checkedBy": "sequential",
+     "passed": true
+    },
+    {
+     "id": "VA06-Jef",
+     "quantity": "Jefferson",
+     "value": "10, 8, 1, 1",
+     "computedBy": "divisor search",
+     "checkedBy": "highest averages",
+     "passed": true
+    },
+    {
+     "id": "VA06-Ham",
+     "quantity": "Hamilton",
+     "value": "10, 8, 1, 1",
+     "computedBy": "largest remainders",
+     "checkedBy": "one item at a time",
+     "passed": true
+    },
+    {
+     "id": "VA05-edJ",
+     "quantity": "Exit: Jefferson with d = 86",
+     "value": "5, 3, 2",
+     "computedBy": "round down",
+     "checkedBy": "matches",
+     "passed": true
+    },
+    {
+     "id": "VA05-edA",
+     "quantity": "Exit: Adams with d = 114",
+     "value": "4, 3, 3",
+     "computedBy": "round up",
+     "checkedBy": "matches",
+     "passed": true
+    },
+    {
+     "id": "VA05-edW",
+     "quantity": "Exit: Webster with d = 97",
+     "value": "4, 4, 2",
+     "computedBy": "round normally",
+     "checkedBy": "matches",
+     "passed": true
+    },
+    {
+     "id": "VA06-e1",
+     "quantity": "Exit: 2.47 under Huntington-Hill (L = 2)",
+     "value": "up",
+     "computedBy": "q² ≥ L(L + 1)",
+     "checkedBy": "q ≥ √(L(L + 1))",
+     "passed": true
+    },
+    {
+     "id": "VA06-g6",
+     "quantity": "Exit: √6",
+     "value": "2.449",
+     "computedBy": "sqrt",
+     "checkedBy": "power",
+     "passed": true
+    },
+    {
+     "id": "VA06-e2",
+     "quantity": "Exit: 3.46 under Huntington-Hill (L = 3)",
+     "value": "down",
+     "computedBy": "q² ≥ L(L + 1)",
+     "checkedBy": "q ≥ √(L(L + 1))",
+     "passed": true
+    },
+    {
+     "id": "VA06-g12",
+     "quantity": "Exit: √12",
+     "value": "3.464",
+     "computedBy": "sqrt",
+     "checkedBy": "power",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "FD-02+FD-03",
+   "kind": "combined",
+   "lessons": [
+    "FD-02",
+    "FD-03"
+   ],
+   "title": "Continuous fair division: Divider-Chooser to Last Diminisher",
+   "unit": "FD",
+   "demoTool": "Fair Division Lab",
+   "focus": "Runs Divider-Chooser and Lone Divider for two and three people, then Last Diminisher and Moving Knife for more, and ends with a method that fails.",
+   "plan": [
+    {
+     "min": 5,
+     "type": "Opener",
+     "title": "Retrieval: Divider-Chooser",
+     "instructor": "Fay cuts the cake into two halves by her values; Eli chooses.",
+     "students": "Fay cuts at 6.67 in; Eli values the parts at $11.00 and $4.00.",
+     "demo": "cake-divider-chooser",
+     "slide": "Fay divides, Eli chooses. Where does Fay cut? Which part does Eli take?"
+    },
+    {
+     "min": 12,
+     "type": "Launch",
+     "title": "Lone Divider (three people)",
+     "instructor": "Dana divides into three pieces worth 6 each to her; Eli and Fay declare acceptable pieces.",
+     "students": "Dana cuts at 6.0 and 9.6 in. Eli declares piece 1; Fay declares pieces 1 and 2.",
+     "demo": "cake-lone-divider-A"
+    },
+    {
+     "min": 10,
+     "type": "Explore",
+     "title": "A conflict",
+     "instructor": "Replace Fay with Gia and resolve the conflict.",
+     "students": "Gia declares piece 1; final: Eli $9.15, Gia $6.30.",
+     "demo": "cake-lone-divider-B"
+    },
+    {
+     "min": 15,
+     "type": "Launch",
+     "title": "Last Diminisher (four people)",
+     "instructor": "Model round 1: Ana cuts a piece worth 3 to her; Dee trims it.",
+     "students": "Ana cuts at 2.00; Dee values it at 4.50 and trims to 1.33.",
+     "demo": "ld-four"
+    },
+    {
+     "min": 13,
+     "type": "Explore",
+     "title": "Moving Knife and a failing method",
+     "instructor": "Pairs read the Moving Knife stop points and test equal thirds chosen in order.",
+     "students": "Eli stops first at 2.22. Equal thirds: Yu 1, Zed 3 (fair share 4).",
+     "demo": "equal-pieces-fail"
+    },
+    {
+     "min": 10,
+     "type": "Consolidate",
+     "title": "In your own words",
+     "instructor": "Students describe Lone Divider and Last Diminisher in their own words and explain why the failing method fails.",
+     "students": "Write and share."
+    },
+    {
+     "min": 5,
+     "type": "Practice",
+     "title": "Worksheet",
+     "instructor": "Assign fd-008 items.",
+     "students": "Apply the methods."
+    },
+    {
+     "min": 5,
+     "type": "Exit",
+     "title": "Exit ticket",
+     "instructor": "Give the exit ticket.",
+     "students": "Complete the exit ticket individually."
+    }
+   ],
+   "checks": [
+    {
+     "prompt": "In Lone Divider, why must the divider cut three pieces of equal value to herself?",
+     "answer": "Whatever piece she ends up with, it is then worth a fair share to her."
+    },
+    {
+     "prompt": "In Last Diminisher, when should a player trim?",
+     "answer": "Only if the piece is worth more than a fair share to them."
+    }
+   ],
+   "exit": [
+    {
+     "prompt": "Gus values the sections 6, 6, 12 and is the first cutter in Last Diminisher with 4 people. Where does he cut?",
+     "answer": "At 4 inches (his fair share is 6)."
+    },
+    {
+     "prompt": "Hana values the sections 2, 2, 8. Should she trim Gus's piece [0, 4]?",
+     "answer": "No: it is worth 2 to her, less than her fair share of 3."
+    }
+   ],
+   "practice": [
+    {
+     "resource": "fd-001",
+     "note": "Intro to Fair Division guided notes"
+    },
+    {
+     "resource": "fd-003",
+     "note": "The Last Diminisher Method"
+    },
+    {
+     "resource": "fd-008",
+     "note": "Fair Division Practice"
+    }
+   ],
+   "presets": [
+    "cake-divider-chooser",
+    "cake-lone-divider-A",
+    "cake-lone-divider-B",
+    "ld-four",
+    "knife-three",
+    "equal-pieces-fail"
+   ],
+   "note": "Compact form (G2-05): one 75-minute meeting covers both lessons. Use it only when the four-unit, 75-minute pathway needs the time; otherwise teach the two lessons separately. Each lesson's own 105T extension still applies.",
+   "mathChecks": [
+    {
+     "id": "FD02-FCUT",
+     "quantity": "Opener: Fay's cut into two halves (by her values)",
+     "value": "6.67",
+     "computedBy": "exact",
+     "checkedBy": "bisection",
+     "passed": true
+    },
+    {
+     "id": "FD02-FL",
+     "quantity": "Opener: Eli's value of the left part",
+     "value": "$11.00",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-FR",
+     "quantity": "Opener: Eli's value of the right part",
+     "value": "$4.00",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-C1",
+     "quantity": "Dana's first cut (inches from the left)",
+     "value": "6.0",
+     "computedBy": "exact cut for $6",
+     "checkedBy": "bisection with numeric integration",
+     "passed": true
+    },
+    {
+     "id": "FD02-C2",
+     "quantity": "Dana's second cut",
+     "value": "9.6",
+     "computedBy": "exact cut for $6",
+     "checkedBy": "bisection with numeric integration",
+     "passed": true
+    },
+    {
+     "id": "FD02-DE",
+     "quantity": "Eli declares",
+     "value": "piece 1",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-DF",
+     "quantity": "Fay declares (scenario A)",
+     "value": "pieces 1 and 2",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-DG",
+     "quantity": "Gia declares (scenario B)",
+     "value": "piece 1",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-EX",
+     "quantity": "Eli: value of part X (0 to Gia's cut)",
+     "value": "$9.15",
+     "computedBy": "exact",
+     "checkedBy": "numeric",
+     "passed": true
+    },
+    {
+     "id": "FD02-GY",
+     "quantity": "Gia: value of part Y",
+     "value": "$6.30",
+     "computedBy": "exact",
+     "checkedBy": "half of combined value",
+     "passed": true
+    },
+    {
+     "id": "FD03-C1",
+     "quantity": "Round 1: Ana cuts a piece worth 3 to her",
+     "value": "2.00",
+     "computedBy": "exact cut",
+     "checkedBy": "hand: chocolate is worth 1.5 per inch to Ana",
+     "passed": true
+    },
+    {
+     "id": "FD03-DeeV",
+     "quantity": "Round 1: Dee's value of Ana's piece [0, 2]",
+     "value": "4.50",
+     "computedBy": "exact",
+     "checkedBy": "grid",
+     "passed": true
+    },
+    {
+     "id": "FD03-C2",
+     "quantity": "Dee trims to a piece worth 3 to Dee",
+     "value": "1.33",
+     "computedBy": "exact cut",
+     "checkedBy": "3 ÷ 2.25 per inch",
+     "passed": true
+    },
+    {
+     "id": "FD03-K1",
+     "quantity": "Knife: first stop (Eli calls stop)",
+     "value": "2.22",
+     "computedBy": "earliest stop among all",
+     "checkedBy": "Eli's own cut",
+     "passed": true
+    },
+    {
+     "id": "FD03-UYu",
+     "quantity": "Failing method: Yu's value",
+     "value": "1",
+     "computedBy": "exact",
+     "checkedBy": "grid",
+     "passed": true
+    },
+    {
+     "id": "FD03-UZed",
+     "quantity": "Failing method: Zed's value",
+     "value": "3",
+     "computedBy": "exact",
+     "checkedBy": "grid",
+     "passed": true
+    },
+    {
+     "id": "FD03-UFf",
+     "quantity": "Failing method: each fair share (12/3)",
+     "value": "4",
+     "computedBy": "total/3",
+     "checkedBy": "exact",
+     "passed": true
+    },
+    {
+     "id": "FD03-eC",
+     "quantity": "Exit: Gus (sections 6, 6, 12) cuts a piece worth 6 (4 people)",
+     "value": "4",
+     "computedBy": "exact cut",
+     "checkedBy": "chocolate is worth 6",
+     "passed": true
+    },
+    {
+     "id": "FD03-eF",
+     "quantity": "Exit: Gus's fair share among 4",
+     "value": "6",
+     "computedBy": "total/4",
+     "checkedBy": "decimal",
+     "passed": true
+    },
+    {
+     "id": "FD03-eH",
+     "quantity": "Exit: Hana (sections 2, 2, 8) values [0, 4]",
+     "value": "2",
+     "computedBy": "exact",
+     "checkedBy": "grid",
+     "passed": true
+    },
+    {
+     "id": "FD03-eHf",
+     "quantity": "Exit: Hana's fair share among 4",
+     "value": "3",
+     "computedBy": "total/4",
+     "checkedBy": "decimal",
+     "passed": true
+    }
+   ]
+  }
+ ]
+}

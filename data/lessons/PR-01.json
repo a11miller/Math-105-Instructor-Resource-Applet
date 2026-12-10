@@ -1,0 +1,381 @@
+{
+ "id": "PR-01",
+ "title": "The fundamental counting principle",
+ "unit": "PR",
+ "status": "Required",
+ "outcomes": [
+  "PR-C1",
+  "PR-C3"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "If a task happens in stages, with a choices for the first stage, b for the second, and so on, the total number of outcomes is a × b × …. Tree diagrams show why: each choice at one stage branches into every choice at the next. Restrictions (no repeats) reduce the choices at later stages.",
+ "whyItMatters": "Counting the possibilities is the first step of every probability question in this unit. It also explains everyday facts: why PINs and passwords are hard to guess, and why menus with a few choices produce many meals.",
+ "prerequisites": [
+  "Multiplying whole numbers and using exponents",
+  "Reading a tree diagram or an organized list",
+  "Careful reading: \"with or without repeats\""
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "pr-008",
+   "use": "Counting practice"
+  },
+  {
+   "resource": "pr-001",
+   "use": "Counting and probability open notes"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: counting"
+  }
+ ],
+ "technology": "Probability Workbench presets \"outfits\" and \"pin-codes\" (Counting module).",
+ "terms": [
+  "stage",
+  "fundamental counting principle",
+  "tree diagram",
+  "with repetition",
+  "without repetition"
+ ],
+ "misconceptions": [
+  {
+   "error": "Adding the choices instead of multiplying.",
+   "why": "Combining feels like adding.",
+   "response": "4 + 3 + 2 = 9, but the tree diagram for shirts, pants, and shoes has 24 branches."
+  },
+  {
+   "error": "Ignoring \"no repeats\".",
+   "why": "The restriction is in one word.",
+   "response": "Four-digit PINs: 10,000 with repeats, 5,040 without."
+  },
+  {
+   "error": "Counting a \"none\" option as impossible.",
+   "why": "\"Optional\" is not seen as a choice.",
+   "response": "If dessert is optional, there are 4 + 1 = 5 dessert choices: 75 meals instead of 60."
+  }
+ ],
+ "facilitation": [
+  "What are the stages? How many choices at each?",
+  "Draw the first two levels of the tree. What does each path represent?",
+  "Does the number of choices change from stage to stage? Why?",
+  "Would adding a \"none\" option change the count?",
+  "How many more codes does one extra character allow?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench",
+  "presets": [
+   {
+    "id": "outfits",
+    "title": "Outfits: 4 shirts, 3 pants, 2 pairs of shoes",
+    "inputs": {
+     "stages": [
+      4,
+      3,
+      2
+     ]
+    },
+    "explore": "Enter the stages; add a fourth stage (2 jackets) and predict the change.",
+    "explain": "Multiply the choices at each stage.",
+    "interpret": "\"How many outfits?\" (24) \"With 2 jackets too?\" (48)",
+    "evaluate": "Predict the effect of adding one more shirt."
+   },
+   {
+    "id": "pin-codes",
+    "title": "Four-digit PINs with no repeated digit",
+    "inputs": {
+     "stages": [
+      10,
+      9,
+      8,
+      7
+     ]
+    },
+    "explore": "Compare 10, 10, 10, 10 with 10, 9, 8, 7.",
+    "explain": "Each stage has one fewer choice when digits cannot repeat.",
+    "interpret": "\"How many PINs are possible with and without repeats?\" (10,000 and 5,040)",
+    "evaluate": "Predict the count for a 6-digit PIN with repeats."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "How many outfits?",
+    "instructor": "Ask: \"4 shirts and 3 pants: how many outfits?\" Collect answers and methods.",
+    "students": "Find 12 by listing or drawing.",
+    "slide": "4 shirts, 3 pants. How many different outfits?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Tree diagrams",
+    "instructor": "Draw the tree for shirts and pants; add a shoes stage. State the counting principle.",
+    "students": "12 paths, then 24.",
+    "demo": "outfits"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Codes and plates",
+    "instructor": "Pairs count PINs with and without repeats and license plates with 3 letters then 3 digits.",
+    "students": "PINs 10,000 and 5,040; plates 17,576,000.",
+    "demo": "pin-codes"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Reading the scenario",
+    "instructor": "Model careful reading: optional stages, repeats, and order of stages. Work the menu problem.",
+    "students": "Menu: 60; with optional dessert: 75."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign pr-008 counting-principle items.",
+    "students": "Identify stages and multiply."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "How many outfits?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "12."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Tree diagrams",
+    "instructor": "Tree for shirts and pants, then shoes.",
+    "students": "24.",
+    "demo": "outfits"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Codes and plates",
+    "instructor": "Count PINs, plates, and 6-character codes.",
+    "students": "5,040; 17,576,000; 2,176,782,336.",
+    "demo": "pin-codes"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Reading the scenario",
+    "instructor": "Optional stages, repeats, and order; the menu problem.",
+    "students": "60; 75."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Design a code",
+    "instructor": "Groups design a \"secure\" code rule and count how many codes it allows; then pr-008 items.",
+    "students": "Count the codes for your rule."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Why passwords are long",
+    "instructor": "Compare 4-digit PINs with 6-character codes.",
+    "students": "Explain the difference."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "A meal has 3 appetizers, 5 entrées, and 4 desserts. How many meals have one of each?",
+   "answer": "3 × 5 × 4 = 60."
+  },
+  {
+   "prompt": "How many four-digit PINs have no repeated digit?",
+   "answer": "10 × 9 × 8 × 7 = 5,040."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A café has 3 sizes, 6 flavors, and 2 milk options. How many different drinks are there?",
+   "answer": "3 × 6 × 2 = 36."
+  },
+  {
+   "prompt": "How many three-digit lock codes use three different digits?",
+   "answer": "10 × 9 × 8 = 720."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute 26³ and 10 × 9 × 8 mentally or with a calculator."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: a tree for 2 coats and 5 hats (10). Students then count shirts, pants, and shoes (24)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student adds 4 + 3 + 2 = 9, and another ignores \"no repeats\" for PINs. Students fix both (24; 5,040)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-008",
+   "note": "Counting Practice"
+  },
+  {
+   "resource": "pr-002",
+   "note": "Intro to Counting Methods (handwritten notes)"
+  }
+ ],
+ "accessibility": [
+  "Probability Workbench tables have row and column headers that screen readers announce.",
+  "Give probabilities as a fraction, a decimal, and a percent, so students can work in the form they read best.",
+  "Physical materials (coins, dice, cards) have a text or table alternative in the tool.",
+  "Tree diagrams are also given as organized lists, which screen readers read in order."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-C1": "Evaluate counting problems using the fundamental counting principle.",
+  "PR-C3": "Read and interpret counting scenarios, being able to apply correct counting methods."
+ },
+ "resources": [
+  "pr-008",
+  "pr-001",
+  "pt-003"
+ ],
+ "mathChecks": [
+  {
+   "id": "PR01-O2",
+   "quantity": "Outfits: 4 shirts × 3 pants",
+   "value": "12",
+   "computedBy": "counting principle",
+   "checkedBy": "list every pair",
+   "passed": true
+  },
+  {
+   "id": "PR01-O3",
+   "quantity": "Outfits: 4 shirts × 3 pants × 2 shoes",
+   "value": "24",
+   "computedBy": "counting principle",
+   "checkedBy": "list every triple",
+   "passed": true
+  },
+  {
+   "id": "PR01-J",
+   "quantity": "Outfits with 2 jackets as a fourth stage",
+   "value": "48",
+   "computedBy": "counting principle",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-P4",
+   "quantity": "Four-digit PINs (repeats allowed)",
+   "value": "10,000",
+   "computedBy": "10^4",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-P4n",
+   "quantity": "Four-digit PINs with no repeated digit",
+   "value": "5,040",
+   "computedBy": "10 × 9 × 8 × 7",
+   "checkedBy": "enumerate permutations",
+   "passed": true
+  },
+  {
+   "id": "PR01-LP",
+   "quantity": "Plates: 3 letters then 3 digits",
+   "value": "17,576,000",
+   "computedBy": "26³ × 10³",
+   "checkedBy": "product of six stages",
+   "passed": true
+  },
+  {
+   "id": "PR01-M1",
+   "quantity": "Meals: 3 appetizers × 5 entrées × 4 desserts",
+   "value": "60",
+   "computedBy": "counting principle",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-M2",
+   "quantity": "Meals when dessert is optional (4 desserts or none)",
+   "value": "75",
+   "computedBy": "3 × 5 × (4 + 1)",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-PW",
+   "quantity": "Six-character codes from 26 letters and 10 digits",
+   "value": "2,176,782,336",
+   "computedBy": "36^6",
+   "checkedBy": "product",
+   "passed": true
+  },
+  {
+   "id": "PR01-W1",
+   "quantity": "Error: adding stages 4 + 3 + 2",
+   "value": "9",
+   "computedBy": "sum",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR01-E1",
+   "quantity": "Exit: drinks 3 sizes × 6 flavors × 2 milks",
+   "value": "36",
+   "computedBy": "counting principle",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-E2",
+   "quantity": "Exit: three-digit lock codes with no repeats",
+   "value": "720",
+   "computedBy": "10 × 9 × 8",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR01-T1",
+   "quantity": "T-hour: 2 coats × 5 hats",
+   "value": "10",
+   "computedBy": "counting principle",
+   "checkedBy": "enumerate",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 13
+ }
+}

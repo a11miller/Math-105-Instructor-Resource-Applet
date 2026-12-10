@@ -1,0 +1,559 @@
+{
+ "id": "VA-07",
+ "title": "Apportionment paradoxes and the limits of apportionment",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-A6",
+  "VA-A7",
+  "VA-A7a",
+  "VA-A7b",
+  "VA-A7c",
+  "VA-A8"
+ ],
+ "reviewOutcomes": [
+  "VA-A2a",
+  "VA-A4"
+ ],
+ "bigIdea": "Hamilton's method always satisfies the quota rule but can produce paradoxes: adding an item can cost a group an item (Alabama), a faster-growing group can lose an item to a slower one (Population), and adding a new group with its fair share can shift items between existing groups (New-States). Divisor methods avoid these paradoxes but can break the quota rule. No method avoids every paradox and always satisfies the quota rule, so there is no perfect apportionment method.",
+ "whyItMatters": "These paradoxes really happened in U.S. House apportionments (the Alabama paradox appeared in the 1880 census calculations). Knowing the trade-off lets students judge any method used to share seats, staff, or funding.",
+ "prerequisites": [
+  "Hamilton's method and the quota rule (VA-04)",
+  "Divisor methods (VA-05, VA-06)",
+  "Percent change"
+ ],
+ "prereqLessons": [
+  "VA-04",
+  "VA-05",
+  "VA-06"
+ ],
+ "materials": [
+  {
+   "resource": "va-016",
+   "use": "Flaws of apportionment methods worksheet"
+  },
+  {
+   "resource": "va-017",
+   "use": "Flaws of apportionment methods guided notes"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: apportionment paradoxes"
+  }
+ ],
+ "technology": "Apportionment Lab presets \"buses-alabama\", \"dorms-population\", and \"new-hall\" (Before-and-after comparison).",
+ "terms": [
+  "Alabama paradox",
+  "population paradox",
+  "New-States paradox",
+  "quota rule",
+  "no perfect apportionment method (Balinski–Young)"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"More items can only help every group.\"",
+   "why": "Intuition about sharing more.",
+   "response": "With 10 buses: 5, 3, 2; with 11: 6, 4, 1. Route C loses a bus because the fractional parts reorder (quotas 1.41 → 1.55)."
+  },
+  {
+   "error": "\"A group that grows faster can only gain.\"",
+   "why": "Growth feels like it earns seats.",
+   "response": "Dorm C grew 14.61% and Dorm A grew 13.99%, yet Dorm C goes from 3 tutors to 2 while Dorm A goes from 5 to 6."
+  },
+  {
+   "error": "Thinking a paradox means Hamilton made an arithmetic error.",
+   "why": "Surprising results feel wrong.",
+   "response": "Recompute: every step is correct. The paradox is a property of the method, not a mistake."
+  },
+  {
+   "error": "\"Divisor methods are perfect because they avoid paradoxes.\"",
+   "why": "They fix the problems just studied.",
+   "response": "Divisor methods can break the quota rule (VA-04 Jefferson teaser). Every method gives something up."
+  }
+ ],
+ "facilitation": [
+  "How can one more bus make Route C worse off?",
+  "Which dorm grew faster? Which one gained a tutor?",
+  "Why does adding Hall C change Hall B's count?",
+  "Which is worse: breaking the quota rule or allowing paradoxes? For whom?",
+  "What does \"no perfect method\" mean for a real council?"
+ ],
+ "demo": {
+  "tool": "Apportionment Lab",
+  "presets": [
+   {
+    "id": "buses-alabama",
+    "title": "Alabama paradox: 10 vs 11 shuttle buses for three routes (made-up riders)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Route A",
+       "population": 1850
+      },
+      {
+       "name": "Route B",
+       "population": 1200
+      },
+      {
+       "name": "Route C",
+       "population": 500
+      }
+     ],
+     "seats": 10,
+     "afterSeats": 11
+    },
+    "explore": "Show the before-and-after table.",
+    "explain": "Quotas with 10 and 11 buses; the leftover bus goes to different routes.",
+    "interpret": "\"Which route loses a bus when the fleet grows?\" (Route C: 5, 3, 2 → 6, 4, 1.)",
+    "evaluate": "Predict whether Jefferson's method would show the same paradox."
+   },
+   {
+    "id": "dorms-population",
+    "title": "Population paradox: 10 tutors, three dorms whose populations change (made-up)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Dorm A",
+       "population": 1930
+      },
+      {
+       "name": "Dorm B",
+       "population": 660
+      },
+      {
+       "name": "Dorm C",
+       "population": 890
+      }
+     ],
+     "seats": 10,
+     "afterPops": [
+      2200,
+      690,
+      1020
+     ]
+    },
+    "explore": "Show the growth column and the before-and-after allocations.",
+    "explain": "Growth percents and both Hamilton apportionments.",
+    "interpret": "\"Which dorm grew fastest, and what happened to it?\" (Dorm C grew 14.61% and lost a tutor.)",
+    "evaluate": "Predict the result if Dorm C grew by 20% instead."
+   },
+   {
+    "id": "new-hall",
+    "title": "New-States paradox: a new hall opens with its share of RAs (made-up)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Hall A",
+       "population": 1810
+      },
+      {
+       "name": "Hall B",
+       "population": 300
+      }
+     ],
+     "seats": 11,
+     "newPop": 880,
+     "addSeats": 5
+    },
+    "explore": "Add Hall C with 5 RAs (its share at the old divisor) and compare.",
+    "explain": "The old standard divisor and Hall C's share; both apportionments.",
+    "interpret": "\"Hall C brought its own RAs. Why does Hall B lose one?\" (Before 9, 2; after 10, 1, 5.)",
+    "evaluate": "Predict whether the paradox happens if Hall C brings 4 RAs instead."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "A puzzle",
+    "instructor": "Show the shuttle example: with 10 buses Route C gets 2; with 11 buses it gets 1. Ask: is that possible?",
+    "students": "Recompute both with Hamilton's method: 5, 3, 2 and 6, 4, 1.",
+    "slide": "10 buses: Route C gets 2. 11 buses: Route C gets 1. How?",
+    "demo": "buses-alabama"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "The Alabama paradox",
+    "instructor": "Show both quota rows and the ordering of fractional parts.",
+    "students": "Quotas with 10: 5.21, 3.38, 1.41; with 11: 5.73, 3.72, 1.55."
+   },
+   {
+    "min": 14,
+    "type": "Explore",
+    "title": "Population and New-States paradoxes",
+    "instructor": "Groups work one paradox each with the presets and report the before-and-after tables.",
+    "students": "Dorms: 5, 2, 3 → 6, 2, 2 (growth 13.99%, 4.55%, 14.61%). Halls: 9, 2 → 10, 1, 5 (Hall C's share 4.59 at the old divisor 191.82).",
+    "demo": "dorms-population"
+   },
+   {
+    "min": 9,
+    "type": "Consolidate",
+    "title": "No perfect method",
+    "instructor": "Contrast: Hamilton keeps the quota rule but allows paradoxes; divisor methods avoid the paradoxes but can break the quota rule (Balinski–Young).",
+    "students": "Jefferson for the buses: 6, 3, 1 and 6, 4, 1 (no Alabama paradox)."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign va-016 or va-017 items.",
+    "students": "Identify and explain each paradox."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "A puzzle",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "5, 3, 2; 6, 4, 1.",
+    "demo": "buses-alabama"
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "The Alabama paradox",
+    "instructor": "Quotas and fractional parts with 10 and 11 buses.",
+    "students": "1.41 → 1.55."
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Population and New-States paradoxes",
+    "instructor": "Jigsaw: each group becomes expert on one paradox, then teaches it.",
+    "students": "5, 2, 3 → 6, 2, 2; 9, 2 → 10, 1, 5.",
+    "demo": "new-hall"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "No perfect method",
+    "instructor": "The trade-off between the quota rule and paradoxes; the historical Alabama paradox.",
+    "students": "6, 3, 1 and 6, 4, 1."
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Recommend a method",
+    "instructor": "Groups recommend a method for a made-up university senate, naming the flaw they accept; then va-016 items.",
+    "students": "Write a recommendation."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Which flaw matters most?",
+    "instructor": "Ask students to rank the three paradoxes and the quota rule by how unfair they seem.",
+    "students": "Rank and justify."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Explain the Alabama paradox using the shuttle example.",
+   "answer": "With 10 buses Hamilton gives 5, 3, 2; with 11 buses it gives 6, 4, 1. Adding a bus cost Route C a bus."
+  },
+  {
+   "prompt": "Which dorm shows the population paradox, and why is it a paradox?",
+   "answer": "Dorm C grew 14.61% (faster than Dorm A's 13.99%) but lost a tutor while Dorm A gained one."
+  },
+  {
+   "prompt": "What does \"there is no perfect apportionment method\" mean?",
+   "answer": "No method can always satisfy the quota rule and also avoid every paradox; each method gives up something."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Groups of 580, 290, and 130 share 7 items, then 8 items. Use Hamilton's method for both.",
+   "answer": "7 items (quotas 4.1, 2.0, 0.9): 4, 2, 1. 8 items (quotas 4.6, 2.3, 1.0): 5, 2, 1."
+  },
+  {
+   "prompt": "Does this example show the Alabama paradox? Explain.",
+   "answer": "No: no group loses an item when the total goes from 7 to 8."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute the percent change from 1,930 to 2,200 and from 890 to 1,020."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the shuttle Alabama paradox (5, 3, 2 → 6, 4, 1). Students then redo the dorm example (5, 2, 3 → 6, 2, 2)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student says the Alabama paradox is caused by a rounding mistake. Students show, with exact quotas, that the arithmetic is correct and name the real cause."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-016",
+   "note": "Flaws of Apportionment Methods worksheet"
+  },
+  {
+   "resource": "va-017",
+   "note": "Flaws of Apportionment Methods guided notes"
+  }
+ ],
+ "accessibility": [
+  "Apportionment Lab tables show every quota and the rounding rule in words.",
+  "Groups are named, and the table is the primary display (charts are secondary).",
+  "Students may use a calculator, a spreadsheet, or the tool; the divisor search is also shown step by step.",
+  "Each paradox is shown as a before-and-after table with a change column and a sentence naming the paradox."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-A6": "Understand the limitations of apportionment methods.",
+  "VA-A7": "Justify criteria that constitutes a fair apportionment method, including but not limited to:",
+  "VA-A7a": "Alabama paradox.",
+  "VA-A7b": "Population paradox.",
+  "VA-A7c": "New-States paradox.",
+  "VA-A8": "Understand and explain that there is no perfect apportionment method.",
+  "VA-A2a": "Understand and explain the quota rule.",
+  "VA-A4": "Compare and contrast apportionment methods."
+ },
+ "resources": [
+  "va-016",
+  "va-017",
+  "pt-004"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA07-A10",
+   "quantity": "Buses, Hamilton, 10 buses",
+   "value": "5, 3, 2",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-A11",
+   "quantity": "Buses, Hamilton, 11 buses",
+   "value": "6, 4, 1",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-qa0",
+   "quantity": "Quota with 10 buses, Route A",
+   "value": "5.21",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-qa1",
+   "quantity": "Quota with 10 buses, Route B",
+   "value": "3.38",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-qa2",
+   "quantity": "Quota with 10 buses, Route C",
+   "value": "1.41",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-qb0",
+   "quantity": "Quota with 11 buses, Route A",
+   "value": "5.73",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-qb1",
+   "quantity": "Quota with 11 buses, Route B",
+   "value": "3.72",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-qb2",
+   "quantity": "Quota with 11 buses, Route C",
+   "value": "1.55",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-B0",
+   "quantity": "Dorms before (10 tutors)",
+   "value": "5, 2, 3",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-B1",
+   "quantity": "Dorms after population change",
+   "value": "6, 2, 2",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-g0",
+   "quantity": "Growth of Dorm A",
+   "value": "13.99%",
+   "computedBy": "(new − old)/old",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA07-g1",
+   "quantity": "Growth of Dorm B",
+   "value": "4.55%",
+   "computedBy": "(new − old)/old",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA07-g2",
+   "quantity": "Growth of Dorm C",
+   "value": "14.61%",
+   "computedBy": "(new − old)/old",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA07-N0",
+   "quantity": "Halls before (11 RAs)",
+   "value": "9, 2",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-N1",
+   "quantity": "After adding Hall C (880) with 5 more RAs",
+   "value": "10, 1, 5",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-SDh",
+   "quantity": "Old standard divisor 2,110 ÷ 11",
+   "value": "191.82",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA07-SH",
+   "quantity": "Hall C's share at the old divisor",
+   "value": "4.59",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA07-JW",
+   "quantity": "Jefferson for the buses with 10 and 11 (no Alabama paradox)",
+   "value": "6, 3, 1 and 6, 4, 1",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages",
+   "passed": true
+  },
+  {
+   "id": "VA07-ex0",
+   "quantity": "Exit: 3 groups 580, 290, 130 with 7 items (Hamilton)",
+   "value": "4, 2, 1",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-ex1",
+   "quantity": "Exit: with 8 items",
+   "value": "5, 2, 1",
+   "computedBy": "largest remainders",
+   "checkedBy": "one at a time",
+   "passed": true
+  },
+  {
+   "id": "VA07-e70",
+   "quantity": "Exit: quota with 7 items, group 1",
+   "value": "4.1",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-e71",
+   "quantity": "Exit: quota with 7 items, group 2",
+   "value": "2.0",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-e72",
+   "quantity": "Exit: quota with 7 items, group 3",
+   "value": "0.9",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-e80",
+   "quantity": "Exit: quota with 8 items, group 1",
+   "value": "4.6",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-e81",
+   "quantity": "Exit: quota with 8 items, group 2",
+   "value": "2.3",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA07-e82",
+   "quantity": "Exit: quota with 8 items, group 3",
+   "value": "1.0",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 26
+ }
+}

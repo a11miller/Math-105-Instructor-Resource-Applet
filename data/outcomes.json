@@ -1,0 +1,1836 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "note": "Outcome wording is verbatim from the course outcome documents; displayWording only normalizes spelling. VA-A3e was added by coordinator decision.",
+ "courseObjectives": [
+  {
+   "id": "OBJ-1",
+   "wording": "Students will be able to present and defend mathematical arguments while solving real world problems using skills derived from fields such as algebra, geometry, statistics, and probability."
+  },
+  {
+   "id": "OBJ-2",
+   "wording": "Students will develop quantitative literacy through problem solving, modeling, as well as analyzing information, misinformation, and data."
+  },
+  {
+   "id": "OBJ-3",
+   "wording": "Students will engage in interpreting and analyzing, both real world and qualitative problems as well as translating them into mathematical language while understanding the limitations of mathematical models and tools used."
+  },
+  {
+   "id": "OBJ-4",
+   "wording": "Students will gain confidence applying foundational skills in quantitative literacy including but not limited to reinforcing algebraic and mathematical reasoning skills as well as building connections necessary for applying mathematical justifications."
+  }
+ ],
+ "broadOutcomes": [
+  {
+   "id": "BO-GF-1",
+   "unit": "GF",
+   "wording": "Understand the principles of linear growth.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-GF-2",
+   "unit": "GF",
+   "wording": "Understand the principles of exponential growth.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-GF-3",
+   "unit": "GF",
+   "wording": "Apply growth models to personal finance applications.",
+   "cmarIds": [
+    "CMAR-3",
+    "CMAR-4",
+    "CMAR-5"
+   ]
+  },
+  {
+   "id": "BO-ST-1",
+   "unit": "ST",
+   "wording": "Attain basic data comprehension.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4",
+    "CMAR-6"
+   ]
+  },
+  {
+   "id": "BO-ST-2",
+   "unit": "ST",
+   "wording": "Understand, apply, and interpret basic statistical measures.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4",
+    "CMAR-6"
+   ]
+  },
+  {
+   "id": "BO-ST-3",
+   "unit": "ST",
+   "wording": "Understand basic principles of the normal distribution.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4",
+    "CMAR-6"
+   ]
+  },
+  {
+   "id": "BO-ST-4",
+   "unit": "ST",
+   "wording": "Use given data and tools to make appropriate inferences.",
+   "cmarIds": [
+    "CMAR-3",
+    "CMAR-4",
+    "CMAR-5",
+    "CMAR-6"
+   ]
+  },
+  {
+   "id": "BO-PR-1",
+   "unit": "PR",
+   "wording": "Understand basic principles of counting.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-PR-2",
+   "unit": "PR",
+   "wording": "Understand basic principles of probability theory.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-PR-3",
+   "unit": "PR",
+   "wording": "Connect probabilistic and statistical methods.",
+   "cmarIds": [
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-VA-1",
+   "unit": "VA",
+   "wording": "Understand and apply voting methods.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-VA-2",
+   "unit": "VA",
+   "wording": "Understand limitations in voting methods.",
+   "cmarIds": [
+    "CMAR-4",
+    "CMAR-5"
+   ]
+  },
+  {
+   "id": "BO-VA-3",
+   "unit": "VA",
+   "wording": "Understand and apply apportionment methods.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-VA-4",
+   "unit": "VA",
+   "wording": "Understand limitation in apportioned methods.",
+   "cmarIds": [
+    "CMAR-4",
+    "CMAR-5"
+   ]
+  },
+  {
+   "id": "BO-VA-5",
+   "unit": "VA",
+   "wording": "Understand basic principles of gerrymandering.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-FD-1",
+   "unit": "FD",
+   "wording": "Apply fair division methods to continuously divisible scenarios.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-2",
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  },
+  {
+   "id": "BO-FD-2",
+   "unit": "FD",
+   "wording": "Apply fair division methods to discretely divisible scenarios.",
+   "cmarIds": [
+    "CMAR-1",
+    "CMAR-2",
+    "CMAR-3",
+    "CMAR-4"
+   ]
+  }
+ ],
+ "coreCMAR": [
+  {
+   "id": "CMAR-1",
+   "wording": "Understand the intellectual foundations, conceptual frameworks, and methodologies of mathematics."
+  },
+  {
+   "id": "CMAR-2",
+   "wording": "Interpret and draw inference from mathematical models such as formulae, graphs, tables, and schematics."
+  },
+  {
+   "id": "CMAR-3",
+   "wording": "Generalize from specific patterns of events and phenomena to more abstract principles, and to proceed from abstract principles to specific applications."
+  },
+  {
+   "id": "CMAR-4",
+   "wording": "Appreciate the breadth of mathematical applications and their foundations."
+  },
+  {
+   "id": "CMAR-5",
+   "wording": "Recognize the limitations of mathematical models."
+  },
+  {
+   "id": "CMAR-6",
+   "wording": "Recognize the appropriate use, as well as misuse, of statistics."
+  }
+ ],
+ "outcomes": [
+  {
+   "id": "GF-L1",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Understand linear growth in recursive, explicit, and visual form.",
+   "displayWording": "Understand linear growth in recursive, explicit, and visual form.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-L2",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Model linear growth applications using a recursive or explicit growth formula.",
+   "displayWording": "Model linear growth applications using a recursive or explicit growth formula.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-L3",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Apply algebraic techniques to solving linear growth models for initial amount, growth rate, growth period.",
+   "displayWording": "Apply algebraic techniques to solving linear growth models for initial amount, growth rate, growth period.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-1",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-L4",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "In particular, students will be able to apply linear growth models to simple interest finance problems, for example:",
+   "displayWording": "In particular, students will be able to apply linear growth models to simple interest finance problems, for example:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-L4a",
+   "parentId": "GF-L4",
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Model simple interest bank accounts and loan.",
+   "displayWording": "Model simple interest bank accounts and loan.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-L4b",
+   "parentId": "GF-L4",
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Analyze a simple interest model given the equation by identifying key features.",
+   "displayWording": "Analyze a simple interest model given the equation by identifying key features.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-L4c",
+   "parentId": "GF-L4",
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Solve the simple interest formula for principal, rate, and time.",
+   "displayWording": "Solve the simple interest formula for principal, rate, and time.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-L4d",
+   "parentId": "GF-L4",
+   "unit": "GF",
+   "subtopic": "Linear Growth Models",
+   "wording": "Understand the impact of interest rates.",
+   "displayWording": "Understand the impact of interest rates.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E1",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Understand exponential growth in recursive, explicit, and visual form.",
+   "displayWording": "Understand exponential growth in recursive, explicit, and visual form.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-E2",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Differentiate between linear and exponential growth.",
+   "displayWording": "Differentiate between linear and exponential growth.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E3",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Model exponential growth applications using a recursive or explicit formula.",
+   "displayWording": "Model exponential growth applications using a recursive or explicit formula.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E4",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Apply algebraic techniques to solving exponential growth models for initial amount, growth rate, and growth period.",
+   "displayWording": "Apply algebraic techniques to solving exponential growth models for initial amount, growth rate, and growth period.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-E5",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:",
+   "displayWording": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E5a",
+   "parentId": "GF-E5",
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Model compound interest bank accounts and loans.",
+   "displayWording": "Model compound interest bank accounts and loans.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E5b",
+   "parentId": "GF-E5",
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Analyze a compound interest formula given the equation by identifying key features.",
+   "displayWording": "Analyze a compound interest formula given the equation by identifying key features.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-E5c",
+   "parentId": "GF-E5",
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Solve the compound interest formula for principal, rate, and time.",
+   "displayWording": "Solve the compound interest formula for principal, rate, and time.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-E5d",
+   "parentId": "GF-E5",
+   "unit": "GF",
+   "subtopic": "Exponential Growth Models",
+   "wording": "Understand the impacts of compounding periods, interest rates, and contrasts to simple interest models.",
+   "displayWording": "Understand the impacts of compounding periods, interest rates, and contrasts to simple interest models.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-F1",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Further Exponential Finance Models",
+   "wording": "Understand annuities and their differences from one-time deposits (aka CDs).",
+   "displayWording": "Understand annuities and their differences from one-time deposits (aka CDs).",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-F2",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Further Exponential Finance Models",
+   "wording": "Understand how loans (ex. cars, student loans, mortgages) are applied and how to rationalize financial options.",
+   "displayWording": "Understand how loans (ex. cars, student loans, mortgages) are applied and how to rationalize financial options.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-F3",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Further Exponential Finance Models",
+   "wording": "Apply algebraic techniques to solve for unknown quantities, for example, regular payment and the future values of annuities or loans.",
+   "displayWording": "Apply algebraic techniques to solve for unknown quantities, for example, regular payment and the future values of annuities or loans.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "GF-F4",
+   "parentId": null,
+   "unit": "GF",
+   "subtopic": "Further Exponential Finance Models",
+   "wording": "(Optional) Understand how compounding applies to credit cards.",
+   "displayWording": "(Optional) Understand how compounding applies to credit cards.",
+   "status": "Optional",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "GF-F4a",
+   "parentId": "GF-F4",
+   "unit": "GF",
+   "subtopic": "Further Exponential Finance Models",
+   "wording": "Explain the difficulties and fallacies of minimum payments.",
+   "displayWording": "Explain the difficulties and fallacies of minimum payments.",
+   "status": "Optional",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-GF-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-D1",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Data Comprehension",
+   "wording": "Understand and define basic statistical terms (i.e. population, sample, parameter, sampling bias, etc.).",
+   "displayWording": "Understand and define basic statistical terms (i.e. population, sample, parameter, sampling bias, etc.).",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-1",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-D2",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Data Comprehension",
+   "wording": "Display and organize data using frequency distributions, histograms, and box and whisker plots.",
+   "displayWording": "Display and organize data using frequency distributions, histograms, and box and whisker plots.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-1",
+   "objectiveIds": [
+    "OBJ-2"
+   ]
+  },
+  {
+   "id": "ST-M1",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Calculate the following statistical measures given a data set:",
+   "displayWording": "Calculate the following statistical measures given a data set:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M1a",
+   "parentId": "ST-M1",
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Mean, median, and mode.",
+   "displayWording": "Mean, median, and mode.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M1b",
+   "parentId": "ST-M1",
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Range and mid-range.",
+   "displayWording": "Range and mid-range.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M1c",
+   "parentId": "ST-M1",
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Five number summary.",
+   "displayWording": "Five number summary.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M1d",
+   "parentId": "ST-M1",
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Variance and standard deviation (by hand and with technology).",
+   "displayWording": "Variance and standard deviation (by hand and with technology).",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M2",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Calculate appropriate statistical measures given graphical displays of data sets.",
+   "displayWording": "Calculate appropriate statistical measures given graphical displays of data sets.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-M3",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Describe what each statistical measure represents in context of its data set.",
+   "displayWording": "Describe what each statistical measure represents in context of its data set.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-M4",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Statistical Measures",
+   "wording": "Contrast calculated statistical measure for a data set.",
+   "displayWording": "Contrast calculated statistical measure for a data set.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2"
+   ]
+  },
+  {
+   "id": "ST-N1",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Normal Distribution",
+   "wording": "Apply and interpret the Empirical Rule.",
+   "displayWording": "Apply and interpret the Empirical Rule.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-N2",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Normal Distribution",
+   "wording": "Calculate and interpret a data item's z-score from the standard normal distribution and in the context of the data.",
+   "displayWording": "Calculate and interpret a data item's z-score from the standard normal distribution and in the context of the data.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "ST-I1",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Identify key features of data sets given frequency distributions or histograms.",
+   "displayWording": "Identify key features of data sets given frequency distributions or histograms.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-I2",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Interpret the spread of a data set from a box and whisker plot.",
+   "displayWording": "Interpret the spread of a data set from a box and whisker plot.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-I3",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Compare, contrast, and analyze statistical measures for related data sets.",
+   "displayWording": "Compare, contrast, and analyze statistical measures for related data sets.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-I4",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Use statistical measures to make predictions about future data.",
+   "displayWording": "Use statistical measures to make predictions about future data.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-I5",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Analyze normally distributed data by interpreting percentiles/probabilities, comparing, and contrasting similar data sets.",
+   "displayWording": "Analyze normally distributed data by interpreting percentiles/probabilities, comparing, and contrasting similar data sets.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "ST-I6",
+   "parentId": null,
+   "unit": "ST",
+   "subtopic": "Inferences",
+   "wording": "Explore misuses of data and data representation.",
+   "displayWording": "Explore misuses of data and data representation.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-ST-4",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "PR-C1",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Counting Methods",
+   "wording": "Evaluate counting problems using the fundamental counting principle.",
+   "displayWording": "Evaluate counting problems using the fundamental counting principle.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-C2",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Counting Methods",
+   "wording": "Understand, define, and evaluate a permutation and combination.",
+   "displayWording": "Understand, define, and evaluate a permutation and combination.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-1",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-C3",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Counting Methods",
+   "wording": "Read and interpret counting scenarios, being able to apply correct counting methods.",
+   "displayWording": "Read and interpret counting scenarios, being able to apply correct counting methods.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "PR-P1",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Understand the connections between probability and percentages.",
+   "displayWording": "Understand the connections between probability and percentages.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P2",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Determine the event space and sample space for a given experiment.",
+   "displayWording": "Determine the event space and sample space for a given experiment.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P3",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Understand and apply the general probability formula.",
+   "displayWording": "Understand and apply the general probability formula.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Evaluate probability, theoretical and empirical, these include;",
+   "displayWording": "Evaluate probability, theoretical and empirical, these include;",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4a",
+   "parentId": "PR-P4",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Compliments.",
+   "displayWording": "Complements.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4b",
+   "parentId": "PR-P4",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Or probabilities.",
+   "displayWording": "Or probabilities.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4c",
+   "parentId": "PR-P4",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "And probabilities.",
+   "displayWording": "And probabilities.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4d",
+   "parentId": "PR-P4",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Given probability.",
+   "displayWording": "Given probability.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P4e",
+   "parentId": "PR-P4",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Evaluate from a contingency table.",
+   "displayWording": "Evaluate from a contingency table.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "PR-P5",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Determine when events are mutually exclusive.",
+   "displayWording": "Determine when events are mutually exclusive.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "PR-P6",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Determine when events are independent or dependent.",
+   "displayWording": "Determine when events are independent or dependent.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "PR-P7",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Apply counting methods to determine the number of outcomes in an event space or sample space.",
+   "displayWording": "Apply counting methods to determine the number of outcomes in an event space or sample space.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-2",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "PR-P8",
+   "parentId": null,
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "(Encouraged) Calculate expected value.",
+   "displayWording": "(Encouraged) Calculate expected value.",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "PR-P8a",
+   "parentId": "PR-P8",
+   "unit": "PR",
+   "subtopic": "Probability",
+   "wording": "Understand expected value and its meaning when applied to a game (gambling).",
+   "displayWording": "Understand expected value and its meaning when applied to a game (gambling).",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-PR-3",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-V1",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Interpret and understand preference ballots and tables.",
+   "displayWording": "Interpret and understand preference ballots and tables.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-2"
+   ]
+  },
+  {
+   "id": "VA-V2",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Apply voting methods, including but not limited to:",
+   "displayWording": "Apply voting methods, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-V2a",
+   "parentId": "VA-V2",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Plurality method.",
+   "displayWording": "Plurality method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V2b",
+   "parentId": "VA-V2",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Borda Count method.",
+   "displayWording": "Borda Count method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-V2c",
+   "parentId": "VA-V2",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Plurality with Elimination method.",
+   "displayWording": "Plurality with Elimination method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V2d",
+   "parentId": "VA-V2",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Pairwise Comparison method.",
+   "displayWording": "Pairwise Comparison method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-V3",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Compare and contrast voting methods.",
+   "displayWording": "Compare and contrast voting methods.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-V4",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Convey the voting method in their own words.",
+   "displayWording": "Convey the voting method in their own words.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V5",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Understand the limitations of voting methods.",
+   "displayWording": "Understand the limitations of voting methods.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-V6",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Justify criteria that constitutes a fair election, including but not limited to:",
+   "displayWording": "Justify criteria that constitutes a fair election, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-V6a",
+   "parentId": "VA-V6",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Majority criterion.",
+   "displayWording": "Majority criterion.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V6b",
+   "parentId": "VA-V6",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Head-to-Head criterion.",
+   "displayWording": "Head-to-Head criterion.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V6c",
+   "parentId": "VA-V6",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Monotonicity criterion.",
+   "displayWording": "Monotonicity criterion.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V6d",
+   "parentId": "VA-V6",
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Irrelevant Alternatives criterion.",
+   "displayWording": "Irrelevant Alternatives criterion.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-V7",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Methods",
+   "wording": "Understand and explain that there is no perfect voting system.",
+   "displayWording": "Understand and explain that there is no perfect voting system.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A1",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Explain in their own words the idea of an apportionment problem.",
+   "displayWording": "Explain in their own words the idea of an apportionment problem.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A2",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Understand and calculate; standard divisors, standard quotas, modified divisors, and modified (upper and lower) quotas.",
+   "displayWording": "Understand and calculate; standard divisors, standard quotas, modified divisors, and modified (upper and lower) quotas.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A2a",
+   "parentId": "VA-A2",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Understand and explain the quota rule.",
+   "displayWording": "Understand and explain the quota rule.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A3",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Apply apportionment methods, including but not limited to:",
+   "displayWording": "Apply apportionment methods, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A3a",
+   "parentId": "VA-A3",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Hamilton’s method.",
+   "displayWording": "Hamilton’s method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A3b",
+   "parentId": "VA-A3",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Jefferson’s method.",
+   "displayWording": "Jefferson’s method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A3c",
+   "parentId": "VA-A3",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Adam’s method.",
+   "displayWording": "Adams’s method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A3d",
+   "parentId": "VA-A3",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Webster’s method.",
+   "displayWording": "Webster’s method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A3e",
+   "parentId": "VA-A3",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Huntington-Hill method.",
+   "displayWording": "Huntington-Hill method.",
+   "status": "Required (within selected unit)",
+   "origin": "Coordinator addition (decision CR-07)",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "VA-A4",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Compare and contrast apportionment methods.",
+   "displayWording": "Compare and contrast apportionment methods.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A5",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Convey the apportionment method in their own words.",
+   "displayWording": "Convey the apportionment method in their own words.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-3",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-A6",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Understand the limitations of apportionment methods.",
+   "displayWording": "Understand the limitations of apportionment methods.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A7",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Justify criteria that constitutes a fair apportionment method, including but not limited to:",
+   "displayWording": "Justify criteria that constitutes a fair apportionment method, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-A7a",
+   "parentId": "VA-A7",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Alabama paradox.",
+   "displayWording": "Alabama paradox.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-A7b",
+   "parentId": "VA-A7",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Population paradox.",
+   "displayWording": "Population paradox.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-A7c",
+   "parentId": "VA-A7",
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "New-States paradox.",
+   "displayWording": "New-States paradox.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "VA-A8",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Apportionment Methods",
+   "wording": "Understand and explain that there is no perfect apportionment method.",
+   "displayWording": "Understand and explain that there is no perfect apportionment method.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-4",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-G1",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Districts and Gerrymandering (optional, but encouraged)",
+   "wording": "Understand the impact and importance of voting districts.",
+   "displayWording": "Understand the impact and importance of voting districts.",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-5",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-G2",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Districts and Gerrymandering (optional, but encouraged)",
+   "wording": "Understand and interpret Gerrymandering and its political impacts.",
+   "displayWording": "Understand and interpret Gerrymandering and its political impacts.",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-5",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-G3",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Districts and Gerrymandering (optional, but encouraged)",
+   "wording": "Interpret rules for boundary drawing.",
+   "displayWording": "Interpret rules for boundary drawing.",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-5",
+   "objectiveIds": [
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "VA-G4",
+   "parentId": null,
+   "unit": "VA",
+   "subtopic": "Voting Districts and Gerrymandering (optional, but encouraged)",
+   "wording": "Conceptualize the mathematics connections to voting districts and gerrymandering.",
+   "displayWording": "Conceptualize the mathematics connections to voting districts and gerrymandering.",
+   "status": "Encouraged",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-VA-5",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "FD-B1",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Basic Principles",
+   "wording": "Describe and identify a fair share.",
+   "displayWording": "Describe and identify a fair share.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-B2",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Basic Principles",
+   "wording": "Express fairness properties of a basic fair division; envy free, Pareto optima, and equitable.",
+   "displayWording": "Express fairness properties of a basic fair division; envy free, Pareto optimal, and equitable.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "FD-B3",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Basic Principles",
+   "wording": "Calculate fair shares based on preferences.",
+   "displayWording": "Calculate fair shares based on preferences.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-C1",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Describe a continuously divisible scenario.",
+   "displayWording": "Describe a continuously divisible scenario.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "FD-C2",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Apply fair division methods, including but not limited to:",
+   "displayWording": "Apply fair division methods, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-C2a",
+   "parentId": "FD-C2",
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Divider-Chooser.",
+   "displayWording": "Divider-Chooser.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-C2b",
+   "parentId": "FD-C2",
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Lone Divider.",
+   "displayWording": "Lone Divider.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-C2c",
+   "parentId": "FD-C2",
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Last Diminisher.",
+   "displayWording": "Last Diminisher.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-C2d",
+   "parentId": "FD-C2",
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Moving Knife.",
+   "displayWording": "Moving Knife.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-C3",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Convey fair division methods in their own words.",
+   "displayWording": "Convey fair division methods in their own words.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-C4",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Continuously Divisible",
+   "wording": "Express or give examples of a method that does not result in a fair share.",
+   "displayWording": "Express or give examples of a method that does not result in a fair share.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-1",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "FD-D1",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Describe a discretely divisible scenario.",
+   "displayWording": "Describe a discretely divisible scenario.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-3"
+   ]
+  },
+  {
+   "id": "FD-D2",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Apply fair division methods, including but not limited to:",
+   "displayWording": "Apply fair division methods, including but not limited to:",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-D2a",
+   "parentId": "FD-D2",
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Sealed Bids.",
+   "displayWording": "Sealed Bids.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-D2b",
+   "parentId": "FD-D2",
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Adjusted Winner.",
+   "displayWording": "Adjusted Winner.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1",
+    "OBJ-4"
+   ]
+  },
+  {
+   "id": "FD-D3",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Convey fair division methods in their own words.",
+   "displayWording": "Convey fair division methods in their own words.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-1"
+   ]
+  },
+  {
+   "id": "FD-D4",
+   "parentId": null,
+   "unit": "FD",
+   "subtopic": "Discretely Divisible",
+   "wording": "Understand how bidding unfairly can backfire.",
+   "displayWording": "Understand how bidding unfairly can backfire.",
+   "status": "Required (within selected unit)",
+   "origin": "Outcome document",
+   "broadOutcomeId": "BO-FD-2",
+   "objectiveIds": [
+    "OBJ-2",
+    "OBJ-3"
+   ]
+  }
+ ]
+}

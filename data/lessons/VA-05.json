@@ -1,0 +1,556 @@
+{
+ "id": "VA-05",
+ "title": "Divisor methods: Jefferson, Adams, and Webster",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-A2",
+  "VA-A3b",
+  "VA-A3c",
+  "VA-A3d",
+  "VA-A5"
+ ],
+ "reviewOutcomes": [
+  "VA-A1",
+  "VA-A2a"
+ ],
+ "bigIdea": "Divisor methods replace the standard divisor with a modified divisor, chosen so that the rounded quotas add up exactly to the number of items. Jefferson rounds every modified quota down, Adams rounds every one up, and Webster rounds in the usual way (0.5 and above rounds up). The rounding rule decides which groups the method tends to favor.",
+ "whyItMatters": "The U.S. House has been apportioned with Jefferson's and Webster's methods, and the same question arises whenever a fixed number of seats, staff, or devices must be shared in proportion to size. Each method is a different idea of \"fair rounding\".",
+ "prerequisites": [
+  "Standard divisor and standard quotas, lower and upper quotas (VA-04)",
+  "Hamilton's method (VA-04)",
+  "Rounding down, up, and to the nearest whole number"
+ ],
+ "prereqLessons": [
+  "VA-04"
+ ],
+ "materials": [
+  {
+   "resource": "va-014",
+   "use": "Apportionment methods guided worksheet"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: divisor methods"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Apportionment chapter"
+  }
+ ],
+ "technology": "Apportionment Lab preset \"halls-three-methods\" (with the \"Try a modified divisor\" box) and the VA-04 preset \"tutors-compare\".",
+ "terms": [
+  "modified divisor",
+  "modified quota",
+  "Jefferson's method (round down)",
+  "Adams's method (round up)",
+  "Webster's method (round to nearest)",
+  "divisor method"
+ ],
+ "table": {
+  "caption": "Made-up data: 30 resident advisors for four residence halls",
+  "header": [
+   "Hall",
+   "Students",
+   "Standard quota",
+   "Jefferson",
+   "Adams",
+   "Webster"
+  ],
+  "rows": [
+   [
+    "Maple Hall",
+    "1,820",
+    "10.79",
+    "11",
+    "10",
+    "11"
+   ],
+   [
+    "Oak Hall",
+    "1,520",
+    "9.01",
+    "9",
+    "9",
+    "9"
+   ],
+   [
+    "Pine Hall",
+    "940",
+    "5.57",
+    "6",
+    "6",
+    "5"
+   ],
+   [
+    "Cedar Hall",
+    "780",
+    "4.62",
+    "4",
+    "5",
+    "5"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Using the standard divisor with Jefferson's or Adams's rounding.",
+   "why": "The standard divisor worked for Hamilton.",
+   "response": "Rounding the standard quotas down gives only 28 RAs; rounding up gives 32. A divisor method changes the divisor until the total is exactly 30."
+  },
+  {
+   "error": "Adjusting the divisor in the wrong direction.",
+   "why": "It is not obvious how d affects the quotas.",
+   "response": "A smaller divisor makes every quota larger (more items); a larger divisor makes them smaller. Jefferson needs d below s.d.; Adams needs d above."
+  },
+  {
+   "error": "Expecting one \"correct\" modified divisor.",
+   "why": "Textbook answers show one value.",
+   "response": "Any divisor in an interval works; the Apportionment Lab shows the whole interval for each method."
+  },
+  {
+   "error": "Rounding 0.5 down in Webster's method.",
+   "why": "Mixed rounding conventions.",
+   "response": "Webster rounds 0.5 and above up, as in ordinary rounding."
+  }
+ ],
+ "facilitation": [
+  "If the total is too small, should the divisor go up or down?",
+  "Which halls gain under Jefferson compared with Adams? Why?",
+  "Explain Webster's method to a classmate in your own words.",
+  "Is every result within the lower and upper quotas here?",
+  "Which method would a small hall prefer? A large one?"
+ ],
+ "demo": {
+  "tool": "Apportionment Lab",
+  "presets": [
+   {
+    "id": "halls-three-methods",
+    "title": "30 resident advisors for four halls: Jefferson, Adams, Webster (made-up data)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Maple Hall",
+       "population": 1820
+      },
+      {
+       "name": "Oak Hall",
+       "population": 1520
+      },
+      {
+       "name": "Pine Hall",
+       "population": 940
+      },
+      {
+       "name": "Cedar Hall",
+       "population": 780
+      }
+     ],
+     "seats": 30,
+     "methods": [
+      "Jefferson",
+      "Adams",
+      "Webster"
+     ]
+    },
+    "explore": "Show the table of quotas and the three results; type divisors 156.5, 185, and 172 into the \"Try a modified divisor\" box.",
+    "explain": "For each method, the Lab finds the interval of divisors whose rounded quotas add to 30.",
+    "interpret": "\"Which hall gets an extra RA under Adams compared with Jefferson, and why?\" (Cedar Hall: Adams rounds up, which helps small groups; Jefferson 11, 9, 6, 4, Adams 10, 9, 6, 5.)",
+    "evaluate": "Predict the Webster result before revealing it."
+   },
+   {
+    "id": "tutors-compare",
+    "title": "Teaser from VA-04: a method that breaks the quota rule",
+    "inputs": {},
+    "explore": "Revisit the VA-04 tutors example with Jefferson.",
+    "explain": "Jefferson gives the largest course more than its upper quota.",
+    "interpret": "\"Which group breaks the quota rule, and how?\"",
+    "evaluate": "Predict whether Webster would break it here."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Hamilton",
+    "instructor": "Ask for the standard divisor and standard quotas for the four halls (30 RAs).",
+    "students": "s.d. = 168.67; quotas 10.79, 9.01, 5.57, 4.62.",
+    "slide": "5,060 students, 30 RAs. Standard divisor? Each hall's quota?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "When rounding down is not enough",
+    "instructor": "Round every quota down: only 28 RAs. Ask how to change the divisor so that rounding down gives exactly 30.",
+    "students": "Lower quotas add to 28; try smaller divisors; with d = 156.5 the quotas are 11.63, 9.71, 6.01, 4.98."
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "Three rounding rules",
+    "instructor": "Pairs find a working divisor for Jefferson (round down), Adams (round up), and Webster (round normally), then check with the preset.",
+    "students": "Jefferson d = 156.5: 11, 9, 6, 4. Adams d = 185: 10, 9, 6, 5. Webster d = 172: 11, 9, 5, 5.",
+    "demo": "halls-three-methods"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Comparing and describing the methods",
+    "instructor": "Put the three results side by side; discuss who is favored; students write each method in their own words (VA-A5).",
+    "students": "Jefferson 11, 9, 6, 4; Adams 10, 9, 6, 5; Webster 11, 9, 5, 5."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign va-014 divisor-method items.",
+    "students": "Find a modified divisor for each method."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Hamilton",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "168.67; 10.79, 9.01, 5.57, 4.62."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "When rounding down is not enough",
+    "instructor": "Rounding down gives 28; adjust the divisor.",
+    "students": "28; d = 156.5."
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Three rounding rules",
+    "instructor": "Pairs find divisors for all three methods and check with the Lab.",
+    "students": "11, 9, 6, 4; 10, 9, 6, 5; 11, 9, 5, 5.",
+    "demo": "halls-three-methods"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Comparing and describing the methods",
+    "instructor": "Side-by-side comparison; revisit the VA-04 Jefferson teaser.",
+    "students": "11, 9, 6, 4; 10, 9, 6, 5; 11, 9, 5, 5.",
+    "demo": "tutors-compare"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Divisor relay",
+    "instructor": "Teams race to find a working divisor for a new made-up data set, one method per teammate; then va-014 items.",
+    "students": "Find and verify divisors."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Who benefits?",
+    "instructor": "Ask which method a large hall would lobby for, and which a small one would.",
+    "students": "Justify with the results."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "With the standard divisor, Jefferson's rounding gives too few RAs. Should the modified divisor be larger or smaller?",
+   "answer": "Smaller: a smaller divisor makes every quota larger."
+  },
+  {
+   "prompt": "Show that d = 185 works for Adams's method.",
+   "answer": "Quotas 1,820/185, 1,520/185, 940/185, 780/185 round up to 10, 9, 6, 5, which adds to 30."
+  },
+  {
+   "prompt": "Describe Webster's method in your own words.",
+   "answer": "Find a divisor so that rounding each quota to the nearest whole number (0.5 rounds up) gives exactly the number of items."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Three groups of 430, 340, and 230 share 10 items. Find the standard divisor and the Jefferson, Adams, and Webster apportionments.",
+   "answer": "s.d. = 100. Jefferson (d = 86): 5, 3, 2. Adams (d = 114): 4, 3, 3. Webster (d = 97): 4, 4, 2."
+  },
+  {
+   "prompt": "Which group does Adams's method help most here? Why?",
+   "answer": "The smallest group (230): rounding up favors small groups. Adams 4, 3, 3 vs Jefferson 5, 3, 2; Webster gives 4, 4, 2."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Round 5.57 down, up, and to the nearest whole number; do the same for 4.62."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: Jefferson with d = 156.5 (11, 9, 6, 4). Students then check Webster with d = 172 (11, 9, 5, 5)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student uses the standard divisor and rounds down, gets 28 RAs, and stops. Students explain what to do next and finish the problem."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-014",
+   "note": "Apportionment Methods guided worksheet"
+  },
+  {
+   "resource": "pt-004",
+   "note": "PreTeXt notes: Voting and Apportionment"
+  }
+ ],
+ "accessibility": [
+  "Apportionment Lab tables show every quota and the rounding rule in words.",
+  "Groups are named, and the table is the primary display (charts are secondary).",
+  "Students may use a calculator, a spreadsheet, or the tool; the divisor search is also shown step by step.",
+  "The \"Modified divisors that work\" table states each interval in words, so the search can be followed without the chart."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-A2": "Understand and calculate; standard divisors, standard quotas, modified divisors, and modified (upper and lower) quotas.",
+  "VA-A3b": "Jefferson’s method.",
+  "VA-A3c": "Adam’s method.",
+  "VA-A3d": "Webster’s method.",
+  "VA-A5": "Convey the apportionment method in their own words.",
+  "VA-A1": "Explain in their own words the idea of an apportionment problem.",
+  "VA-A2a": "Understand and explain the quota rule."
+ },
+ "resources": [
+  "va-014",
+  "pt-004",
+  "oer-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA05-SD",
+   "quantity": "Standard divisor: 5,060 students ÷ 30 RAs",
+   "value": "168.67",
+   "computedBy": "exact fraction",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA05-Q0",
+   "quantity": "Standard quota, Maple Hall",
+   "value": "10.79",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA05-Q1",
+   "quantity": "Standard quota, Oak Hall",
+   "value": "9.01",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA05-Q2",
+   "quantity": "Standard quota, Pine Hall",
+   "value": "5.57",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA05-Q3",
+   "quantity": "Standard quota, Cedar Hall",
+   "value": "4.62",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA05-LQ",
+   "quantity": "Sum of lower quotas",
+   "value": "28",
+   "computedBy": "round down and add",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA05-J",
+   "quantity": "Jefferson",
+   "value": "11, 9, 6, 4",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages (D'Hondt)",
+   "passed": true
+  },
+  {
+   "id": "VA05-A",
+   "quantity": "Adams's",
+   "value": "10, 9, 6, 5",
+   "computedBy": "divisor search",
+   "checkedBy": "sequential: start at 1 each",
+   "passed": true
+  },
+  {
+   "id": "VA05-W",
+   "quantity": "Webster",
+   "value": "11, 9, 5, 5",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages (Sainte-Laguë)",
+   "passed": true
+  },
+  {
+   "id": "VA05-dJ",
+   "quantity": "A Jefferson divisor: 156.5 gives",
+   "value": "11, 9, 6, 4",
+   "computedBy": "round down with d = 156.5",
+   "checkedBy": "matches the method",
+   "passed": true
+  },
+  {
+   "id": "VA05-dA",
+   "quantity": "An Adams divisor: 185 gives",
+   "value": "10, 9, 6, 5",
+   "computedBy": "round up with d = 185",
+   "checkedBy": "matches the method",
+   "passed": true
+  },
+  {
+   "id": "VA05-dW",
+   "quantity": "A Webster divisor: 172 gives",
+   "value": "11, 9, 5, 5",
+   "computedBy": "round normally with d = 172",
+   "checkedBy": "matches the method",
+   "passed": true
+  },
+  {
+   "id": "VA05-sJ",
+   "quantity": "Jefferson with the standard divisor: total",
+   "value": "28",
+   "computedBy": "round down at s.d.",
+   "checkedBy": "lower quotas",
+   "passed": true
+  },
+  {
+   "id": "VA05-sA",
+   "quantity": "Adams with the standard divisor: total",
+   "value": "32",
+   "computedBy": "round up at s.d.",
+   "checkedBy": "upper quotas",
+   "passed": true
+  },
+  {
+   "id": "VA05-mJ0",
+   "quantity": "Modified quota with d = 156.5, Maple Hall",
+   "value": "11.63",
+   "computedBy": "division",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA05-mJ1",
+   "quantity": "Modified quota with d = 156.5, Oak Hall",
+   "value": "9.71",
+   "computedBy": "division",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA05-mJ2",
+   "quantity": "Modified quota with d = 156.5, Pine Hall",
+   "value": "6.01",
+   "computedBy": "division",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA05-mJ3",
+   "quantity": "Modified quota with d = 156.5, Cedar Hall",
+   "value": "4.98",
+   "computedBy": "division",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "VA05-eSD",
+   "quantity": "Exit: standard divisor 1,000 ÷ 10",
+   "value": "100",
+   "computedBy": "division",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA05-eJ",
+   "quantity": "Exit: Jefferson",
+   "value": "5, 3, 2",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages",
+   "passed": true
+  },
+  {
+   "id": "VA05-eA",
+   "quantity": "Exit: Adams",
+   "value": "4, 3, 3",
+   "computedBy": "divisor search",
+   "checkedBy": "sequential",
+   "passed": true
+  },
+  {
+   "id": "VA05-eW",
+   "quantity": "Exit: Webster",
+   "value": "4, 4, 2",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages",
+   "passed": true
+  },
+  {
+   "id": "VA05-edJ",
+   "quantity": "Exit: Jefferson with d = 86",
+   "value": "5, 3, 2",
+   "computedBy": "round down",
+   "checkedBy": "matches",
+   "passed": true
+  },
+  {
+   "id": "VA05-edA",
+   "quantity": "Exit: Adams with d = 114",
+   "value": "4, 3, 3",
+   "computedBy": "round up",
+   "checkedBy": "matches",
+   "passed": true
+  },
+  {
+   "id": "VA05-edW",
+   "quantity": "Exit: Webster with d = 97",
+   "value": "4, 4, 2",
+   "computedBy": "round normally",
+   "checkedBy": "matches",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 25
+ }
+}

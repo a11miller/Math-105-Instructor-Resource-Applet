@@ -1,0 +1,783 @@
+{
+ "id": "FD-04",
+ "proto": 9,
+ "representative": "One discretely divisible fair-division method",
+ "title": "Sealed Bids",
+ "unit": "FD",
+ "status": "Required",
+ "outcomes": [
+  "FD-D2",
+  "FD-D2a",
+  "FD-D3",
+  "FD-D4"
+ ],
+ "reviewOutcomes": [
+  "FD-B1",
+  "FD-D1"
+ ],
+ "focusMethod": "Sealed Bids",
+ "bigIdea": "In the Sealed Bids method, each person bids on every item; items go to the highest bidders, and cash payments settle the differences so that everyone receives at least their fair share by their own bids. Any surplus is split equally, so everyone does better than a fair share. Bidding dishonestly is a gamble that can backfire.",
+ "whyItMatters": "Estates, business break-ups, and roommates moving out all involve indivisible items. Sealed Bids shows how money can make a division of indivisible items fair (OBJ-1, OBJ-3).",
+ "prerequisites": [
+  "Fair share as 1/N of a person's own total value (FD-01)",
+  "Discretely vs continuously divisible (FD-01)",
+  "Adding, subtracting, and dividing dollar amounts; positive and negative balances",
+  "Reading a table of bids"
+ ],
+ "prereqLessons": [
+  "FD-01"
+ ],
+ "materials": [
+  {
+   "resource": "fd-004",
+   "use": "The Sealed Bids Method worksheet"
+  },
+  {
+   "resource": "fd-008",
+   "use": "Fair Division Practice (Sealed Bids items)"
+  },
+  {
+   "resource": "pt-005",
+   "use": "Accessible course notes: Sealed Bids"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Reading: Math in Society, Fair Division chapter"
+  }
+ ],
+ "technology": "Fair Division Lab presets \"cabin-sealed-bids\", \"cabin-strategic-bid\", and \"roommates-check\"; calculator for totals.",
+ "terms": [
+  "sealed bid",
+  "fair share",
+  "initial allocation",
+  "holding pile",
+  "surplus",
+  "final allocation",
+  "discretely divisible"
+ ],
+ "table": {
+  "caption": "Sealed bids (made-up): three cousins dividing items from a family cabin they are selling",
+  "columns": [
+   "Item",
+   "Ava",
+   "Ben",
+   "Cam"
+  ],
+  "rows": [
+   [
+    "Boat",
+    "$9,000",
+    "$7,500",
+    "$8,400"
+   ],
+   [
+    "Piano",
+    "$2,400",
+    "$3,300",
+    "$2,700"
+   ],
+   [
+    "Kayaks",
+    "$900",
+    "$1,200",
+    "$1,500"
+   ],
+   [
+    "Painting",
+    "$1,200",
+    "$600",
+    "$900"
+   ],
+   [
+    "Total",
+    "$13,500",
+    "$12,600",
+    "$13,500"
+   ],
+   [
+    "Fair share (÷ 3)",
+    "$4,500",
+    "$4,200",
+    "$4,500"
+   ]
+  ]
+ },
+ "exitTable": {
+  "caption": "Exit ticket (made-up): two roommates moving out",
+  "columns": [
+   "Item",
+   "Roommate 1",
+   "Roommate 2"
+  ],
+  "rows": [
+   [
+    "TV",
+    "$300",
+    "$360"
+   ],
+   [
+    "Couch",
+    "$240",
+    "$150"
+   ],
+   [
+    "Desk",
+    "$90",
+    "$120"
+   ],
+   [
+    "Gaming chair",
+    "$150",
+    "$90"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Computing one fair share from everyone's bids combined.",
+   "why": "Earlier fair-share problems had one total.",
+   "response": "Each person's fair share comes from their own bids: Ava $4,500, Ben $4,200, Cam $4,500."
+  },
+  {
+   "error": "Mixing up \"pays in\" and \"takes out\".",
+   "why": "Signs are easy to flip.",
+   "response": "Rule: items worth more than your fair share → you pay the difference in; worth less → you take the difference out. Write each line as \"received − fair share\" and read the sign."
+  },
+  {
+   "error": "Forgetting to split the surplus.",
+   "why": "The initial allocation feels finished.",
+   "response": "After the initial allocation, $1,800 is left in the pile; each cousin gets $600 more."
+  },
+  {
+   "error": "Thinking the item winner pays their bid to the others.",
+   "why": "It sounds like an auction.",
+   "response": "Ava does not pay $9,000 for the boat; she pays the difference between what she received ($10,200) and her fair share ($4,500), minus her surplus share."
+  },
+  {
+   "error": "\"Bidding higher than my true value gets me more money.\"",
+   "why": "Inflating a bid raises your own fair share.",
+   "response": "It can, but only if you do not win the item. Ben bidding $9,300 on a boat he values at $7,500 wins it and ends $1,300 worse off than bidding honestly."
+  }
+ ],
+ "facilitation": [
+  "Why is each cousin's fair share different?",
+  "Ava receives items she values at $10,200. Is that fair to the others? What must happen?",
+  "Where does the surplus come from?",
+  "Check: does each person end up with at least a fair share by their own bids? By how much more?",
+  "If you knew the others' bids, could you game the method? What is the risk if you guess wrong?",
+  "Explain Sealed Bids in four steps to someone who missed class."
+ ],
+ "demo": {
+  "tool": "Fair Division Lab (discrete)",
+  "presets": [
+   {
+    "id": "cabin-sealed-bids",
+    "title": "Three cousins, four items (made-up bids)",
+    "inputs": {
+     "players": [
+      "Ava",
+      "Ben",
+      "Cam"
+     ],
+     "items": [
+      "Boat",
+      "Piano",
+      "Kayaks",
+      "Painting"
+     ],
+     "bids": {
+      "Ava": {
+       "Boat": 9000,
+       "Piano": 2400,
+       "Kayaks": 900,
+       "Painting": 1200
+      },
+      "Ben": {
+       "Boat": 7500,
+       "Piano": 3300,
+       "Kayaks": 1200,
+       "Painting": 600
+      },
+      "Cam": {
+       "Boat": 8400,
+       "Piano": 2700,
+       "Kayaks": 1500,
+       "Painting": 900
+      }
+     }
+    },
+    "explore": "Change any bid and watch fair shares, winners, payments, and the surplus update.",
+    "explain": "Fair shares $4,500, $4,200, $4,500; winners Ava, Ben, Cam, Ava; initial payments Ava pays $5,700, Ben takes $900, Cam takes $3,000; surplus $1,800, $600 each.",
+    "interpret": "Final: Ava keeps the boat and painting and pays $5,100; Ben keeps the piano and receives $1,500; Cam keeps the kayaks and receives $3,600. Each ends $600 above a fair share by their own bids.",
+    "evaluate": "Predict who pays in and who takes out before revealing."
+   },
+   {
+    "id": "cabin-strategic-bid",
+    "title": "Ben shades his boat bid",
+    "inputs": {
+     "truth": {
+      "Ava": {
+       "Boat": 9000,
+       "Piano": 2400,
+       "Kayaks": 900,
+       "Painting": 1200
+      },
+      "Ben": {
+       "Boat": 7500,
+       "Piano": 3300,
+       "Kayaks": 1200,
+       "Painting": 600
+      },
+      "Cam": {
+       "Boat": 8400,
+       "Piano": 2700,
+       "Kayaks": 1500,
+       "Painting": 900
+      }
+     },
+     "player": "Ben",
+     "item": "Boat",
+     "bidsToTry": [
+      7500,
+      8400,
+      9300
+     ]
+    },
+    "explore": "Slide Ben's boat bid from $7,500 to $9,500; the outcome is scored by Ben's true values.",
+    "explain": "Honest: $4,800. Bid $8,400: $5,000 (a $200 gain, because Ava still wins the boat). Bid $9,300: Ben wins the boat and ends at $3,500.",
+    "interpret": "Overbidding helps only if you guess the others' bids correctly; guessing wrong costs Ben $1,300 here (FD-D4).",
+    "evaluate": "Predict the bid at which Ben's strategy backfires (above Ava's $9,000)."
+   },
+   {
+    "id": "roommates-check",
+    "title": "Exit-ticket self-check (two roommates)",
+    "inputs": {
+     "players": [
+      "Roommate 1",
+      "Roommate 2"
+     ],
+     "items": [
+      "TV",
+      "Couch",
+      "Desk",
+      "Gaming chair"
+     ],
+     "bids": {
+      "Roommate 1": {
+       "TV": 300,
+       "Couch": 240,
+       "Desk": 90,
+       "Gaming chair": 150
+      },
+      "Roommate 2": {
+       "TV": 360,
+       "Couch": 150,
+       "Desk": 120,
+       "Gaming chair": 90
+      }
+     }
+    },
+    "explore": "Used after the exit ticket.",
+    "explain": "Same steps as above.",
+    "interpret": "Roommate 1 receives $60; Roommate 2 pays $60.",
+    "evaluate": "Self-check."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: fair share",
+    "instructor": "Show the bid table. Ask each cousin's total and fair share.",
+    "students": "Totals $13,500, $12,600, $13,500; fair shares $4,500, $4,200, $4,500.",
+    "slide": "Three cousins, four items. Each person's total and fair share?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Who gets what?",
+    "instructor": "Award each item to the highest bidder. Ask: \"Ava gets items worth $10,200 to her. What should happen?\" Introduce the holding pile.",
+    "students": "Winners: Ava, Ben, Cam, Ava. Ava pays in $5,700.",
+    "prompts": [
+     "Is it fair that Ava keeps both items for nothing?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Initial and final allocation",
+    "instructor": "Pairs compute each cousin's payment in or out, the surplus, and the final cash. Confirm with \"cabin-sealed-bids\".",
+    "students": "Ben takes out $900, Cam takes out $3,000; surplus $1,800; final: Ava pays $5,100, Ben receives $1,500, Cam receives $3,600.",
+    "demo": "cabin-sealed-bids"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Why everyone does better than fair",
+    "instructor": "Show that each cousin ends at fair share + $600 by their own bids: Ava $5,100, Ben $4,800, Cam $5,100. Then run \"cabin-strategic-bid\" to show how a dishonest bid can backfire.",
+    "students": "Verify the final values; record Ben's outcomes: honest $4,800, $8,400 bid $5,000, $9,300 bid $3,500.",
+    "demo": "cabin-strategic-bid"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn",
+    "instructor": "Assign a Sealed Bids problem from fd-004 or fd-008.",
+    "students": "Complete the four steps and check the cash balances to zero."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the roommates exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: fair share",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Fair shares $4,500, $4,200, $4,500."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Silent bidding simulation",
+    "instructor": "Groups of three play the cousins, privately writing the given bids on cards, then reveal and award items.",
+    "students": "Award items: Ava, Ben, Cam, Ava."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Initial and final allocation",
+    "instructor": "Groups compute payments, surplus, and final cash; confirm with the Lab.",
+    "students": "Surplus $1,800; final: Ava pays $5,100, Ben receives $1,500, Cam receives $3,600; the money paid in equals the money paid out (net $0).",
+    "demo": "cabin-sealed-bids"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Fairness and strategy",
+    "instructor": "Verify the fair-share-plus-surplus result. Then each group gets a \"secret strategy\" card for Ben and predicts the outcome before running \"cabin-strategic-bid\".",
+    "students": "Ben: honest $4,800; $8,400 bid $5,000; $9,300 bid $3,500 (a $1,300 loss). Explain why the strategy is risky.",
+    "demo": "cabin-strategic-bid"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Worksheet practice and an own-words summary",
+    "instructor": "Pairs complete fd-004, then write the method in four steps (FD-D3).",
+    "students": "Complete the worksheet and the summary."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Would you use it?",
+    "instructor": "Ask: \"Would you trust Sealed Bids to divide your family's things? What could go wrong in real life?\" (Unequal ability to pay cash; people who value items emotionally.)",
+    "students": "Give one strength and one limitation."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the roommates exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "What is Cam's fair share, and why?",
+   "answer": "$4,500: his bids total $13,500, divided by 3 people."
+  },
+  {
+   "prompt": "How much does Ava pay into the holding pile in the initial allocation?",
+   "answer": "$5,700 (items worth $10,200 to her minus her fair share of $4,500)."
+  },
+  {
+   "prompt": "After the surplus is split, by how much does each cousin beat their fair share?",
+   "answer": "$600 each."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Two roommates bid on four items (exit table). Find each fair share and who gets each item.",
+   "answer": "Fair shares $390 and $360; winners (TV, Couch, Desk, Gaming chair): Roommate 2, Roommate 1, Roommate 2, Roommate 1."
+  },
+  {
+   "prompt": "Find the initial payments, the surplus, and the final cash for each roommate.",
+   "answer": "Roommate 1 receives items worth exactly their fair share, so pays nothing; Roommate 2 pays in $120. Surplus $120, split equally. Final: Roommate 1 receives $60; Roommate 2 pays $60 in total."
+  },
+  {
+   "prompt": "In one sentence, why is bidding more than an item is worth to you risky?",
+   "answer": "If your inflated bid is the highest, you win the item at a price above what it is worth to you and end up worse off."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Fair share for a person whose bids total $13,500 when 3 people share; $720 when 2 share."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three flawed solutions to the cabin problem: one fair share computed from all bids ($39,600 ÷ 3 = $13,200); surplus not split; payment signs reversed. Students fix each and check that cash balances to zero."
+   },
+   {
+    "type": "Course worksheet practice",
+    "minutes": 8,
+    "text": "Pairs complete fd-008 Sealed Bids items, using a four-row checklist: fair shares, winners, initial payments, surplus split."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "fd-004",
+   "note": "The Sealed Bids Method"
+  },
+  {
+   "resource": "fd-008",
+   "note": "Fair Division Practice (Sealed Bids items)"
+  }
+ ],
+ "accessibility": [
+  "The bid table is an HTML table; the winning bid in each row is marked with the word \"wins\" as well as bold text.",
+  "Payments use words (\"pays in\", \"takes out\") with the dollar amount, so meaning does not depend on a minus sign.",
+  "The bidding simulation uses cards that can be read aloud; students may type bids into Student mode instead.",
+  "Final allocations are listed as sentences in addition to the table."
+ ],
+ "note105T": "Sign errors and forgetting the surplus are the common errors; use the T-hour checklist.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "FD-D2": "Apply fair division methods, including but not limited to:",
+  "FD-D2a": "Sealed Bids.",
+  "FD-D3": "Convey fair division methods in their own words.",
+  "FD-D4": "Understand how bidding unfairly can backfire.",
+  "FD-B1": "Describe and identify a fair share.",
+  "FD-D1": "Describe a discretely divisible scenario."
+ },
+ "resources": [
+  "fd-004",
+  "fd-008",
+  "pt-005",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 38
+ },
+ "mathChecks": [
+  {
+   "id": "FD04-TOTAva",
+   "quantity": "Ava: total of all bids",
+   "value": "$13,500",
+   "computedBy": "sum",
+   "checkedBy": "sum by item",
+   "passed": true
+  },
+  {
+   "id": "FD04-TOTBen",
+   "quantity": "Ben: total of all bids",
+   "value": "$12,600",
+   "computedBy": "sum",
+   "checkedBy": "sum by item",
+   "passed": true
+  },
+  {
+   "id": "FD04-TOTCam",
+   "quantity": "Cam: total of all bids",
+   "value": "$13,500",
+   "computedBy": "sum",
+   "checkedBy": "sum by item",
+   "passed": true
+  },
+  {
+   "id": "FD04-FSAva",
+   "quantity": "Ava: fair share",
+   "value": "$4,500",
+   "computedBy": "total ÷ 3",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD04-FSBen",
+   "quantity": "Ben: fair share",
+   "value": "$4,200",
+   "computedBy": "total ÷ 3",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD04-FSCam",
+   "quantity": "Cam: fair share",
+   "value": "$4,500",
+   "computedBy": "total ÷ 3",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD04-WIN",
+   "quantity": "Item winners (Boat, Piano, Kayaks, Painting)",
+   "value": "Ava, Ben, Cam, Ava",
+   "computedBy": "highest bid",
+   "checkedBy": "max by item",
+   "passed": true
+  },
+  {
+   "id": "FD04-RECVAva",
+   "quantity": "Ava: value of items received (own bids)",
+   "value": "$10,200",
+   "computedBy": "sum of won items",
+   "checkedBy": "recount",
+   "passed": true
+  },
+  {
+   "id": "FD04-RECVBen",
+   "quantity": "Ben: value of items received (own bids)",
+   "value": "$3,300",
+   "computedBy": "sum of won items",
+   "checkedBy": "recount",
+   "passed": true
+  },
+  {
+   "id": "FD04-RECVCam",
+   "quantity": "Cam: value of items received (own bids)",
+   "value": "$1,500",
+   "computedBy": "sum of won items",
+   "checkedBy": "recount",
+   "passed": true
+  },
+  {
+   "id": "FD04-PAYAva",
+   "quantity": "Ava: pays into (+) or takes from (−) the holding pile, initial allocation",
+   "value": "$5,700",
+   "computedBy": "received − fair share",
+   "checkedBy": "recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-PAYBen",
+   "quantity": "Ben: pays into (+) or takes from (−) the holding pile, initial allocation",
+   "value": "−$900",
+   "computedBy": "received − fair share",
+   "checkedBy": "recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-PAYCam",
+   "quantity": "Cam: pays into (+) or takes from (−) the holding pile, initial allocation",
+   "value": "−$3,000",
+   "computedBy": "received − fair share",
+   "checkedBy": "recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-SUR",
+   "quantity": "Surplus in the holding pile",
+   "value": "$1,800",
+   "computedBy": "sum of payments",
+   "checkedBy": "winning bids − sum of fair shares",
+   "passed": true
+  },
+  {
+   "id": "FD04-SH",
+   "quantity": "Each person's share of the surplus",
+   "value": "$600",
+   "computedBy": "surplus ÷ 3",
+   "checkedBy": "independent surplus ÷ 3",
+   "passed": true
+  },
+  {
+   "id": "FD04-CASHAva",
+   "quantity": "Ava: final cash (+ receives, − pays)",
+   "value": "−$5,100",
+   "computedBy": "−payment + surplus share",
+   "checkedBy": "(fair share + surplus share) − items received",
+   "passed": true
+  },
+  {
+   "id": "FD04-CASHBen",
+   "quantity": "Ben: final cash (+ receives, − pays)",
+   "value": "$1,500",
+   "computedBy": "−payment + surplus share",
+   "checkedBy": "(fair share + surplus share) − items received",
+   "passed": true
+  },
+  {
+   "id": "FD04-CASHCam",
+   "quantity": "Cam: final cash (+ receives, − pays)",
+   "value": "$3,600",
+   "computedBy": "−payment + surplus share",
+   "checkedBy": "(fair share + surplus share) − items received",
+   "passed": true
+  },
+  {
+   "id": "FD04-FVAva",
+   "quantity": "Ava: final value in own eyes",
+   "value": "$5,100",
+   "computedBy": "items + cash",
+   "checkedBy": "fair share + surplus share",
+   "passed": true
+  },
+  {
+   "id": "FD04-FVBen",
+   "quantity": "Ben: final value in own eyes",
+   "value": "$4,800",
+   "computedBy": "items + cash",
+   "checkedBy": "fair share + surplus share",
+   "passed": true
+  },
+  {
+   "id": "FD04-FVCam",
+   "quantity": "Cam: final value in own eyes",
+   "value": "$5,100",
+   "computedBy": "items + cash",
+   "checkedBy": "fair share + surplus share",
+   "passed": true
+  },
+  {
+   "id": "FD04-ALLB",
+   "quantity": "Wrong: all bids combined",
+   "value": "$39,600",
+   "computedBy": "sum of totals",
+   "checkedBy": "sum of every cell",
+   "passed": true
+  },
+  {
+   "id": "FD04-ALL3",
+   "quantity": "Wrong: one shared fair share (all bids ÷ 3)",
+   "value": "$13,200",
+   "computedBy": "39,600 ÷ 3",
+   "checkedBy": "computed total ÷ 3",
+   "passed": true
+  },
+  {
+   "id": "FD04-ZERO",
+   "quantity": "Cash balances to zero",
+   "value": "$0",
+   "computedBy": "sum of final cash",
+   "checkedBy": "must be 0",
+   "passed": true
+  },
+  {
+   "id": "FD04-HON",
+   "quantity": "Ben's outcome when honest (true values)",
+   "value": "$4,800",
+   "computedBy": "sealed-bids result",
+   "checkedBy": "independent recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-S84",
+   "quantity": "Ben bids $8,400 on the boat (true value $7,500): outcome in true values",
+   "value": "$5,000",
+   "computedBy": "sealed-bids result",
+   "checkedBy": "independent recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-G84",
+   "quantity": "Gain from the risky $8,400 bid",
+   "value": "$200",
+   "computedBy": "difference",
+   "checkedBy": "difference",
+   "passed": true
+  },
+  {
+   "id": "FD04-S93",
+   "quantity": "Ben bids $9,300 on the boat: outcome in true values",
+   "value": "$3,500",
+   "computedBy": "sealed-bids result",
+   "checkedBy": "independent recompute",
+   "passed": true
+  },
+  {
+   "id": "FD04-L93",
+   "quantity": "Loss from the $9,300 bid",
+   "value": "$1,300",
+   "computedBy": "difference",
+   "checkedBy": "difference",
+   "passed": true
+  },
+  {
+   "id": "FD04-W93",
+   "quantity": "With a $9,300 bid, who wins the boat?",
+   "value": "Ben",
+   "computedBy": "highest bid",
+   "checkedBy": "9,300 > 9,000",
+   "passed": true
+  },
+  {
+   "id": "FD04-C93",
+   "quantity": "With a $9,300 bid, Ben's final cash",
+   "value": "−$7,300",
+   "computedBy": "sealed bids",
+   "checkedBy": "true value − items",
+   "passed": true
+  },
+  {
+   "id": "FD04-XFS1",
+   "quantity": "Exit: Roommate 1 fair share",
+   "value": "$390",
+   "computedBy": "total ÷ 2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD04-XFS2",
+   "quantity": "Exit: Roommate 2 fair share",
+   "value": "$360",
+   "computedBy": "total ÷ 2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD04-XW",
+   "quantity": "Exit: winners (TV, Couch, Desk, Gaming chair)",
+   "value": "Roommate 2, Roommate 1, Roommate 2, Roommate 1",
+   "computedBy": "highest bid",
+   "checkedBy": "max by item",
+   "passed": true
+  },
+  {
+   "id": "FD04-XSUR",
+   "quantity": "Exit: surplus",
+   "value": "$120",
+   "computedBy": "sum of payments",
+   "checkedBy": "winning bids − fair shares",
+   "passed": true
+  },
+  {
+   "id": "FD04-XC1",
+   "quantity": "Exit: Roommate 1 final cash",
+   "value": "$60",
+   "computedBy": "sealed bids",
+   "checkedBy": "fair share + surplus share − items",
+   "passed": true
+  },
+  {
+   "id": "FD04-XC2",
+   "quantity": "Exit: Roommate 2 final cash",
+   "value": "−$60",
+   "computedBy": "sealed bids",
+   "checkedBy": "fair share + surplus share − items",
+   "passed": true
+  },
+  {
+   "id": "FD04-XP2",
+   "quantity": "Exit: Roommate 2 initial payment into the pile",
+   "value": "$120",
+   "computedBy": "received − fair share",
+   "checkedBy": "hand",
+   "passed": true
+  }
+ ]
+}

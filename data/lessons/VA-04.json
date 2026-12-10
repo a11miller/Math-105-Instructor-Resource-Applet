@@ -1,0 +1,647 @@
+{
+ "id": "VA-04",
+ "proto": 7,
+ "representative": "Apportionment and the quota rule",
+ "title": "The apportionment problem and Hamilton’s method",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-A1",
+  "VA-A2",
+  "VA-A2a",
+  "VA-A3",
+  "VA-A3a"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "Apportionment divides whole, indivisible items in proportion to group sizes. The standard quota is each group's exact fair share; because quotas are rarely whole numbers, a method is needed. Hamilton's method gives each group its lower quota and hands out the leftovers by largest fractional part, and it always satisfies the quota rule.",
+ "whyItMatters": "Congressional seats, staff positions, budgets, and supplies are apportioned every year. Students see why \"just round\" fails and what a fair method must guarantee (OBJ-3, OBJ-4).",
+ "prerequisites": [
+  "Dividing and interpreting a quotient in context (\"students per tutor\")",
+  "Rounding down, rounding up, and conventional rounding",
+  "Comparing decimals",
+  "Proportional reasoning: a larger group deserves proportionally more"
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "va-014",
+   "use": "Apportionment Methods guided worksheet (Hamilton section)"
+  },
+  {
+   "resource": "va-016",
+   "use": "Flaws of Apportionment Methods worksheet (quota rule items, later)"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: standard divisors, quotas, and the quota rule"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Reading: Math in Society, Apportionment chapter"
+  }
+ ],
+ "technology": "Apportionment Lab presets \"tutors-hamilton\", \"tutors-compare\" (instructor teaser), and \"dorm-check\"; calculator for division. The course notes round divisors and quotas to two decimals; the Lab computes exactly and displays two decimals.",
+ "terms": [
+  "apportionment",
+  "standard divisor (s.d.)",
+  "standard quota (s.q.)",
+  "lower quota",
+  "upper quota",
+  "Hamilton's method",
+  "quota rule"
+ ],
+ "table": {
+  "caption": "Made-up enrollments: a tutoring center assigns 30 peer tutors to five courses by enrollment",
+  "columns": [
+   "Course",
+   "Enrollment",
+   "Standard quota",
+   "Lower quota",
+   "Upper quota",
+   "Hamilton"
+  ],
+  "rows": [
+   [
+    "Intro Statistics",
+    690,
+    "20.91",
+    20,
+    21,
+    21
+   ],
+   [
+    "Biology I",
+    110,
+    "3.33",
+    3,
+    4,
+    3
+   ],
+   [
+    "Chemistry I",
+    80,
+    "2.42",
+    2,
+    3,
+    3
+   ],
+   [
+    "Economics I",
+    70,
+    "2.12",
+    2,
+    3,
+    2
+   ],
+   [
+    "Physics I",
+    40,
+    "1.21",
+    1,
+    2,
+    1
+   ],
+   [
+    "Total",
+    990,
+    "30.00",
+    28,
+    "—",
+    30
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "\"Just round each quota.\"",
+   "why": "Rounding is the familiar way to make whole numbers.",
+   "response": "Conventional rounding gives a total of 29 tutors here, not 30. Rounding does not guarantee the right total; a method does."
+  },
+  {
+   "error": "Giving the leftover items to the largest groups.",
+   "why": "Bigger seems more deserving.",
+   "response": "That gives 21, 4, 2, 2, 1, but Biology I's quota (3.33) is far from 4. Hamilton uses the largest fractional parts: Intro Statistics, Chemistry I, Biology I, Physics I, Economics I."
+  },
+  {
+   "error": "Dividing seats by population for the standard divisor.",
+   "why": "The order of division is unclear.",
+   "response": "30 ÷ 990 = 0.030 is \"tutors per student\". The standard divisor is people per item: 990 ÷ 30 = 33.00 students per tutor."
+  },
+  {
+   "error": "Thinking the quota rule requires the rounded quota.",
+   "why": "\"Quota\" suggests a single target number.",
+   "response": "The quota rule allows either the lower or the upper quota. Intro Statistics (quota 20.91) may receive 20 or 21 tutors."
+  },
+  {
+   "error": "Rounding the standard divisor heavily before dividing.",
+   "why": "Long decimals look messy.",
+   "response": "Keep at least two decimals (as the course notes do), or the exact value in the calculator; heavy rounding can change the quotas' order."
+  }
+ ],
+ "facilitation": [
+  "What does 33 mean here, in words?",
+  "Intro Statistics has a quota of 20.91. What would be unfair about giving it 20? About 22?",
+  "If everyone gets their lower quota, how many tutors are left?",
+  "Who has the strongest claim to a leftover tutor? Why fractional parts and not size?",
+  "State the quota rule in your own words.",
+  "Why can a method that sounds reasonable still break the quota rule?"
+ ],
+ "demo": {
+  "tool": "Apportionment Lab",
+  "presets": [
+   {
+    "id": "tutors-hamilton",
+    "title": "30 tutors, five courses (made-up enrollments)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Intro Statistics",
+       "population": 690
+      },
+      {
+       "name": "Biology I",
+       "population": 110
+      },
+      {
+       "name": "Chemistry I",
+       "population": 80
+      },
+      {
+       "name": "Economics I",
+       "population": 70
+      },
+      {
+       "name": "Physics I",
+       "population": 40
+      }
+     ],
+     "seats": 30,
+     "method": "Hamilton"
+    },
+    "explore": "Change the number of tutors from 28 to 32 and watch the quotas and the Hamilton result.",
+    "explain": "Standard divisor 33.00; quotas 20.91, 3.33, 2.42, 2.12, 1.21; lower quotas total 28; leftover tutors go to the largest fractional parts.",
+    "interpret": "Hamilton result: 21, 3, 3, 2, 1. Each course gets its lower or upper quota.",
+    "evaluate": "Predict which two courses get the leftover tutors before revealing."
+   },
+   {
+    "id": "tutors-compare",
+    "title": "Teaser: a method that breaks the quota rule",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Intro Statistics",
+       "population": 690
+      },
+      {
+       "name": "Biology I",
+       "population": 110
+      },
+      {
+       "name": "Chemistry I",
+       "population": 80
+      },
+      {
+       "name": "Economics I",
+       "population": 70
+      },
+      {
+       "name": "Physics I",
+       "population": 40
+      }
+     ],
+     "seats": 30,
+     "methods": [
+      "Hamilton",
+      "Jefferson"
+     ]
+    },
+    "explore": "Instructor-led: show Hamilton and Jefferson side by side (Jefferson's method is taught in VA-05).",
+    "explain": "Jefferson gives 22, 3, 2, 2, 1.",
+    "interpret": "Intro Statistics receives 22 tutors under Jefferson's method, above its upper quota of 21, so the quota rule is broken.",
+    "evaluate": "Ask students to spot which course breaks the rule."
+   },
+   {
+    "id": "dorm-check",
+    "title": "Check for understanding: 12 study rooms for three dorm floors",
+    "inputs": {
+     "groups": [
+      {
+       "name": "Floor 1",
+       "population": 125
+      },
+      {
+       "name": "Floor 2",
+       "population": 205
+      },
+      {
+       "name": "Floor 3",
+       "population": 70
+      }
+     ],
+     "seats": 12,
+     "method": "Hamilton"
+    },
+    "explore": "Students enter their own answers first.",
+    "explain": "Same steps as the main preset.",
+    "interpret": "Hamilton: 4, 6, 2.",
+    "evaluate": "Self-check."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Fair shares",
+    "instructor": "Ask: \"30 tutors, 990 students in five courses. If tutors were split evenly by students, how many students per tutor?\" Then: \"How many tutors does Intro Statistics (690 students) deserve?\"",
+    "students": "Compute 990 ÷ 30 = 33.00; then 690 ÷ 33 = 20.91 tutors.",
+    "slide": "30 tutors, 990 students. Students per tutor? Tutors for a course with 690 students?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Why not just round?",
+    "instructor": "Groups compute all five standard quotas and round them conventionally. Collect totals.",
+    "students": "Quotas 20.91, 3.33, 2.42, 2.12, 1.21; rounded total 29, one tutor short.",
+    "prompts": [
+     "What should happen with the extra tutor?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Hamilton's method",
+    "instructor": "Define lower and upper quota. Give everyone the lower quota; ask how many are left and who should get them. Steer toward fractional parts. Confirm with \"tutors-hamilton\".",
+    "students": "Lower quotas total 28; 2 tutors left; they go to Intro Statistics and Chemistry I. Hamilton result: 21, 3, 3, 2, 1.",
+    "demo": "tutors-hamilton"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "The quota rule",
+    "instructor": "State the quota rule: each group should get its lower quota or its upper quota. Check the Hamilton result against it. Explain why Hamilton always satisfies it (everyone starts at the lower quota and gets at most one extra).",
+    "students": "Verify each course is within its quotas (True); write the rule in their own words (VA-A1, VA-A2a)."
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn: study rooms",
+    "instructor": "Assign the dorm-floor check (12 rooms; floors of 125, 205, and 70 students).",
+    "students": "Standard divisor 33.33; quotas 3.75, 6.15, 2.10; Hamilton 4, 6, 2.",
+    "demo": "dorm-check"
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Fair shares",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "33.00 students per tutor; Intro Statistics deserves 20.91."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Why not just round?",
+    "instructor": "Groups compute quotas and round; collect totals; ask what to do with the leftover tutor. Record proposals.",
+    "students": "Rounded total 29; propose fixes."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Hamilton's method",
+    "instructor": "Develop lower and upper quotas and the largest-fractional-part rule; groups complete the table; confirm with the Lab.",
+    "students": "Hamilton result: 21, 3, 3, 2, 1.",
+    "demo": "tutors-hamilton"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "The quota rule, and a method that breaks it",
+    "instructor": "State the quota rule and check Hamilton. Then show the \"tutors-compare\" teaser: another method (Jefferson's, taught next class) gives 22, 3, 2, 2, 1. Ask which course breaks the rule.",
+    "students": "Identify Intro Statistics (22 tutors, upper quota 21) and explain the violation.",
+    "demo": "tutors-compare"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Study rooms and worksheet practice",
+    "instructor": "Pairs do the dorm-floor check, then the Hamilton items on va-014. Circulate with the facilitation prompts.",
+    "students": "Dorm floors: 4, 6, 2; then worksheet items.",
+    "demo": "dorm-check"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "In your own words",
+    "instructor": "Ask each student to write a three-sentence explanation of the apportionment problem and Hamilton's method for someone who missed class (VA-A1).",
+    "students": "Write the explanation; share one with a partner."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "12 study rooms are shared by three dorm floors with 125, 205, and 70 students. Find the standard divisor and quotas.",
+   "answer": "Standard divisor 33.33; quotas 3.75, 6.15, 2.10."
+  },
+  {
+   "prompt": "Apportion the rooms by Hamilton's method.",
+   "answer": "4, 6, 2 (conventional rounding would give 12 rooms, which happens to work here, but rounding cannot be trusted in general)."
+  },
+  {
+   "prompt": "A method gives Intro Statistics 22 tutors. Does it satisfy the quota rule?",
+   "answer": "No. Its quota is 20.91, so it must get 20 or 21."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Three groups with 1,230, 2,470, and 1,300 members share 10 seats. Find the standard divisor and the standard quotas.",
+   "answer": "Standard divisor 500.00; quotas 2.46, 4.94, 2.60."
+  },
+  {
+   "prompt": "Apportion the seats by Hamilton's method.",
+   "answer": "2, 5, 3."
+  },
+  {
+   "prompt": "State the quota rule, and explain why Hamilton's method always satisfies it.",
+   "answer": "Each group gets its lower or upper quota. Hamilton starts everyone at the lower quota and gives at most one extra seat to any group."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Round 3.49, 3.5, and 3.51 down, up, and conventionally."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three flawed tutor apportionments: leftovers to the largest courses (21, 4, 2, 2, 1); conventional rounding (total 29); divisor computed as 30 ÷ 990. Students identify and fix each; the correct result is 21, 3, 3, 2, 1."
+   },
+   {
+    "type": "Course worksheet practice",
+    "minutes": 8,
+    "text": "Pairs complete the Hamilton items on va-014, then check each result against the quota rule."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-014",
+   "note": "Apportionment Methods (Hamilton section)"
+  }
+ ],
+ "accessibility": [
+  "The apportionment table is an HTML table; quotas are shown to two decimals with the exact value available on focus.",
+  "Courses that receive a leftover tutor are marked with text (\"+1 leftover\"), not color alone.",
+  "Quota-rule violations in the teaser are flagged with an icon and the words \"breaks the quota rule\".",
+  "Division steps are written out so students who use screen readers can follow without the board."
+ ],
+ "note105T": "Giving leftovers to the biggest groups is the most common error; use the T-hour error analysis.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-A1": "Explain in their own words the idea of an apportionment problem.",
+  "VA-A2": "Understand and calculate; standard divisors, standard quotas, modified divisors, and modified (upper and lower) quotas.",
+  "VA-A2a": "Understand and explain the quota rule.",
+  "VA-A3": "Apply apportionment methods, including but not limited to:",
+  "VA-A3a": "Hamilton’s method."
+ },
+ "resources": [
+  "va-014",
+  "va-016",
+  "pt-004",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 26
+ },
+ "mathChecks": [
+  {
+   "id": "VA04-SD",
+   "quantity": "Standard divisor (students per tutor)",
+   "value": "33.00",
+   "computedBy": "total ÷ seats",
+   "checkedBy": "exact fraction 990/30",
+   "passed": true
+  },
+  {
+   "id": "VA04-Q0",
+   "quantity": "Standard quota, Intro Statistics",
+   "value": "20.91",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-Q1",
+   "quantity": "Standard quota, Biology I",
+   "value": "3.33",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-Q2",
+   "quantity": "Standard quota, Chemistry I",
+   "value": "2.42",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-Q3",
+   "quantity": "Standard quota, Economics I",
+   "value": "2.12",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-Q4",
+   "quantity": "Standard quota, Physics I",
+   "value": "1.21",
+   "computedBy": "population ÷ s.d.",
+   "checkedBy": "population × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-LQS",
+   "quantity": "Sum of lower quotas",
+   "value": "28",
+   "computedBy": "floor of each quota",
+   "checkedBy": "integer division p·30 // 990",
+   "passed": true
+  },
+  {
+   "id": "VA04-RQS",
+   "quantity": "Sum of conventionally rounded quotas",
+   "value": "29",
+   "computedBy": "exact rounding",
+   "checkedBy": "float rounding",
+   "passed": true
+  },
+  {
+   "id": "VA04-HAM",
+   "quantity": "Hamilton apportionment",
+   "value": "21, 3, 3, 2, 1",
+   "computedBy": "largest fractional parts",
+   "checkedBy": "one-at-a-time largest remainders",
+   "passed": true
+  },
+  {
+   "id": "VA04-HOK",
+   "quantity": "Hamilton satisfies the quota rule",
+   "value": "True",
+   "computedBy": "quota check",
+   "checkedBy": "lower ≤ seats ≤ lower + 1",
+   "passed": true
+  },
+  {
+   "id": "VA04-JEF",
+   "quantity": "Jefferson apportionment (teaser)",
+   "value": "22, 3, 2, 2, 1",
+   "computedBy": "divisor search",
+   "checkedBy": "highest-averages (D'Hondt) sequence",
+   "passed": true
+  },
+  {
+   "id": "VA04-JOK",
+   "quantity": "Jefferson violates the quota rule for Intro Statistics",
+   "value": "True",
+   "computedBy": "quota check",
+   "checkedBy": "22 > upper quota 21",
+   "passed": true
+  },
+  {
+   "id": "VA04-FR",
+   "quantity": "Order of fractional parts (largest first)",
+   "value": "Intro Statistics, Chemistry I, Biology I, Physics I, Economics I",
+   "computedBy": "quota − lower quota",
+   "checkedBy": "remainder of p·30 ÷ 990",
+   "passed": true
+  },
+  {
+   "id": "VA04-XSD",
+   "quantity": "Exit: standard divisor",
+   "value": "500.00",
+   "computedBy": "total ÷ seats",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA04-XQ0",
+   "quantity": "Exit: standard quota 1",
+   "value": "2.46",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-XQ1",
+   "quantity": "Exit: standard quota 2",
+   "value": "4.94",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-XQ2",
+   "quantity": "Exit: standard quota 3",
+   "value": "2.60",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-XH",
+   "quantity": "Exit: Hamilton apportionment",
+   "value": "2, 5, 3",
+   "computedBy": "Hamilton",
+   "checkedBy": "alternate implementation",
+   "passed": true
+  },
+  {
+   "id": "VA04-CSD",
+   "quantity": "Check: standard divisor",
+   "value": "33.33",
+   "computedBy": "total ÷ seats",
+   "checkedBy": "exact 400/12",
+   "passed": true
+  },
+  {
+   "id": "VA04-CQ0",
+   "quantity": "Check: standard quota 1",
+   "value": "3.75",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-CQ1",
+   "quantity": "Check: standard quota 2",
+   "value": "6.15",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-CQ2",
+   "quantity": "Check: standard quota 3",
+   "value": "2.10",
+   "computedBy": "p ÷ s.d.",
+   "checkedBy": "p × seats ÷ total",
+   "passed": true
+  },
+  {
+   "id": "VA04-CH",
+   "quantity": "Check: Hamilton apportionment",
+   "value": "4, 6, 2",
+   "computedBy": "Hamilton",
+   "checkedBy": "alternate implementation",
+   "passed": true
+  },
+  {
+   "id": "VA04-CRS",
+   "quantity": "Check: sum of conventionally rounded quotas",
+   "value": "12",
+   "computedBy": "exact",
+   "checkedBy": "float",
+   "passed": true
+  },
+  {
+   "id": "VA04-W1",
+   "quantity": "Wrong: extra tutors to the two largest courses",
+   "value": "21, 4, 2, 2, 1",
+   "computedBy": "stated",
+   "checkedBy": "lower quotas with +1 for the first two",
+   "passed": true
+  },
+  {
+   "id": "VA04-W2",
+   "quantity": "Wrong: divisor upside down (seats ÷ total)",
+   "value": "0.030",
+   "computedBy": "30 ÷ 990",
+   "checkedBy": "1/33",
+   "passed": true
+  }
+ ]
+}

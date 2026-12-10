@@ -1,0 +1,551 @@
+{
+ "id": "ST-01",
+ "title": "Data, samples, and honest displays",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-D1",
+  "ST-D2",
+  "ST-I1",
+  "ST-I6"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "Statistics starts with who was measured and how. A sample stands in for a population only if it is chosen without bias. Frequency tables and histograms show the shape, center, and spread of data, and an honest display lets the data, not the drawing, tell the story.",
+ "whyItMatters": "Students meet polls, surveys, and charts every day. Knowing a population from a sample, spotting sampling bias, reading a histogram, and catching a truncated axis or a cherry-picked window are core skills of a data-literate citizen (course objective OBJ-3).",
+ "prerequisites": [
+  "Percents as fractions of a whole",
+  "Reading a bar chart and a table",
+  "Counting values that fall in an interval"
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "st-003",
+   "use": "Data representations: frequency tables and histograms"
+  },
+  {
+   "resource": "st-013",
+   "use": "Shapes of distributions handout"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: statistics"
+  },
+  {
+   "resource": "oer-002",
+   "use": "Optional reading: Contemporary Mathematics, statistics chapter"
+  }
+ ],
+ "technology": "Statistics Explorer presets \"work-hours\" (Describe), \"truncated-axis\", \"stretched-scale\", \"cherry-window\", and \"pictograph\" (Misleading displays).",
+ "terms": [
+  "population",
+  "sample",
+  "parameter",
+  "statistic",
+  "sampling bias",
+  "frequency table",
+  "relative frequency",
+  "histogram"
+ ],
+ "table": {
+  "caption": "Made-up data for class use: weekly hours worked by 20 surveyed students",
+  "header": [
+   "Hours (class)",
+   "Frequency",
+   "Relative frequency"
+  ],
+  "rows": [
+   [
+    "0 to under 10",
+    "4",
+    "20.0%"
+   ],
+   [
+    "10 to under 20",
+    "7",
+    "35.0%"
+   ],
+   [
+    "20 to under 30",
+    "7",
+    "35.0%"
+   ],
+   [
+    "30 to under 40",
+    "2",
+    "10.0%"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "\"A large sample is always a good sample.\"",
+   "why": "Size feels like accuracy.",
+   "response": "A huge online poll where anyone can vote is still a voluntary-response sample: the people who care most answer."
+  },
+  {
+   "error": "Confusing a parameter with a statistic.",
+   "why": "Both are numbers about the data.",
+   "response": "Parameter: describes the population (usually unknown). Statistic: computed from the sample."
+  },
+  {
+   "error": "Putting a boundary value in two classes.",
+   "why": "Class limits look like they overlap.",
+   "response": "Say the rule: each class includes its lower limit and excludes its upper limit, so 20 hours goes in \"20 to under 30\"."
+  },
+  {
+   "error": "Comparing bar heights without checking the axis.",
+   "why": "Bars look like they show amounts.",
+   "response": "57 is only 1.10 times 52, but with the axis starting at 50 the bar is 3.50 times as tall."
+  }
+ ],
+ "facilitation": [
+  "Who is the population? Who was actually asked?",
+  "Who is likely to be left out of this sample?",
+  "What does the tallest bar tell you? What does it not tell you?",
+  "Where does the axis start? Does that change your impression?",
+  "If you wanted the opposite impression, how would you redraw this chart?"
+ ],
+ "demo": {
+  "tool": "Statistics Explorer",
+  "presets": [
+   {
+    "id": "work-hours",
+    "title": "Weekly hours worked by 20 students (made-up data)",
+    "inputs": {
+     "data": [
+      0,
+      0,
+      5,
+      8,
+      10,
+      12,
+      12,
+      15,
+      15,
+      16,
+      18,
+      20,
+      20,
+      20,
+      22,
+      24,
+      25,
+      28,
+      30,
+      35
+     ],
+     "start": 0,
+     "width": 10
+    },
+    "explore": "Show the histogram with classes of width 10 starting at 0; switch to the table view.",
+    "explain": "Lists the classes, frequencies, and relative frequencies; states the class rule.",
+    "interpret": "\"What percent of students work fewer than 20 hours?\" (11 of 20, or 20.0% + 35.0%.) \"Describe the shape.\"",
+    "evaluate": "Predict how the histogram changes with classes of width 5; then try it."
+   },
+   {
+    "id": "truncated-axis",
+    "title": "A truncated axis (made-up values: 52, 54, 55, 57)",
+    "inputs": {
+     "data": [
+      52,
+      54,
+      55,
+      57
+     ],
+     "baseline": 50
+    },
+    "explore": "Compare the honest and truncated charts side by side.",
+    "explain": "Compares the honest ratio with the ratio of bar heights.",
+    "interpret": "\"How many times larger is 57 than 52, really?\" (1.10) \"How many times taller does its bar look?\" (3.50)",
+    "evaluate": "Predict what happens when the axis starts at 0."
+   },
+   {
+    "id": "cherry-window",
+    "title": "A cherry-picked window (made-up monthly club attendance)",
+    "inputs": {
+     "data": [
+      40,
+      44,
+      47,
+      52,
+      55,
+      53,
+      50,
+      48
+     ],
+     "window": [
+      4,
+      8
+     ]
+    },
+    "explore": "Show the whole series, then only months 4 to 8.",
+    "explain": "Compares the whole-series change with the window change.",
+    "interpret": "\"Did attendance rise or fall?\" (Whole series: +8; months 4 to 8: −4.)",
+    "evaluate": "Choose a window that makes attendance look like it is booming."
+   },
+   {
+    "id": "stretched-scale",
+    "title": "A stretched scale (made-up weekly averages 62, 63, 63, 64, 65)",
+    "inputs": {
+     "data": [
+      62,
+      63,
+      63,
+      64,
+      65
+     ]
+    },
+    "explore": "Compare the graph from 0 with the stretched graph.",
+    "explain": "Computes the percent change and shows both vertical scales.",
+    "interpret": "\"How big is the change, really?\" (4.84% over five weeks.)",
+    "evaluate": "Sketch an honest version and a misleading version of the same data."
+   },
+   {
+    "id": "pictograph",
+    "title": "A pictograph scaled in two directions (300 vs 600)",
+    "inputs": {
+     "data": [
+      300,
+      600
+     ]
+    },
+    "explore": "Show the scaling table.",
+    "explain": "Doubling width and height multiplies the area by 4.",
+    "interpret": "\"The value doubled. How much bigger does the picture look?\" (About 4 times.)",
+    "evaluate": "How should the picture be drawn honestly?"
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Who did they ask?",
+    "instructor": "Show a made-up headline: \"92% of students say the campus needs more parking\", from an online poll on a parking-complaint page. Ask what is wrong.",
+    "students": "Name the problem: only people visiting a complaint page answered.",
+    "slide": "\"92% of students want more parking\" (online poll on a complaint page). Trust it?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Population, sample, bias",
+    "instructor": "Define population, sample, parameter, statistic, and sampling bias (convenience and voluntary response). Students classify three short scenarios.",
+    "students": "Classify each scenario and name the bias, if any.",
+    "prompts": [
+     "Who is left out?"
+    ]
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "From a list to a histogram",
+    "instructor": "Pairs build a frequency table for the 20 hours-worked values (classes of width 10, lower limit included), then check with \"work-hours\".",
+    "students": "Frequencies 4, 7, 7, 2; relative frequencies 20.0%, 35.0%, 35.0%, 10.0%.",
+    "demo": "work-hours"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Reading a histogram; honest displays",
+    "instructor": "Describe shape, center, and spread from the histogram. Then show the truncated-axis and cherry-picked-window presets.",
+    "students": "11 of 20 students work under 20 hours. Truncated axis: honest ratio 1.10, apparent 3.50. Window: +8 overall vs −4 in months 4–8.",
+    "demo": "truncated-axis"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Spot the problem",
+    "instructor": "Assign st-003 items and one \"redraw it honestly\" task with the pictograph preset.",
+    "students": "The pictograph exaggerates a doubling into about 4 times the area.",
+    "demo": "pictograph"
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Who did they ask?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Name the problem."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Population, sample, bias",
+    "instructor": "Define the terms; students classify four scenarios and rewrite one to remove the bias.",
+    "students": "Classify and fix."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "From a list to a histogram",
+    "instructor": "Build the frequency table and histogram by hand; check with \"work-hours\"; try width 5.",
+    "students": "4, 7, 7, 2.",
+    "demo": "work-hours"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Reading a histogram",
+    "instructor": "Describe shape, center, spread; connect to st-013 shapes.",
+    "students": "11 of 20 under 20 hours."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Misleading-display gallery",
+    "instructor": "Stations for four distortions (truncated axis, stretched scale, cherry-picked window, pictograph). At each, groups name the distortion, state the honest comparison, and sketch an honest version.",
+    "students": "Honest ratio 1.10 vs apparent 3.50; a change of 4.84% that looks steep; +8 vs −4; area 4 times.",
+    "demo": "cherry-window"
+   },
+   {
+    "min": 8,
+    "type": "Interpret and evaluate",
+    "title": "Make it misleading, then fix it",
+    "instructor": "Each pair makes one misleading version of the hours histogram, swaps with another pair, and identifies the trick.",
+    "students": "Swap and identify."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "A campus survey asks students in the library at 10 p.m. how many hours they study. What kind of bias is this?",
+   "answer": "Convenience sampling: students studying late are not typical of all students."
+  },
+  {
+   "prompt": "In the hours-worked table, what percent of students work 10 to under 20 hours?",
+   "answer": "7 of 20, or 35.0%."
+  },
+  {
+   "prompt": "A bar chart's axis starts at 50. Values are 52 and 57. Why is the chart misleading?",
+   "answer": "57 is only 1.10 times 52, but its bar looks 3.50 times as tall."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A club wants to know the average screen time of all students and surveys 25 club members. Name the population and the sample, and one possible bias.",
+   "answer": "Population: all students. Sample: the 25 club members. Bias: club members may not be typical (convenience sample)."
+  },
+  {
+   "prompt": "In a frequency table, 6 of 25 values fall in one class. What is its relative frequency?",
+   "answer": "6/25 = 24.0%."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Give the percent for 7 out of 20 and for 6 out of 25. Which class does 20 go in: \"10 to under 20\" or \"20 to under 30\"?"
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the frequency table for the hours data (4, 7, 7, 2). Students then build a table with classes of width 5 and compare."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Show a histogram with 20 counted twice and a chart with a truncated axis. Students explain both problems and fix them."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-003",
+   "note": "Data Representations and Central Tendency"
+  },
+  {
+   "resource": "st-013",
+   "note": "The Shapes of Distributions"
+  }
+ ],
+ "accessibility": [
+  "Every Statistics Explorer chart has a table view and a text summary; histograms and box plots have SVG titles and descriptions.",
+  "Data sets are short enough to read aloud; provide them as a typed list as well as a display.",
+  "Groups in comparison charts are labeled by name, not only by color.",
+  "Misleading-display examples are also described in words, so students who cannot see the charts can still compare the honest and distorted versions."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-D1": "Understand and define basic statistical terms (i.e. population, sample, parameter, sampling bias, etc.).",
+  "ST-D2": "Display and organize data using frequency distributions, histograms, and box and whisker plots.",
+  "ST-I1": "Identify key features of data sets given frequency distributions or histograms.",
+  "ST-I6": "Explore misuses of data and data representation."
+ },
+ "resources": [
+  "st-003",
+  "st-013",
+  "pt-002",
+  "oer-002"
+ ],
+ "mathChecks": [
+  {
+   "id": "ST01-F0",
+   "quantity": "Hours worked: class 0 to under 10",
+   "value": "4",
+   "computedBy": "frequency table",
+   "checkedBy": "count by filter",
+   "passed": true
+  },
+  {
+   "id": "ST01-F1",
+   "quantity": "Hours worked: class 10 to under 20",
+   "value": "7",
+   "computedBy": "frequency table",
+   "checkedBy": "count by filter",
+   "passed": true
+  },
+  {
+   "id": "ST01-F2",
+   "quantity": "Hours worked: class 20 to under 30",
+   "value": "7",
+   "computedBy": "frequency table",
+   "checkedBy": "count by filter",
+   "passed": true
+  },
+  {
+   "id": "ST01-F3",
+   "quantity": "Hours worked: class 30 to under 40",
+   "value": "2",
+   "computedBy": "frequency table",
+   "checkedBy": "count by filter",
+   "passed": true
+  },
+  {
+   "id": "ST01-RF0",
+   "quantity": "Relative frequency, class 0–10",
+   "value": "20.0%",
+   "computedBy": "count/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-RF1",
+   "quantity": "Relative frequency, class 10–20",
+   "value": "35.0%",
+   "computedBy": "count/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-RF2",
+   "quantity": "Relative frequency, class 20–30",
+   "value": "35.0%",
+   "computedBy": "count/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-RF3",
+   "quantity": "Relative frequency, class 30–40",
+   "value": "10.0%",
+   "computedBy": "count/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-N",
+   "quantity": "Number of students surveyed",
+   "value": "20",
+   "computedBy": "count",
+   "checkedBy": "sum of class frequencies",
+   "passed": true
+  },
+  {
+   "id": "ST01-U20",
+   "quantity": "Students working fewer than 20 hours",
+   "value": "11",
+   "computedBy": "sum of two classes",
+   "checkedBy": "filter",
+   "passed": true
+  },
+  {
+   "id": "ST01-MN",
+   "quantity": "Mean hours (for the Explore check)",
+   "value": "16.75",
+   "computedBy": "sum/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-ra",
+   "quantity": "Truncated axis: honest ratio 57/52",
+   "value": "1.10",
+   "computedBy": "division",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-ap",
+   "quantity": "Truncated axis: apparent ratio (57 − 50)/(52 − 50)",
+   "value": "3.50",
+   "computedBy": "bar heights from 50",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST01-wf",
+   "quantity": "Window: whole-series change 40 to 48",
+   "value": "8",
+   "computedBy": "last − first",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST01-ww",
+   "quantity": "Window: items 4 to 8, 52 to 48",
+   "value": "−4",
+   "computedBy": "last − first",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST01-sc",
+   "quantity": "Stretched scale: percent change from 62 to 65",
+   "value": "4.84%",
+   "computedBy": "(last − first)/first",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST01-pa",
+   "quantity": "Pictograph: area ratio for 300 vs 600",
+   "value": "4",
+   "computedBy": "2²",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST01-eRF",
+   "quantity": "Exit: relative frequency 6 of 25",
+   "value": "24.0%",
+   "computedBy": "count/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 18
+ }
+}

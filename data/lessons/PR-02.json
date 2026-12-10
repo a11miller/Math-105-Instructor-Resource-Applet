@@ -1,0 +1,380 @@
+{
+ "id": "PR-02",
+ "title": "Permutations and combinations",
+ "unit": "PR",
+ "status": "Required",
+ "outcomes": [
+  "PR-C2",
+  "PR-C3"
+ ],
+ "reviewOutcomes": [
+  "PR-C1"
+ ],
+ "bigIdea": "When choosing r items from n without repeats, ask \"does order matter?\" If it does, count permutations: P(n, r) = n!/(n − r)!. If it does not, count combinations: C(n, r) = n!/(r!(n − r)!), which is P(n, r) divided by the r! orders of each group.",
+ "whyItMatters": "Officer slates, race results, and playlists depend on order; committees, pizza toppings, and teams do not. Reading which kind a scenario is, then counting it, is the skill used for probability with counting in PR-06.",
+ "prerequisites": [
+  "The fundamental counting principle (PR-01)",
+  "Factorial notation n! = n × (n − 1) × … × 1",
+  "Calculator nPr and nCr keys (optional)"
+ ],
+ "prereqLessons": [
+  "PR-01"
+ ],
+ "materials": [
+  {
+   "resource": "pr-008",
+   "use": "Counting practice: permutations and combinations"
+  },
+  {
+   "resource": "pr-001",
+   "use": "Counting and probability open notes"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: permutations and combinations"
+  }
+ ],
+ "technology": "Probability Workbench presets \"officers-vs-committee\" and \"toppings\" (Counting module).",
+ "terms": [
+  "factorial n!",
+  "permutation P(n, r)",
+  "combination C(n, r)",
+  "order matters",
+  "without repetition"
+ ],
+ "misconceptions": [
+  {
+   "error": "Using combinations when roles differ.",
+   "why": "\"Choose 3 people\" sounds like a group.",
+   "response": "President, VP, and treasurer are different jobs: 1,320 slates, not 220 committees."
+  },
+  {
+   "error": "Multiplying n by r.",
+   "why": "Mixing up the counting principle.",
+   "response": "12 × 3 = 36 is not a count of anything here; officers are 12 × 11 × 10 = 1,320."
+  },
+  {
+   "error": "Thinking C(n, r) is larger than P(n, r).",
+   "why": "Combinations seem more general.",
+   "response": "Each committee can be ordered 3! = 6 ways, so P(12, 3) = 6 × C(12, 3)."
+  },
+  {
+   "error": "Being puzzled by 0! = 1.",
+   "why": "Zero of something seems like zero.",
+   "response": "There is exactly one way to arrange nothing; the formula for C(n, n) needs 0! = 1."
+  }
+ ],
+ "facilitation": [
+  "If you swap two chosen people, is it a different outcome?",
+  "Why does dividing by r! remove the repeated orders?",
+  "Give your own example where order matters and one where it does not.",
+  "Which is larger, P(10, 3) or C(10, 3)? By what factor?",
+  "How does the counting principle explain the permutation formula?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench",
+  "presets": [
+   {
+    "id": "officers-vs-committee",
+    "title": "12 club members: three officers vs a committee of three",
+    "inputs": {
+     "n": 12,
+     "r": 3
+    },
+    "explore": "Show P and C side by side for n = 12, r = 3; change r.",
+    "explain": "P(n, r) = n!/(n − r)!; C(n, r) = n!/(r!(n − r)!).",
+    "interpret": "\"How many officer slates? How many committees?\" (1,320 and 220) \"Why is one 6 times the other?\"",
+    "evaluate": "Predict P(12, 4) and C(12, 4) before revealing."
+   },
+   {
+    "id": "toppings",
+    "title": "Choose 3 of 10 pizza toppings",
+    "inputs": {
+     "n": 10,
+     "r": 3
+    },
+    "explore": "Decide whether order matters, then read the right count.",
+    "explain": "Order of toppings does not matter: combinations.",
+    "interpret": "\"How many 3-topping pizzas?\" (120)",
+    "evaluate": "Predict C(10, 7) and explain why it equals C(10, 3)."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: counting principle",
+    "instructor": "Ask: 12 club members; how many ways to choose a president, then a VP, then a treasurer?",
+    "students": "12 × 11 × 10 = 1,320.",
+    "slide": "12 members. President, then VP, then treasurer. How many ways?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Does order matter?",
+    "instructor": "Contrast the officer slate with a 3-person committee. Show that each committee appears 3! = 6 times among the slates.",
+    "students": "Slates 1,320; committees 1,320/6 = 220.",
+    "demo": "officers-vs-committee"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Sort and count",
+    "instructor": "Pairs sort six scenario cards into \"order matters\" and \"order does not matter\", then count each.",
+    "students": "Race top 3 of 8: 336; toppings: 120; 5 books: 120; playlist of 4 from 15: 32,760; team of 4 from 15: 1,365.",
+    "demo": "toppings"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Formulas and notation",
+    "instructor": "Write P(n, r) and C(n, r) with factorials; connect P to the counting principle and C to \"divide out the orders\"; mention 0! = 1.",
+    "students": "Check: P(15, 4) = 32,760 and C(15, 4) = 1,365; their ratio is 4! = 24."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign pr-008 permutation and combination items.",
+    "students": "Decide, then count."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: counting principle",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "1,320."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Does order matter?",
+    "instructor": "Officer slates vs committees, with the 3! argument.",
+    "students": "1,320 vs 220.",
+    "demo": "officers-vs-committee"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Sort and count",
+    "instructor": "Card sort with six scenarios.",
+    "students": "336; 120; 120; 32,760; 1,365.",
+    "demo": "toppings"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Formulas and notation",
+    "instructor": "Factorial formulas; calculator nPr and nCr keys; 0! = 1.",
+    "students": "P(15, 4) = 32,760; C(15, 4) = 1,365."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Write the scenario",
+    "instructor": "Groups write one \"order matters\" and one \"order does not matter\" scenario for the same n and r, swap with another group, and count.",
+    "students": "Write, swap, count; then pr-008 items."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Which is bigger?",
+    "instructor": "Ask students to predict which is larger for n = 10, r = 3 and by what factor.",
+    "students": "P is 3! = 6 times C."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "How many ways can 8 runners finish first, second, and third?",
+   "answer": "Order matters: P(8, 3) = 336."
+  },
+  {
+   "prompt": "How many 3-topping pizzas can be made from 10 toppings?",
+   "answer": "Order does not matter: C(10, 3) = 120."
+  },
+  {
+   "prompt": "Why is P(12, 3) six times C(12, 3)?",
+   "answer": "Each group of 3 can be ordered 3! = 6 ways."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "In how many ways can you choose 4 of 9 friends for a road trip?",
+   "answer": "C(9, 4) = 126."
+  },
+  {
+   "prompt": "In how many ways can 4 of the 9 friends fill the driver, navigator, and two named back seats?",
+   "answer": "Order matters: P(9, 4) = 3,024."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute 5!, 8!/5!, and 0!."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: officers vs committee (1,320 vs 220). Students then do runners (336) and toppings (120)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student uses C for officers and another computes 12 × 3 = 36. Students explain and fix both."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-008",
+   "note": "Counting Practice"
+  },
+  {
+   "resource": "pr-002",
+   "note": "Intro to Counting Methods (handwritten notes)"
+  }
+ ],
+ "accessibility": [
+  "Probability Workbench tables have row and column headers that screen readers announce.",
+  "Give probabilities as a fraction, a decimal, and a percent, so students can work in the form they read best.",
+  "Physical materials (coins, dice, cards) have a text or table alternative in the tool.",
+  "Factorials are written out as products in the Explain tab, which reads better aloud than the \"!\" symbol."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-C2": "Understand, define, and evaluate a permutation and combination.",
+  "PR-C3": "Read and interpret counting scenarios, being able to apply correct counting methods.",
+  "PR-C1": "Evaluate counting problems using the fundamental counting principle."
+ },
+ "resources": [
+  "pr-008",
+  "pr-001",
+  "pt-003"
+ ],
+ "mathChecks": [
+  {
+   "id": "PR02-OF",
+   "quantity": "Officers: president, VP, treasurer from 12",
+   "value": "1,320",
+   "computedBy": "P(12, 3)",
+   "checkedBy": "enumerate ordered triples",
+   "passed": true
+  },
+  {
+   "id": "PR02-CM",
+   "quantity": "Committee of 3 from 12",
+   "value": "220",
+   "computedBy": "C(12, 3)",
+   "checkedBy": "enumerate subsets",
+   "passed": true
+  },
+  {
+   "id": "PR02-RT",
+   "quantity": "Ratio officers/committees",
+   "value": "6",
+   "computedBy": "P/C",
+   "checkedBy": "3!",
+   "passed": true
+  },
+  {
+   "id": "PR02-RC",
+   "quantity": "Top 3 finishers of 8 runners",
+   "value": "336",
+   "computedBy": "P(8, 3)",
+   "checkedBy": "n!/(n − r)!",
+   "passed": true
+  },
+  {
+   "id": "PR02-TP",
+   "quantity": "Choose 3 of 10 toppings",
+   "value": "120",
+   "computedBy": "C(10, 3)",
+   "checkedBy": "factorial formula",
+   "passed": true
+  },
+  {
+   "id": "PR02-BK",
+   "quantity": "Arrange 5 books on a shelf",
+   "value": "120",
+   "computedBy": "5!",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR02-F0",
+   "quantity": "0! (empty arrangement)",
+   "value": "1",
+   "computedBy": "definition",
+   "checkedBy": "C(n, n) = 1 needs 0! = 1",
+   "passed": true
+  },
+  {
+   "id": "PR02-PL",
+   "quantity": "Playlist: order 4 of 15 songs",
+   "value": "32,760",
+   "computedBy": "P(15, 4)",
+   "checkedBy": "factorials",
+   "passed": true
+  },
+  {
+   "id": "PR02-TM",
+   "quantity": "Team: choose 4 of 15 players",
+   "value": "1,365",
+   "computedBy": "C(15, 4)",
+   "checkedBy": "factorials",
+   "passed": true
+  },
+  {
+   "id": "PR02-W1",
+   "quantity": "Error: 12 × 3 for officers",
+   "value": "36",
+   "computedBy": "hand",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR02-E1",
+   "quantity": "Exit: choose 4 of 9 friends",
+   "value": "126",
+   "computedBy": "C(9, 4)",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR02-E2",
+   "quantity": "Exit: 4 of 9 friends in 4 ordered seats",
+   "value": "3,024",
+   "computedBy": "P(9, 4)",
+   "checkedBy": "enumerate",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 12
+ }
+}

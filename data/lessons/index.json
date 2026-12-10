@@ -1,0 +1,679 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "combinedPairs": [
+  [
+   "GF-01",
+   "GF-02"
+  ],
+  [
+   "ST-02",
+   "ST-03"
+  ],
+  [
+   "PR-01",
+   "PR-02"
+  ],
+  [
+   "VA-05",
+   "VA-06"
+  ],
+  [
+   "FD-02",
+   "FD-03"
+  ]
+ ],
+ "lessons": [
+  {
+   "id": "GF-01",
+   "unit": "GF",
+   "title": "Linear growth: recursive and explicit forms",
+   "outcomes": [
+    "GF-L1",
+    "GF-L2"
+   ],
+   "resources": [
+    "gf-001",
+    "gf-029"
+   ],
+   "demoTool": "Growth Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-02",
+   "unit": "GF",
+   "title": "Solving linear growth models",
+   "outcomes": [
+    "GF-L2",
+    "GF-L3"
+   ],
+   "resources": [
+    "gf-001",
+    "gf-004"
+   ],
+   "demoTool": "Growth Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-03",
+   "unit": "GF",
+   "title": "Simple interest",
+   "outcomes": [
+    "GF-L4",
+    "GF-L4a",
+    "GF-L4b",
+    "GF-L4c",
+    "GF-L4d"
+   ],
+   "resources": [
+    "gf-006",
+    "gf-009",
+    "gf-004"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-04",
+   "unit": "GF",
+   "title": "Exponential growth; linear vs exponential",
+   "outcomes": [
+    "GF-E1",
+    "GF-E2",
+    "GF-E3"
+   ],
+   "resources": [
+    "gf-010",
+    "gf-013"
+   ],
+   "demoTool": "Growth Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-05",
+   "unit": "GF",
+   "title": "Solving exponential models (including logarithms)",
+   "outcomes": [
+    "GF-E4"
+   ],
+   "resources": [
+    "gf-013",
+    "gf-019"
+   ],
+   "demoTool": "Growth Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-06",
+   "unit": "GF",
+   "title": "Compound interest",
+   "outcomes": [
+    "GF-E5",
+    "GF-E5a",
+    "GF-E5b",
+    "GF-E5d"
+   ],
+   "resources": [
+    "gf-016"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-07",
+   "unit": "GF",
+   "title": "Solving the compound interest formula",
+   "outcomes": [
+    "GF-E5c",
+    "GF-E5d",
+    "GF-L4c"
+   ],
+   "resources": [
+    "gf-019"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-08",
+   "unit": "GF",
+   "title": "Annuities and saving plans",
+   "outcomes": [
+    "GF-F1",
+    "GF-F3"
+   ],
+   "resources": [
+    "gf-021"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "GF-09",
+   "unit": "GF",
+   "title": "Loans: car loans and mortgages",
+   "outcomes": [
+    "GF-F2",
+    "GF-F3"
+   ],
+   "resources": [
+    "gf-025",
+    "gf-028"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Required",
+   "note": "Optional student-loan example (CR-04): simple interest accrued each semester, tallied across semesters.",
+   "content": "full"
+  },
+  {
+   "id": "GF-10",
+   "unit": "GF",
+   "title": "Credit cards and minimum payments",
+   "outcomes": [
+    "GF-F4",
+    "GF-F4a"
+   ],
+   "resources": [
+    "gf-030"
+   ],
+   "demoTool": "Finance Studio",
+   "status": "Optional",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "ST-01",
+   "unit": "ST",
+   "title": "Data, samples, and honest displays",
+   "outcomes": [
+    "ST-D1",
+    "ST-D2",
+    "ST-I1",
+    "ST-I6"
+   ],
+   "resources": [
+    "st-003",
+    "st-013"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "Misuses of data (ST-I6) is new app content (AD-01).",
+   "content": "full"
+  },
+  {
+   "id": "ST-02",
+   "unit": "ST",
+   "title": "Measures of center and range",
+   "outcomes": [
+    "ST-M1",
+    "ST-M1a",
+    "ST-M1b",
+    "ST-M2",
+    "ST-M3"
+   ],
+   "resources": [
+    "st-005",
+    "st-003"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "ST-03",
+   "unit": "ST",
+   "title": "Five-number summary and box plots",
+   "outcomes": [
+    "ST-M1c",
+    "ST-D2",
+    "ST-I2",
+    "ST-M2"
+   ],
+   "resources": [
+    "st-007",
+    "st-025"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "ST-04",
+   "unit": "ST",
+   "title": "Variance, standard deviation, and comparing data sets",
+   "outcomes": [
+    "ST-M1d",
+    "ST-M3",
+    "ST-M4",
+    "ST-I3"
+   ],
+   "resources": [
+    "st-009",
+    "st-011"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "ST-05",
+   "unit": "ST",
+   "title": "The normal distribution and the Empirical Rule",
+   "outcomes": [
+    "ST-N1",
+    "ST-I5"
+   ],
+   "resources": [
+    "st-018",
+    "st-020"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "ST-06",
+   "unit": "ST",
+   "title": "z-scores, percentiles, and predictions",
+   "outcomes": [
+    "ST-N2",
+    "ST-I4",
+    "ST-I5"
+   ],
+   "resources": [
+    "st-020",
+    "st-041"
+   ],
+   "demoTool": "Statistics Explorer",
+   "status": "Required",
+   "note": "Predictions (ST-I4) is new app content (AD-05).",
+   "content": "full"
+  },
+  {
+   "id": "PR-01",
+   "unit": "PR",
+   "title": "The fundamental counting principle",
+   "outcomes": [
+    "PR-C1",
+    "PR-C3"
+   ],
+   "resources": [
+    "pr-008"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "PR-02",
+   "unit": "PR",
+   "title": "Permutations and combinations",
+   "outcomes": [
+    "PR-C2",
+    "PR-C3"
+   ],
+   "resources": [
+    "pr-008"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "PR-03",
+   "unit": "PR",
+   "title": "Sample spaces, events, and probability as a percent",
+   "outcomes": [
+    "PR-P1",
+    "PR-P2",
+    "PR-P3",
+    "PR-P4"
+   ],
+   "resources": [
+    "pr-011",
+    "pr-024"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "PR-04",
+   "unit": "PR",
+   "title": "NOT and OR; contingency tables; mutually exclusive events",
+   "outcomes": [
+    "PR-P4a",
+    "PR-P4b",
+    "PR-P4e",
+    "PR-P5"
+   ],
+   "resources": [
+    "pr-010",
+    "pr-016",
+    "pr-014"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "PR-05",
+   "unit": "PR",
+   "title": "AND and conditional probability; independence",
+   "outcomes": [
+    "PR-P4c",
+    "PR-P4d",
+    "PR-P4e",
+    "PR-P6"
+   ],
+   "resources": [
+    "pr-020",
+    "pr-014",
+    "pr-013"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "PR-06",
+   "unit": "PR",
+   "title": "Counting in probability; expected value",
+   "outcomes": [
+    "PR-P7",
+    "PR-P8",
+    "PR-P8a"
+   ],
+   "resources": [
+    "pr-022",
+    "pr-013"
+   ],
+   "demoTool": "Probability Workbench",
+   "status": "Expected value Encouraged",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-01",
+   "unit": "VA",
+   "title": "Preference ballots: plurality and Borda count",
+   "outcomes": [
+    "VA-V1",
+    "VA-V2",
+    "VA-V2a",
+    "VA-V2b",
+    "VA-V4"
+   ],
+   "resources": [
+    "va-001",
+    "va-007"
+   ],
+   "demoTool": "Voting Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-02",
+   "unit": "VA",
+   "title": "Plurality with elimination and pairwise comparison",
+   "outcomes": [
+    "VA-V2c",
+    "VA-V2d",
+    "VA-V3",
+    "VA-V4"
+   ],
+   "resources": [
+    "va-001",
+    "va-005"
+   ],
+   "demoTool": "Voting Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-03",
+   "unit": "VA",
+   "title": "Fairness criteria and the limits of voting",
+   "outcomes": [
+    "VA-V5",
+    "VA-V6",
+    "VA-V6a",
+    "VA-V6b",
+    "VA-V6c",
+    "VA-V6d",
+    "VA-V7"
+   ],
+   "resources": [
+    "va-008",
+    "va-005"
+   ],
+   "demoTool": "Voting Lab",
+   "status": "Required",
+   "note": "Majority means more than half (M-01).",
+   "content": "full"
+  },
+  {
+   "id": "VA-04",
+   "unit": "VA",
+   "title": "The apportionment problem and Hamilton’s method",
+   "outcomes": [
+    "VA-A1",
+    "VA-A2",
+    "VA-A2a",
+    "VA-A3",
+    "VA-A3a"
+   ],
+   "resources": [
+    "va-014"
+   ],
+   "demoTool": "Apportionment Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-05",
+   "unit": "VA",
+   "title": "Divisor methods: Jefferson, Adams, and Webster",
+   "outcomes": [
+    "VA-A2",
+    "VA-A3b",
+    "VA-A3c",
+    "VA-A3d",
+    "VA-A5"
+   ],
+   "resources": [
+    "va-014"
+   ],
+   "demoTool": "Apportionment Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-06",
+   "unit": "VA",
+   "title": "Huntington-Hill and comparing methods",
+   "outcomes": [
+    "VA-A3e",
+    "VA-A2a",
+    "VA-A4",
+    "VA-A5"
+   ],
+   "resources": [
+    "pt-004"
+   ],
+   "demoTool": "Apportionment Lab",
+   "status": "Required",
+   "note": "Huntington-Hill added by CR-07; \"in your own words\" prompts (AD-11).",
+   "content": "full"
+  },
+  {
+   "id": "VA-07",
+   "unit": "VA",
+   "title": "Apportionment paradoxes and the limits of apportionment",
+   "outcomes": [
+    "VA-A6",
+    "VA-A7",
+    "VA-A7a",
+    "VA-A7b",
+    "VA-A7c",
+    "VA-A8"
+   ],
+   "resources": [
+    "va-016",
+    "va-017"
+   ],
+   "demoTool": "Apportionment Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "VA-08",
+   "unit": "VA",
+   "title": "Voting districts and gerrymandering",
+   "outcomes": [
+    "VA-G1",
+    "VA-G2",
+    "VA-G3",
+    "VA-G4"
+   ],
+   "resources": [
+    "oer-001"
+   ],
+   "demoTool": "Voting Lab (district grid)",
+   "status": "Encouraged",
+   "note": "Neutral, nonpartisan activity (AD-02).",
+   "content": "full"
+  },
+  {
+   "id": "FD-01",
+   "unit": "FD",
+   "title": "What is a fair share?",
+   "outcomes": [
+    "FD-B1",
+    "FD-B2",
+    "FD-B3",
+    "FD-C1",
+    "FD-D1"
+   ],
+   "resources": [
+    "fd-001"
+   ],
+   "demoTool": "Fair Division Lab",
+   "status": "Required",
+   "note": "Fair share is 1/N of the total value in each player’s own eyes (M-02).",
+   "content": "full"
+  },
+  {
+   "id": "FD-02",
+   "unit": "FD",
+   "title": "Divider-Chooser and Lone Divider",
+   "outcomes": [
+    "FD-C2",
+    "FD-C2a",
+    "FD-C2b",
+    "FD-C3"
+   ],
+   "resources": [
+    "fd-001",
+    "fd-008"
+   ],
+   "demoTool": "Fair Division Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  },
+  {
+   "id": "FD-03",
+   "unit": "FD",
+   "title": "Last Diminisher, Moving Knife, and when a method fails",
+   "outcomes": [
+    "FD-C2c",
+    "FD-C2d",
+    "FD-C3",
+    "FD-C4"
+   ],
+   "resources": [
+    "fd-003"
+   ],
+   "demoTool": "Fair Division Lab",
+   "status": "Required",
+   "note": "Moving Knife and a failing method are new app content (AD-04).",
+   "content": "full"
+  },
+  {
+   "id": "FD-04",
+   "unit": "FD",
+   "title": "Sealed Bids",
+   "outcomes": [
+    "FD-D2",
+    "FD-D2a",
+    "FD-D3",
+    "FD-D4"
+   ],
+   "resources": [
+    "fd-004",
+    "fd-008"
+   ],
+   "demoTool": "Fair Division Lab",
+   "status": "Required",
+   "note": "Bidding unfairly can backfire (FD-D4) is new app content (AD-03).",
+   "content": "full"
+  },
+  {
+   "id": "FD-05",
+   "unit": "FD",
+   "title": "Adjusted Winner",
+   "outcomes": [
+    "FD-D2b",
+    "FD-D3",
+    "FD-B2"
+   ],
+   "resources": [
+    "fd-006"
+   ],
+   "demoTool": "Fair Division Lab",
+   "status": "Required",
+   "note": "",
+   "content": "full"
+  }
+ ],
+ "tSessions": [
+  {
+   "id": "T-01",
+   "title": "Getting finance formulas into the calculator: rates, periods, and parentheses",
+   "unit": "GF",
+   "content": "full"
+  }
+ ],
+ "note": "Every core lesson has a 50-minute plan, a 75-minute plan, and a 105T extension. The five compact pairs also have a combined 75-minute plan (combined.json)."
+}

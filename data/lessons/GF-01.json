@@ -1,0 +1,431 @@
+{
+ "id": "GF-01",
+ "title": "Linear growth: recursive and explicit forms",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-L1",
+  "GF-L2"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "Linear growth adds the same amount d every step. The recursive form says how to get the next value from the last one; the explicit form jumps straight to any step: P_t = P_0 + d·t. On a graph, linear growth is a straight line.",
+ "whyItMatters": "Savings with a fixed weekly deposit, a meal-plan balance, a fleet that adds the same number of bikes each month: many everyday quantities change by a fixed amount. Linear models are also the base for simple interest (GF-03).",
+ "prerequisites": [
+  "Substituting a number into a formula and following the order of operations",
+  "Plotting points (t, P_t) and reading a graph",
+  "Working with negative numbers (a decreasing amount)"
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "gf-001",
+   "use": "Guided worksheet for Explore and Practice"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet: find the linear growth formulas"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: linear growth section"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Growth Models chapter"
+  }
+ ],
+ "technology": "Growth Explorer presets \"food-pantry\" and \"dining-dollars\" (One model mode); graph paper or a graphing app.",
+ "terms": [
+  "initial amount P_0",
+  "growth amount d (common difference)",
+  "time step t",
+  "recursive form",
+  "explicit form",
+  "linear growth"
+ ],
+ "misconceptions": [
+  {
+   "error": "Counting the starting amount as step 1.",
+   "why": "Week 1 sounds like \"the first number\".",
+   "response": "Label the table t = 0, 1, 2, … and say \"P_0 is before any growth.\" Week 5 is 240 + 35·5 = 415, not 240 + 35·4 = 380."
+  },
+  {
+   "error": "Multiplying P_0 by d: P_t = P_0·d·t.",
+   "why": "The formula has three letters next to each other.",
+   "response": "Ask whether the pantry really has 240 × 35 × 5 = 42,000 cans after 5 weeks. Linear growth adds d, it does not multiply."
+  },
+  {
+   "error": "Thinking d must be positive.",
+   "why": "The word \"growth\" suggests increase.",
+   "response": "Use the dining-dollars example: d = −32, and after 6 weeks P_6 = 288. A negative d gives a line that falls."
+  },
+  {
+   "error": "Using the recursive form to jump to a far step.",
+   "why": "It works for step 1, so students keep adding by hand.",
+   "response": "Ask for week 52. Recursion needs every week before it; the explicit form needs one calculation."
+  }
+ ],
+ "facilitation": [
+  "What stays the same from week to week? What changes?",
+  "Where is P_0 on the graph? Where do you see d?",
+  "Why does the recursive form need the previous value, but the explicit form does not?",
+  "What would d = 0 mean for the pantry?",
+  "How can you tell from a table alone that growth is linear?"
+ ],
+ "demo": {
+  "tool": "Growth Explorer",
+  "presets": [
+   {
+    "id": "food-pantry",
+    "title": "Food pantry: 240 cans, +35 cans per week",
+    "inputs": {
+     "P0": 240,
+     "d": 35,
+     "steps": 15
+    },
+    "explore": "Show the table to week 15 and the graph; point out the constant \"change from previous\" column.",
+    "explain": "Shows the recursive form P_t = P_(t−1) + 35 and the explicit form P_t = 240 + 35t, with weeks 1–3 worked.",
+    "interpret": "\"What does d = 35 mean here?\" (The pantry gains 35 cans each week.) \"How many cans after a 15-week semester?\" (765)",
+    "evaluate": "Predict week 10 before revealing (590). Predict how the graph changes if d becomes 50."
+   },
+   {
+    "id": "dining-dollars",
+    "title": "Dining dollars: $480, spending $32 per week",
+    "inputs": {
+     "P0": 480,
+     "d": -32,
+     "steps": 15
+    },
+    "explore": "Show a decreasing linear model: the line falls by 32 each week.",
+    "explain": "Same two forms with d = −32: P_t = P_(t−1) − 32 and P_t = 480 − 32t.",
+    "interpret": "\"How much is left after 6 weeks?\" (288) \"After 10 weeks?\" (160)",
+    "evaluate": "Predict when the account reaches $0 before revealing the table (week 15: 0)."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Notice and wonder",
+    "instructor": "Project the pantry table for weeks 0 to 3: 240, 275, 310, 345. Ask what students notice.",
+    "students": "Notice that 35 is added each week; predict week 4 (380).",
+    "slide": "Food pantry: 240, 275, 310, 345, … What comes next? Why?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Two ways to describe the same pattern",
+    "instructor": "Name P_0 = 240 and d = 35. Write the recursive form P_t = P_(t−1) + 35 together, then ask how to reach week 10 without listing every week.",
+    "students": "Write the recursive form; find week 5 (415) by adding; suggest \"240 plus 35 ten times\" for week 10.",
+    "prompts": [
+     "What do you need to know to use the recursive form?",
+     "How many 35s are in week 10?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Table, formula, graph",
+    "instructor": "Pairs complete the table to week 5 and plot it; then open Growth Explorer \"food-pantry\" to week 15.",
+    "students": "Write P_t = 240 + 35t; check week 10 (590) and week 15 (765); describe the graph as a straight line rising 35 per week.",
+    "demo": "food-pantry"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Linear growth in three forms",
+    "instructor": "Post the summary: recursive, explicit, graph (straight line; P_0 is the starting height, d is the rise per step). Show \"dining-dollars\" for a negative d.",
+    "students": "Write both forms for the dining dollars; find the balance after 6 weeks (288).",
+    "demo": "dining-dollars"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "From a table to a model",
+    "instructor": "Give the table 12, 19, 26, 33 and two worksheet items from gf-001.",
+    "students": "Find P_0 = 12 and d = 7, write P_t = 12 + 7t, and find P_10 (82)."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket; preview that next class solves linear models for an unknown.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Notice and wonder",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Predict week 4 (380)."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Two ways to describe the same pattern",
+    "instructor": "Name P_0 and d; write the recursive form; challenge the class to reach week 10 without listing every week.",
+    "students": "Week 5 by adding (415); week 10 by reasoning (590)."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Table, formula, graph",
+    "instructor": "Pairs build the table to week 5, plot it by hand, then check with Growth Explorer \"food-pantry\".",
+    "students": "Write the explicit form; verify weeks 10 and 15 (590, 765).",
+    "demo": "food-pantry"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Three forms and a decreasing model",
+    "instructor": "Post the three-forms summary; work the dining-dollars example with d = −32; discuss what the line looks like when d is negative or zero.",
+    "students": "Find P_6 = 288 and P_10 = 160; sketch the falling line.",
+    "demo": "dining-dollars"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Stations",
+    "instructor": "Three stations: (1) a table to a formula (12, 19, 26, 33); (2) a story to a formula: a bike-share program starts with 120 bikes and adds 15 per month; (3) gf-001 items. Rotate every 6–7 minutes.",
+    "students": "Station 1: P_t = 12 + 7t, P_10 = 82. Station 2: P_t = 120 + 15t, P_8 = 240. Station 3: worksheet items."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "What does each number mean?",
+    "instructor": "Ask students to explain P_0 and d for each station in words, then predict a graph change when d doubles.",
+    "students": "Explain each number in context; predict \"steeper line\"."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "The pantry has 240 cans and gains 35 per week. How many cans after 10 weeks?",
+   "answer": "590 cans (240 + 35·10)."
+  },
+  {
+   "prompt": "A table reads 12, 19, 26, 33. Write the explicit form and find P_10.",
+   "answer": "P_t = 12 + 7t; P_10 = 82."
+  },
+  {
+   "prompt": "In P_t = 480 − 32t, what do 480 and −32 mean?",
+   "answer": "480 is the starting balance P_0; −32 is the change each week (32 dollars are spent each week)."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A plant is 4 cm tall and grows 1.5 cm each week. Write the recursive form and the explicit form.",
+   "answer": "Recursive: P_t = P_(t−1) + 1.5 with P_0 = 4. Explicit: P_t = 4 + 1.5t."
+  },
+  {
+   "prompt": "How tall is the plant after 6 weeks?",
+   "answer": "13 cm (4 + 1.5·6)."
+  },
+  {
+   "prompt": "Describe the graph of this model.",
+   "answer": "A straight line that starts at 4 on the vertical axis and rises 1.5 cm per week (week 3: 8.5 cm)."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Two quick items: identify P_0 and d in P_t = 75 + 12t; find the change from one step to the next in 9, 14, 19, 24."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: phone storage starts at 18 GB and grows 2.5 GB per month; write both forms and find month 4 (28 GB). Students then do the bike-share story (120 bikes, +15 per month) and find month 8 (240)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Show two solutions for pantry week 5: (a) 240 + 35·4 = 380; (b) 240·35·5 = 42,000. Students name each error and fix it (415)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-001",
+   "note": "Linear Growth Models guided worksheet"
+  },
+  {
+   "resource": "gf-004",
+   "note": "Linear Growth and Simple Interest Practice (linear items)"
+  }
+ ],
+ "accessibility": [
+  "Growth Explorer graphs have a \"Show as table\" view and a one-sentence summary that is announced when values change.",
+  "Read formulas aloud in words, for example \"P sub t equals P sub zero plus d times t\".",
+  "Handouts print in black and white; table columns are labeled rather than color-coded.",
+  "The table view lists t, P_t, and the change, so the constant difference can be heard, not only seen."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-L1": "Understand linear growth in recursive, explicit, and visual form.",
+  "GF-L2": "Model linear growth applications using a recursive or explicit growth formula."
+ },
+ "resources": [
+  "gf-001",
+  "gf-029",
+  "pt-001",
+  "oer-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF01-P1",
+   "quantity": "Food pantry cans after 1 weeks",
+   "value": "275",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P2",
+   "quantity": "Food pantry cans after 2 weeks",
+   "value": "310",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P3",
+   "quantity": "Food pantry cans after 3 weeks",
+   "value": "345",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P4",
+   "quantity": "Food pantry cans after 4 weeks",
+   "value": "380",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P5",
+   "quantity": "Food pantry cans after 5 weeks",
+   "value": "415",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P10",
+   "quantity": "Food pantry cans after 10 weeks",
+   "value": "590",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-P15",
+   "quantity": "Food pantry cans after 15 weeks",
+   "value": "765",
+   "computedBy": "P_0 + d·t",
+   "checkedBy": "add 35 repeatedly",
+   "passed": true
+  },
+  {
+   "id": "GF01-W5",
+   "quantity": "Off-by-one error: week 5 computed as 240 + 35·4",
+   "value": "380",
+   "computedBy": "240 + 35·4",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF01-WM",
+   "quantity": "Multiplying error: 240·35·5",
+   "value": "42,000",
+   "computedBy": "240 × 35 × 5",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF01-D6",
+   "quantity": "Dining dollars after 6 weeks",
+   "value": "288",
+   "computedBy": "480 − 32·6",
+   "checkedBy": "subtract 32 six times",
+   "passed": true
+  },
+  {
+   "id": "GF01-D10",
+   "quantity": "Dining dollars after 10 weeks",
+   "value": "160",
+   "computedBy": "480 − 32·10",
+   "checkedBy": "subtract 32 ten times",
+   "passed": true
+  },
+  {
+   "id": "GF01-D15",
+   "quantity": "Dining dollars after 15 weeks",
+   "value": "0",
+   "computedBy": "480 − 32·15",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF01-C10",
+   "quantity": "Check table 12, 19, 26, 33: value at t = 10",
+   "value": "82",
+   "computedBy": "12 + 7·10",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF01-E6",
+   "quantity": "Exit: plant height after 6 weeks (cm)",
+   "value": "13",
+   "computedBy": "4 + 1.5·6",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF01-E3",
+   "quantity": "Exit: plant height after 3 weeks (cm)",
+   "value": "8.5",
+   "computedBy": "4 + 1.5·3",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF01-B8",
+   "quantity": "Station: bike-share fleet 120 + 15t at t = 8",
+   "value": "240",
+   "computedBy": "120 + 15·8",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF01-T4",
+   "quantity": "T-hour: phone storage 18 + 2.5t at t = 4 (GB)",
+   "value": "28",
+   "computedBy": "18 + 2.5·4",
+   "checkedBy": "recursive",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 17
+ }
+}

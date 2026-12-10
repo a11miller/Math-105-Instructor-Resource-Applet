@@ -1,0 +1,438 @@
+{
+ "id": "ST-05",
+ "title": "The normal distribution and the Empirical Rule",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-N1",
+  "ST-I5"
+ ],
+ "reviewOutcomes": [
+  "ST-M1d",
+  "ST-I1"
+ ],
+ "bigIdea": "Many measurements pile up in a symmetric, bell-shaped pattern: the normal distribution, centered at its mean μ with spread σ. For any normal distribution, about 68%, 95%, and 99.7% of the data lie within 1, 2, and 3 standard deviations of the mean.",
+ "whyItMatters": "The Empirical Rule turns a mean and a standard deviation into quick, useful percent statements (\"about 2.5% of deliveries take over 40 minutes\") and prepares for z-scores and percentiles (ST-06).",
+ "prerequisites": [
+  "Mean and standard deviation (ST-04)",
+  "Percents of a whole",
+  "Reading a histogram's shape (ST-01)"
+ ],
+ "prereqLessons": [
+  "ST-04"
+ ],
+ "materials": [
+  {
+   "resource": "st-018",
+   "use": "Normal distribution practice"
+  },
+  {
+   "resource": "st-020",
+   "use": "Working with the normal distribution"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: the normal distribution"
+  }
+ ],
+ "technology": "Statistics Explorer presets \"delivery-68\", \"delivery-above-40\", and \"delivery-25-40\" (Normal distribution, table mode).",
+ "terms": [
+  "normal distribution",
+  "bell curve",
+  "mean μ",
+  "standard deviation σ",
+  "Empirical Rule (68–95–99.7)",
+  "symmetric"
+ ],
+ "misconceptions": [
+  {
+   "error": "Applying the Empirical Rule to data that are not bell-shaped.",
+   "why": "The rule is memorable.",
+   "response": "Check the shape first; the rule describes normal (or nearly normal) data only."
+  },
+  {
+   "error": "Using 95% for \"above 2 standard deviations\".",
+   "why": "Mixing \"within\" and \"beyond\".",
+   "response": "95% are within 2 SD, so 5% are outside, split evenly: 2.5% above 40 and 2.5% below 20."
+  },
+  {
+   "error": "Adding band percents that overlap.",
+   "why": "Treating 68% and 95% as separate pieces.",
+   "response": "Break the curve into pieces: 34%, 34%, 13.5%, 13.5%, … Between 25 and 40 is 34% + 34% + 13.5% = 81.5%."
+  },
+  {
+   "error": "\"The Empirical Rule is exact.\"",
+   "why": "It looks like a formula.",
+   "response": "It is approximate: the table gives 68.26% between 25 and 35 and 2.28% above 40."
+  }
+ ],
+ "facilitation": [
+  "Where is the mean on the curve? Where are μ ± σ?",
+  "Why are the pieces on the two sides equal?",
+  "What percent is between the mean and 1 SD above it?",
+  "Would delivery times always be bell-shaped? What could change that?",
+  "How would you check whether a data set is roughly normal?"
+ ],
+ "demo": {
+  "tool": "Statistics Explorer",
+  "presets": [
+   {
+    "id": "delivery-68",
+    "title": "Campus food delivery times: mean 30 minutes, SD 5 (made-up model)",
+    "inputs": {
+     "mu": 30,
+     "sigma": 5,
+     "a": 25,
+     "b": 35
+    },
+    "explore": "Show the curve with the 1, 2, and 3 SD bands and the band table.",
+    "explain": "Shows the bands μ ± σ, μ ± 2σ, μ ± 3σ.",
+    "interpret": "\"About what percent of deliveries take 25 to 35 minutes?\" (About 68%; the table gives 68.26%.)",
+    "evaluate": "Predict the 2 SD band before revealing (20 to 40 minutes)."
+   },
+   {
+    "id": "delivery-above-40",
+    "title": "Deliveries over 40 minutes",
+    "inputs": {
+     "mu": 30,
+     "sigma": 5,
+     "a": 40
+    },
+    "explore": "Shade the region above 40.",
+    "explain": "40 is 2 SD above the mean; the Empirical Rule gives (100% − 95%)/2.",
+    "interpret": "\"About how many of 200 deliveries take over 40 minutes?\" (About 5, using 2.5%.)",
+    "evaluate": "Compare the Empirical Rule (2.5%) with the table (2.28%)."
+   },
+   {
+    "id": "delivery-25-40",
+    "title": "Deliveries between 25 and 40 minutes",
+    "inputs": {
+     "mu": 30,
+     "sigma": 5,
+     "a": 25,
+     "b": 40
+    },
+    "explore": "Shade an uneven region.",
+    "explain": "Break into pieces: 34% + 34% + 13.5%.",
+    "interpret": "\"What percent take 25 to 40 minutes?\" (About 81.5% by the rule; 81.85% by the table.)",
+    "evaluate": "Predict the percent between 20 and 35, then check."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Shapes",
+    "instructor": "Show three histograms (skewed left, symmetric bell, skewed right) from st-013. Ask which one matches heights of adults.",
+    "students": "Choose and explain.",
+    "slide": "Which shape would heights of adults have? Why?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "The normal curve",
+    "instructor": "Draw the bell curve for delivery times (μ = 30, σ = 5), label 15, 20, 25, 30, 35, 40, 45, and state the Empirical Rule.",
+    "students": "Label the bands: 25 to 35, 20 to 40, 15 to 45 minutes.",
+    "demo": "delivery-68"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Pieces of the curve",
+    "instructor": "Pairs split the curve into pieces (34%, 13.5%, 2.35%, 0.15%) and answer four questions, then check with the presets.",
+    "students": "Above 35: 16.0%; above 40: 2.5%; between 25 and 40: 81.5%; between 15 and 45: 99.7%.",
+    "demo": "delivery-above-40"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Rule vs table; counts",
+    "instructor": "Compare the Empirical Rule with the table areas; turn percents into counts for 200 deliveries.",
+    "students": "Rule 2.5% vs table 2.28%; about 5 of 200 deliveries take over 40 minutes.",
+    "demo": "delivery-25-40"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign st-018 and st-020 Empirical Rule items.",
+    "students": "Solve with sketches."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Shapes",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Choose and explain."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "The normal curve",
+    "instructor": "Draw and label the curve; state the rule.",
+    "students": "25 to 35, 20 to 40, 15 to 45.",
+    "demo": "delivery-68"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Pieces of the curve",
+    "instructor": "Pieces activity with four questions; check with presets.",
+    "students": "16.0%; 2.5%; 81.5%.",
+    "demo": "delivery-above-40"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Rule vs table; counts",
+    "instructor": "Compare rule and table; counts for 200 deliveries.",
+    "students": "68.26% vs 68%; 81.85% vs 81.5%; about 5 late deliveries.",
+    "demo": "delivery-25-40"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Card match",
+    "instructor": "Groups match question cards (\"above μ + σ\", \"between μ − 2σ and μ + σ\", …) to percent cards, then work st-018 items.",
+    "students": "Match and justify with a sketch."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "When not to use it",
+    "instructor": "Show a skewed histogram and ask whether the rule applies.",
+    "students": "Explain why not."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Delivery times are normal with mean 30 and SD 5. About what percent take more than 40 minutes?",
+   "answer": "40 is 2 SD above the mean: (100% − 95%)/2 = 2.5%."
+  },
+  {
+   "prompt": "About what percent take between 25 and 40 minutes?",
+   "answer": "34% + 34% + 13.5% = 81.5%."
+  },
+  {
+   "prompt": "Within what interval do about 99.7% of delivery times fall?",
+   "answer": "15 to 45 minutes (μ ± 3σ)."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Exam scores are normal with mean 72 and SD 8 (made-up). About what percent are between 56 and 88?",
+   "answer": "56 and 88 are 2 SD from the mean, so about 95.0%."
+  },
+  {
+   "prompt": "About what percent of scores are above 80?",
+   "answer": "80 is 1 SD above the mean: (100% − 68%)/2 = 16.0%."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "For μ = 30 and σ = 5, list μ ± σ, μ ± 2σ, μ ± 3σ."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: percent above 40 minutes (2.5%) with a labeled sketch. Students then find the percent between 25 and 40 (81.5%)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student says 95% of deliveries take over 40 minutes, and another adds 68% + 95% for \"between 20 and 35\". Students sketch and fix both (between 20 and 35: 13.5% + 34% + 34% = 81.5%)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-018",
+   "note": "Normal Distribution Practice"
+  },
+  {
+   "resource": "st-020",
+   "note": "Working with the Normal Distribution (Empirical Rule items)"
+  },
+  {
+   "resource": "st-011",
+   "note": "Standard Deviation Practice with Empirical Rule"
+  }
+ ],
+ "accessibility": [
+  "Every Statistics Explorer chart has a table view and a text summary; histograms and box plots have SVG titles and descriptions.",
+  "Data sets are short enough to read aloud; provide them as a typed list as well as a display.",
+  "Groups in comparison charts are labeled by name, not only by color.",
+  "The normal curve has an Empirical Rule band table beside it; shaded regions are also described in words (\"more than 40\")."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-N1": "Apply and interpret the Empirical Rule.",
+  "ST-I5": "Analyze normally distributed data by interpreting percentiles/probabilities, comparing, and contrasting similar data sets.",
+  "ST-M1d": "Variance and standard deviation (by hand and with technology).",
+  "ST-I1": "Identify key features of data sets given frequency distributions or histograms."
+ },
+ "resources": [
+  "st-018",
+  "st-020",
+  "pt-002"
+ ],
+ "mathChecks": [
+  {
+   "id": "ST05-B1",
+   "quantity": "1 SD band",
+   "value": "25 to 35",
+   "computedBy": "μ ± σ",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-B2",
+   "quantity": "2 SD band",
+   "value": "20 to 40",
+   "computedBy": "μ ± 2σ",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-B3",
+   "quantity": "3 SD band",
+   "value": "15 to 45",
+   "computedBy": "μ ± 3σ",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-a40",
+   "quantity": "Empirical Rule: above 40 (2 SD)",
+   "value": "2.5%",
+   "computedBy": "(100% − 95%)/2",
+   "checkedBy": "symmetry",
+   "passed": true
+  },
+  {
+   "id": "ST05-a35",
+   "quantity": "Empirical Rule: above 35 (1 SD)",
+   "value": "16.0%",
+   "computedBy": "(100% − 68%)/2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-b2540",
+   "quantity": "Empirical Rule: between 25 and 40",
+   "value": "81.5%",
+   "computedBy": "34% + 34% + 13.5%",
+   "checkedBy": "sum of pieces",
+   "passed": true
+  },
+  {
+   "id": "ST05-b1545",
+   "quantity": "Empirical Rule: between 15 and 45",
+   "value": "99.7%",
+   "computedBy": "3 SD band",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-bl20",
+   "quantity": "Empirical Rule: below 20",
+   "value": "2.5%",
+   "computedBy": "(100% − 95%)/2",
+   "checkedBy": "symmetry",
+   "passed": true
+  },
+  {
+   "id": "ST05-T68",
+   "quantity": "Table mode: between 25 and 35",
+   "value": "68.26%",
+   "computedBy": "table areas",
+   "checkedBy": "Simpson integration",
+   "passed": true
+  },
+  {
+   "id": "ST05-X68",
+   "quantity": "Exact: between 25 and 35",
+   "value": "68.27%",
+   "computedBy": "erf",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST05-T40",
+   "quantity": "Table mode: above 40",
+   "value": "2.28%",
+   "computedBy": "1 − table area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST05-T2540",
+   "quantity": "Table mode: between 25 and 40",
+   "value": "81.85%",
+   "computedBy": "table",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST05-N200",
+   "quantity": "Of 200 deliveries, about how many over 40 minutes",
+   "value": "5",
+   "computedBy": "2.5% of 200",
+   "checkedBy": "200/40",
+   "passed": true
+  },
+  {
+   "id": "ST05-e95",
+   "quantity": "Exit: between 56 and 88 (mean 72, SD 8)",
+   "value": "95.0%",
+   "computedBy": "2 SD band",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-e80",
+   "quantity": "Exit: above 80",
+   "value": "16.0%",
+   "computedBy": "(100% − 68%)/2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST05-ez",
+   "quantity": "Exit: SDs from mean for 88",
+   "value": "2",
+   "computedBy": "(88 − 72)/8",
+   "checkedBy": "hand",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 16
+ }
+}

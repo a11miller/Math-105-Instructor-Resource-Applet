@@ -1,0 +1,188 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "principles": [
+  "Support, not new content: every activity revisits outcomes already taught.",
+  "Practice with feedback.",
+  "Retrieval and spacing: open by revisiting earlier material.",
+  "Errors are useful: error analysis and corrections are normal parts of the hour.",
+  "Algebra skills in context, tied to the current unit.",
+  "Same course, same standards: same content and the same grade as every Math 105 student.",
+  "No student records in the app."
+ ],
+ "structures": [
+  {
+   "id": "A",
+   "name": "Retrieval and practice",
+   "bestFor": "A typical week",
+   "segments": [
+    [
+     "Retrieval warm-up",
+     8
+    ],
+    [
+     "Worked-example pair",
+     12
+    ],
+    [
+     "Course worksheet practice",
+     25
+    ],
+    [
+     "Exit check",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Homework studio",
+   "bestFor": "Weeks with heavy MyOpenMath homework",
+   "segments": [
+    [
+     "Retrieval warm-up",
+     5
+    ],
+    [
+     "Mini-review of the hardest homework idea",
+     10
+    ],
+    [
+     "Small-group homework time",
+     30
+    ],
+    [
+     "Wrap-up",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Error analysis and corrections",
+   "bestFor": "After a quiz or exam",
+   "segments": [
+    [
+     "Warm-up",
+     5
+    ],
+    [
+     "Error analysis",
+     15
+    ],
+    [
+     "Corrections or a parallel problem set",
+     25
+    ],
+    [
+     "Reflection",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Exam preparation",
+   "bestFor": "Before a midterm or final",
+   "segments": [
+    [
+     "Retrieval across the unit",
+     10
+    ],
+    [
+     "Exam review sheet in stations",
+     35
+    ],
+    [
+     "Self-check and plan",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Skills in context",
+   "bestFor": "Early in a unit with heavier algebra",
+   "segments": [
+    [
+     "Skill refresher",
+     15
+    ],
+    [
+     "Course worksheet practice",
+     30
+    ],
+    [
+     "Exit check",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Project workshop",
+   "bestFor": "When a course project is running",
+   "segments": [
+    [
+     "Goals",
+     5
+    ],
+    [
+     "Guided work time with checkpoints",
+     40
+    ],
+    [
+     "Next steps",
+     5
+    ]
+   ]
+  }
+ ],
+ "worksheets": {
+  "GF": [
+   "gf-004",
+   "gf-009",
+   "gf-013",
+   "gf-019",
+   "gf-021",
+   "gf-025",
+   "gf-028",
+   "gf-029",
+   "gf-051"
+  ],
+  "ST": [
+   "st-003",
+   "st-005",
+   "st-007",
+   "st-009",
+   "st-011",
+   "st-018",
+   "st-020",
+   "st-025",
+   "st-041"
+  ],
+  "PR": [
+   "pr-008",
+   "pr-011",
+   "pr-014",
+   "pr-016",
+   "pr-018",
+   "pr-020",
+   "pr-022",
+   "pr-023",
+   "pr-032"
+  ],
+  "VA": [
+   "va-005",
+   "va-007",
+   "va-016",
+   "va-017",
+   "va-024"
+  ],
+  "FD": [
+   "fd-008",
+   "fd-012"
+  ]
+ },
+ "gaps": "The app provides original practice where no course worksheet exists: misuses of data (ST-I6), predictions (ST-I4), Huntington-Hill (VA-A3e), districts and gerrymandering (VA-G1 to VA-G4), Moving Knife and a failing method (FD-C2d, FD-C4), and bidding unfairly (FD-D4)."
+}

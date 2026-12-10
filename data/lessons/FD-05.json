@@ -1,0 +1,417 @@
+{
+ "id": "FD-05",
+ "title": "Adjusted Winner",
+ "unit": "FD",
+ "status": "Required",
+ "outcomes": [
+  "FD-D2b",
+  "FD-D3",
+  "FD-B2"
+ ],
+ "reviewOutcomes": [
+  "FD-D1",
+  "FD-B1"
+ ],
+ "bigIdea": "In Adjusted Winner, two people each spread 100 points over the items. Each item first goes to whoever values it more. Then the leader gives items to the other person, starting with the item whose point ratio (leader ÷ other) is smallest, until the totals are equal; usually one item is split by solving an equation. The result is envy-free, equitable, and Pareto optimal.",
+ "whyItMatters": "Adjusted Winner has been proposed for divorce settlements, business partnerships, and negotiations. It is the one method in the course that achieves all three fairness properties at once for two people, and it shows how algebra can settle a dispute.",
+ "prerequisites": [
+  "Fair-division properties: envy-free, equitable, Pareto optimal (FD-01)",
+  "Solving a linear equation in one variable",
+  "Ratios"
+ ],
+ "prereqLessons": [
+  "FD-01",
+  "FD-04"
+ ],
+ "materials": [
+  {
+   "resource": "fd-006",
+   "use": "The Adjusted Winner method"
+  },
+  {
+   "resource": "fd-008",
+   "use": "Fair division practice"
+  },
+  {
+   "resource": "pt-005",
+   "use": "Accessible course notes: Adjusted Winner"
+  }
+ ],
+ "technology": "Fair Division Lab preset \"siblings-aw\" (Adjusted Winner module).",
+ "terms": [
+  "Adjusted Winner",
+  "points (100 each)",
+  "initial allocation",
+  "point ratio",
+  "splitting an item",
+  "envy-free, equitable, Pareto optimal"
+ ],
+ "table": {
+  "caption": "Made-up example: two siblings (P1 and P2) each spread 100 points over four shared items",
+  "header": [
+   "Item",
+   "P1 points",
+   "P2 points",
+   "First goes to"
+  ],
+  "rows": [
+   [
+    "Car",
+    "35",
+    "30",
+    "P1"
+   ],
+   [
+    "Piano",
+    "10",
+    "25",
+    "P2"
+   ],
+   [
+    "Bikes",
+    "15",
+    "20",
+    "P2"
+   ],
+   [
+    "Savings",
+    "40",
+    "25",
+    "P1"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Transferring the item the leader values least.",
+   "why": "Giving up \"the least important\" item sounds generous.",
+   "response": "Transfer in order of the ratio leader ÷ other, smallest first: Car 1.17 before Savings 1.60."
+  },
+  {
+   "error": "Splitting the item in half.",
+   "why": "Halving feels fair.",
+   "response": "Solve for the fraction that makes the totals equal: P1 keeps 7/13 of the Car (about 53.8%)."
+  },
+  {
+   "error": "Comparing raw totals instead of each person's own points.",
+   "why": "Points look like a shared currency.",
+   "response": "Each person's total uses their own points; the method equalizes those two totals."
+  },
+  {
+   "error": "Forgetting that 100 points must be spread by each person.",
+   "why": "Assigning points independently per item.",
+   "response": "Check that each column adds to 100 before starting."
+  }
+ ],
+ "facilitation": [
+  "Who gets each item at first? Why?",
+  "Who is ahead, and by how much?",
+  "Why transfer the item with the smallest ratio first?",
+  "How do you know the final division is envy-free?",
+  "Describe Adjusted Winner in your own words to the two siblings."
+ ],
+ "demo": {
+  "tool": "Fair Division Lab",
+  "presets": [
+   {
+    "id": "siblings-aw",
+    "title": "Two siblings, four items (made-up points)",
+    "inputs": {
+     "items": [
+      "Car",
+      "Piano",
+      "Bikes",
+      "Savings"
+     ],
+     "points": {
+      "P1": {
+       "Car": 35,
+       "Piano": 10,
+       "Bikes": 15,
+       "Savings": 40
+      },
+      "P2": {
+       "Car": 30,
+       "Piano": 25,
+       "Bikes": 20,
+       "Savings": 25
+      }
+     }
+    },
+    "explore": "Show the initial allocation, the transfer order, and the final split.",
+    "explain": "P1 leads 75 to 45; the Car (smallest ratio) is split by solving 40 + 35x = 45 + 30(1 − x).",
+    "interpret": "\"What fraction of the Car does each sibling get, and what are the final totals?\" (P1 keeps 7/13; both end with 58.85 points.)",
+    "evaluate": "Predict which item would be split if P1 valued the Car at 20 and Savings at 55."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Two people, four items",
+    "instructor": "Show the siblings' points table. Ask who should get each item.",
+    "students": "Propose an allocation.",
+    "slide": "Two siblings, 100 points each, four items. Who gets what?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Step 1: initial allocation",
+    "instructor": "Give each item to the person who values it more; total the points.",
+    "students": "P1: Car and Savings, 75 points. P2: Piano and Bikes, 45 points. P1 leads."
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "Step 2: transfer and split",
+    "instructor": "Pairs compute ratios for P1's items, choose the Car first, and solve for the fraction P1 keeps; check with the preset.",
+    "students": "Ratios: Car 1.17, Savings 1.60. Solve 40 + 35x = 45 + 30(1 − x): x = 7/13 (0.538); totals 58.85 and 58.85.",
+    "demo": "siblings-aw"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Why it is fair",
+    "instructor": "Show that the result is equitable (equal totals), envy-free, and Pareto optimal; students describe the method in their own words (FD-D3).",
+    "students": "Write a three-step description."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign fd-006 and fd-008 items.",
+    "students": "Apply Adjusted Winner."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Two people, four items",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Propose an allocation."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Step 1: initial allocation",
+    "instructor": "Initial allocation and totals.",
+    "students": "75 vs 45."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Step 2: transfer and split",
+    "instructor": "Ratios and the equation; check with the preset.",
+    "students": "x = 7/13; 58.85 each.",
+    "demo": "siblings-aw"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Why it is fair",
+    "instructor": "Equitable, envy-free, Pareto optimal; compare with Sealed Bids (FD-04).",
+    "students": "Compare the two methods."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Negotiation lab",
+    "instructor": "Pairs assign their own 100 points to four made-up items (a shared apartment's TV, couch, desk, and parking spot) and run Adjusted Winner by hand, then in the Lab.",
+    "students": "Report the split and final totals."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Honest points?",
+    "instructor": "Ask what happens if one person misreports their points, connecting to FD-04.",
+    "students": "Discuss."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "After the initial allocation, who is ahead, and by how much?",
+   "answer": "P1, with 75 points to P2's 45."
+  },
+  {
+   "prompt": "Why is the Car transferred before Savings?",
+   "answer": "Its ratio P1 ÷ P2 is smaller (1.17 vs 1.60), so moving it costs P1 the least per point gained by P2."
+  },
+  {
+   "prompt": "What fraction of the Car does P1 keep, and what are the final totals?",
+   "answer": "Solve 40 + 35x = 45 + 30(1 − x): x = 7/13; both end with 58.85 points."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "P1 gives the Laptop 60 points and the Bike 40; P2 gives each 50. Find the initial allocation.",
+   "answer": "P1 gets the Laptop (60 > 50); P2 gets the Bike (50 > 40). P1 leads 60 to 50."
+  },
+  {
+   "prompt": "Split the Laptop so the totals are equal.",
+   "answer": "Solve 60x = 50 + 50(1 − x): x = 10/11; both end with 54.55 points."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Solve 40 + 35x = 45 + 30(1 − x) and 60x = 50 + 50(1 − x)."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the siblings' split (x = 7/13). Students then do the Laptop and Bike example (x = 10/11)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student splits the Car in half and another transfers Savings first. Students compute both results and show why neither equalizes the totals correctly."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "fd-006",
+   "note": "The Adjusted Winner Method"
+  },
+  {
+   "resource": "fd-008",
+   "note": "Fair Division Practice"
+  }
+ ],
+ "accessibility": [
+  "Fair Division Lab shows every player's values in a table; cake pieces are described by position (0 to 12), not only drawn.",
+  "Players are named and marked by letter, not only by color.",
+  "Every cut and choice can be made with buttons or typed values; nothing requires dragging.",
+  "The transfer step is written as an equation and in words; students may solve it by hand or with the Lab."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "FD-D2b": "Adjusted Winner.",
+  "FD-D3": "Convey fair division methods in their own words.",
+  "FD-B2": "Express fairness properties of a basic fair division; envy free, Pareto optima, and equitable.",
+  "FD-D1": "Describe a discretely divisible scenario.",
+  "FD-B1": "Describe and identify a fair share."
+ },
+ "resources": [
+  "fd-006",
+  "fd-008",
+  "pt-005"
+ ],
+ "mathChecks": [
+  {
+   "id": "FD05-IA",
+   "quantity": "Initial points P1 (Car, Savings)",
+   "value": "75",
+   "computedBy": "items each values more",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD05-IB",
+   "quantity": "Initial points P2 (Piano, Bikes)",
+   "value": "45",
+   "computedBy": "items each values more",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD05-RC",
+   "quantity": "Ratio for Car (35/30)",
+   "value": "1.17",
+   "computedBy": "division",
+   "checkedBy": "fraction",
+   "passed": true
+  },
+  {
+   "id": "FD05-RS",
+   "quantity": "Ratio for Savings (40/25)",
+   "value": "1.60",
+   "computedBy": "division",
+   "checkedBy": "fraction",
+   "passed": true
+  },
+  {
+   "id": "FD05-X",
+   "quantity": "Fraction of the Car kept by P1",
+   "value": "0.538",
+   "computedBy": "exact algebra",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "FD05-XF",
+   "quantity": "Fraction of the Car kept by P1 (as a fraction)",
+   "value": "7/13",
+   "computedBy": "exact algebra",
+   "checkedBy": "hand: 65x = 35",
+   "passed": true
+  },
+  {
+   "id": "FD05-FP",
+   "quantity": "Final points each",
+   "value": "58.85",
+   "computedBy": "exact algebra",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "FD05-FQ",
+   "quantity": "P2 final points",
+   "value": "58.85",
+   "computedBy": "exact algebra",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "FD05-Xp",
+   "quantity": "Percent of the Car kept by P1",
+   "value": "53.8%",
+   "computedBy": "exact",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "FD05-eX",
+   "quantity": "Exit: fraction of the laptop kept by P1",
+   "value": "10/11",
+   "computedBy": "exact algebra",
+   "checkedBy": "hand: 110x = 100",
+   "passed": true
+  },
+  {
+   "id": "FD05-eP",
+   "quantity": "Exit: final points each",
+   "value": "54.55",
+   "computedBy": "exact",
+   "checkedBy": "bisection",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 11
+ }
+}

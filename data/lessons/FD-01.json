@@ -1,0 +1,430 @@
+{
+ "id": "FD-01",
+ "title": "What is a fair share?",
+ "unit": "FD",
+ "status": "Required",
+ "outcomes": [
+  "FD-B1",
+  "FD-B2",
+  "FD-B3",
+  "FD-C1",
+  "FD-D1"
+ ],
+ "reviewOutcomes": [],
+ "bigIdea": "In fair division, each person judges by their own values. With N people, a fair share is a piece worth at least 1/N of the whole in that person's own eyes. A division can also be envy-free (no one prefers someone else's share), equitable (everyone gets the same fraction of their own total), and Pareto optimal (no other division makes someone better off without making someone worse off). Goods can be continuous (cake, land, time) or discrete (a car, a piano).",
+ "whyItMatters": "Roommates splitting chores, heirs dividing an estate, and partners dividing a business face the same problem: people value things differently. A fair share defined by each person's own values is the standard every method in this unit is judged by.",
+ "prerequisites": [
+  "Fractions and percents",
+  "Proportional reasoning: part of a section is worth part of its value",
+  "Reading a table of values"
+ ],
+ "prereqLessons": [],
+ "materials": [
+  {
+   "resource": "fd-001",
+   "use": "Intro to fair division guided notes"
+  },
+  {
+   "resource": "pt-005",
+   "use": "Accessible course notes: fair division"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Fair Division chapter"
+  }
+ ],
+ "technology": "Fair Division Lab preset \"halves-ana-ben\" (\"A method that can fail\" with two people: equal halves, first chooser picks).",
+ "terms": [
+  "fair share (at least 1/N in your own eyes)",
+  "continuous (divisible) goods",
+  "discrete goods",
+  "envy-free",
+  "equitable",
+  "Pareto optimal"
+ ],
+ "table": {
+  "caption": "A cake 12 inches long: chocolate 0–4, vanilla 4–8, strawberry 8–12. Each person's value of each whole section (points)",
+  "header": [
+   "Person",
+   "Chocolate",
+   "Vanilla",
+   "Strawberry",
+   "Total",
+   "Fair share (2 people)"
+  ],
+  "rows": [
+   [
+    "Ana",
+    "6",
+    "3",
+    "3",
+    "12",
+    "6"
+   ],
+   [
+    "Ben",
+    "2",
+    "2",
+    "8",
+    "12",
+    "6"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "\"A fair share means an equal-size piece.\"",
+   "why": "Fair is heard as \"the same\".",
+   "response": "The halves [0, 6] and [6, 12] are the same size, but Ana values them at 7.50 and 4.50."
+  },
+  {
+   "error": "Judging someone else's share by your own values.",
+   "why": "Natural to see only one point of view.",
+   "response": "Ben's half [6, 12] is worth 9 to Ben and only 4.50 to Ana. Each person judges by their own values."
+  },
+  {
+   "error": "Thinking fair means envy-free or equitable.",
+   "why": "The words overlap in everyday speech.",
+   "response": "Both halves are fair here, and no one is envious, but the division is not equitable: Ana gets 62.5% of her total and Ben 75.0% of his."
+  },
+  {
+   "error": "Splitting a section's value incorrectly.",
+   "why": "Unsure how value spreads.",
+   "response": "Value is spread evenly within a section: [0, 6] is all of chocolate (6) plus half of vanilla (1.5), so Ana values it at 7.50."
+  }
+ ],
+ "facilitation": [
+  "What does \"fair\" mean if two people value the same thing differently?",
+  "Is a fair share for Ana the same size as a fair share for Ben?",
+  "How can both people get more than half \"in their own eyes\"?",
+  "Name one thing that is continuous and one that is discrete in your life.",
+  "Which matters more to you: envy-free or equitable? Why?"
+ ],
+ "demo": {
+  "tool": "Fair Division Lab",
+  "presets": [
+   {
+    "id": "halves-ana-ben",
+    "title": "Cut in half, Ana chooses first (Ana and Ben)",
+    "inputs": {
+     "values": {
+      "Ana": [
+       6,
+       3,
+       3
+      ],
+      "Ben": [
+       2,
+       2,
+       8
+      ]
+     }
+    },
+    "explore": "Show each person's value table and the result.",
+    "explain": "The cake is cut into equal halves; Ana takes the half she values more; Ben gets the other half.",
+    "interpret": "\"Did each person get a fair share in their own eyes?\" (Yes: Ana 7.50 ≥ 6; Ben 9 ≥ 6.)",
+    "evaluate": "Predict whether the halves would still be fair if Ben valued vanilla at 8 and strawberry at 2."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Is half fair?",
+    "instructor": "Ask: \"Two people share a cake. One loves chocolate; the other loves strawberry. Is cutting it in half fair?\"",
+    "students": "Discuss and give reasons.",
+    "slide": "Two people, one cake. One loves chocolate, one loves strawberry. Is half fair?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Value in your own eyes",
+    "instructor": "Introduce the cake (three 4-inch sections) and Ana's and Ben's values. Define a fair share as at least 1/N of the whole in your own eyes.",
+    "students": "Ana's total 12, fair share 6; with 3 people, 4."
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Valuing pieces",
+    "instructor": "Pairs value the two halves for each person and decide whether each person gets a fair share; then check with the preset.",
+    "students": "Ana: [0, 6] = 7.50, [6, 12] = 4.50. Ben: [0, 6] = 3, [6, 12] = 9. Ana would cut at 4.00 for a piece worth exactly 6.",
+    "demo": "halves-ana-ben"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Fairness properties; continuous vs discrete",
+    "instructor": "Define envy-free, equitable, and Pareto optimal with the cake example; contrast with a discrete estate (car, piano, painting).",
+    "students": "Envy-free: yes. Equitable: no (62.5% vs 75.0%). Discrete fair shares: Ana $4,000, Ben $4,000."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Guided notes",
+    "instructor": "Assign fd-001 fair-share items.",
+    "students": "Compute fair shares and piece values."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Is half fair?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Discuss."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Value in your own eyes",
+    "instructor": "Introduce the cake and the definition of a fair share.",
+    "students": "12; 6; 4."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Valuing pieces",
+    "instructor": "Pairs value pieces and check fairness with the preset.",
+    "students": "7.50, 4.50, 3, 9.",
+    "demo": "halves-ana-ben"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Fairness properties; continuous vs discrete",
+    "instructor": "Envy-free, equitable, Pareto optimal; discrete goods.",
+    "students": "62.5% vs 75.0%; $4,000, $4,000."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Sort and value",
+    "instructor": "Groups sort 10 scenario cards into continuous and discrete, then value three pieces of a new cake for each group member; fd-001 items.",
+    "students": "Sort and compute."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "What would you want?",
+    "instructor": "Ask students which fairness property they would insist on in an inheritance and why.",
+    "students": "Write a sentence."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Ben values chocolate 2, vanilla 2, strawberry 8. What is his fair share if 2 people share?",
+   "answer": "His total is 12, so a fair share is worth at least 6 to him."
+  },
+  {
+   "prompt": "How much does Ana value the piece from 0 to 6 inches?",
+   "answer": "All of chocolate (6) and half of vanilla (1.5): 7.50."
+  },
+  {
+   "prompt": "Is cake continuous or discrete? Is a car?",
+   "answer": "Cake is continuous (it can be cut anywhere); a car is discrete (it cannot be split)."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Cam values chocolate 3, vanilla 6, strawberry 9 on the same cake. Three people share it. What is Cam's fair share?",
+   "answer": "Total 18; fair share 6."
+  },
+  {
+   "prompt": "Is the piece from 6 to 10 inches a fair share for Cam?",
+   "answer": "Half of vanilla (3) plus half of strawberry (4.5): 7.50, which is at least 6, so yes."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "What is half of 3? One quarter of 8? One third of 12?"
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: Ana's value of [0, 6] = 7.50. Students then find Ben's value of [6, 12] = 9."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student says the halves are unfair to Ana because Ben's half \"looks better\". Students explain why fairness is judged in each person's own eyes."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "fd-001",
+   "note": "Intro to Fair Division guided notes"
+  },
+  {
+   "resource": "pt-005",
+   "note": "PreTeXt notes: Fair Division"
+  }
+ ],
+ "accessibility": [
+  "Fair Division Lab shows every player's values in a table; cake pieces are described by position (0 to 12), not only drawn.",
+  "Players are named and marked by letter, not only by color.",
+  "Every cut and choice can be made with buttons or typed values; nothing requires dragging."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "FD-B1": "Describe and identify a fair share.",
+  "FD-B2": "Express fairness properties of a basic fair division; envy free, Pareto optima, and equitable.",
+  "FD-B3": "Calculate fair shares based on preferences.",
+  "FD-C1": "Describe a continuously divisible scenario.",
+  "FD-D1": "Describe a discretely divisible scenario."
+ },
+ "resources": [
+  "fd-001",
+  "pt-005",
+  "oer-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "FD01-TA",
+   "quantity": "Ana's value of the whole cake",
+   "value": "12",
+   "computedBy": "sum of sections",
+   "checkedBy": "exact piece value",
+   "passed": true
+  },
+  {
+   "id": "FD01-FA",
+   "quantity": "Ana's fair share (2 people)",
+   "value": "6",
+   "computedBy": "total/2",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD01-FA3",
+   "quantity": "Ana's fair share if 3 people share",
+   "value": "4",
+   "computedBy": "total/3",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD01-P06",
+   "quantity": "Ana: value of [0, 6]",
+   "value": "7.50",
+   "computedBy": "exact piece value",
+   "checkedBy": "fine-grid sum",
+   "passed": true
+  },
+  {
+   "id": "FD01-P612",
+   "quantity": "Ana: value of [6, 12]",
+   "value": "4.50",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD01-B06",
+   "quantity": "Ben: value of [0, 6]",
+   "value": "3",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD01-B612",
+   "quantity": "Ben: value of [6, 12]",
+   "value": "9",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD01-PA",
+   "quantity": "Ana's share as a percent of her total",
+   "value": "62.5%",
+   "computedBy": "value/total",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD01-PB",
+   "quantity": "Ben's share as a percent of his total",
+   "value": "75.0%",
+   "computedBy": "value/total",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD01-CA",
+   "quantity": "Where Ana would cut for a piece worth exactly 6",
+   "value": "4.00",
+   "computedBy": "exact cut",
+   "checkedBy": "chocolate alone is worth 6",
+   "passed": true
+  },
+  {
+   "id": "FD01-DA",
+   "quantity": "Discrete: Ana's fair share",
+   "value": "$4,000",
+   "computedBy": "total/2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD01-DB",
+   "quantity": "Discrete: Ben's fair share",
+   "value": "$4,000",
+   "computedBy": "total/2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "FD01-eT",
+   "quantity": "Exit: Cam values sections 3, 6, 9; total",
+   "value": "18",
+   "computedBy": "sum",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD01-eF",
+   "quantity": "Exit: Cam's fair share among 3",
+   "value": "6",
+   "computedBy": "total/3",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD01-eP",
+   "quantity": "Exit: Cam's value of [6, 10]",
+   "value": "7.50",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 15
+ }
+}

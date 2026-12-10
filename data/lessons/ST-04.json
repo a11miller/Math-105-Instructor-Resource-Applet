@@ -1,0 +1,505 @@
+{
+ "id": "ST-04",
+ "title": "Variance, standard deviation, and comparing data sets",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-M1d",
+  "ST-M3",
+  "ST-M4",
+  "ST-I3"
+ ],
+ "reviewOutcomes": [
+  "ST-M1c",
+  "ST-I2"
+ ],
+ "bigIdea": "Standard deviation measures the typical distance of the data from the mean: square each deviation, average the squares (dividing by n − 1 for a sample), and take the square root. Two data sets can share a center and still differ greatly in spread, so comparisons need both.",
+ "whyItMatters": "Consistency matters: two coffee shops with the same average wait, two players with the same average score, two investments with the same average return. Standard deviation and box plots let students compare them honestly.",
+ "prerequisites": [
+  "Mean and median (ST-02)",
+  "Five-number summary and box plots (ST-03)",
+  "Squares and square roots on a calculator"
+ ],
+ "prereqLessons": [
+  "ST-02",
+  "ST-03"
+ ],
+ "materials": [
+  {
+   "resource": "st-009",
+   "use": "Standard deviation worksheet (by hand)"
+  },
+  {
+   "resource": "st-011",
+   "use": "Standard deviation practice"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: variance and standard deviation"
+  }
+ ],
+ "technology": "Statistics Explorer presets \"quiz-by-hand\" (Describe) and \"two-shops\" (Compare two data sets); a calculator's statistics mode (optional).",
+ "terms": [
+  "deviation x − x̄",
+  "variance",
+  "standard deviation (sample s, population σ)",
+  "n − 1",
+  "spread",
+  "consistency"
+ ],
+ "table": {
+  "caption": "By-hand table for the quiz scores 4, 7, 8, 9, 12 (made-up data)",
+  "header": [
+   "x",
+   "x − x̄",
+   "(x − x̄)²"
+  ],
+  "rows": [
+   [
+    "4",
+    "−4",
+    "16"
+   ],
+   [
+    "7",
+    "−1",
+    "1"
+   ],
+   [
+    "8",
+    "0",
+    "0"
+   ],
+   [
+    "9",
+    "+1",
+    "1"
+   ],
+   [
+    "12",
+    "+4",
+    "16"
+   ],
+   [
+    "Sum",
+    "0",
+    "34"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Adding deviations without squaring.",
+   "why": "Deviations look like distances.",
+   "response": "The deviations always sum to 0: positives and negatives cancel. Squaring makes every term count."
+  },
+  {
+   "error": "Dividing by n for a sample.",
+   "why": "It looks like an ordinary average.",
+   "response": "For the quiz scores, s = 2.92 (divide by n − 1 = 4); dividing by 5 gives σ = 2.61. The course default is the sample s."
+  },
+  {
+   "error": "Forgetting the square root.",
+   "why": "Variance is the last step written down.",
+   "response": "The variance 8.5 is in squared units; s = √8.5 = 2.92 points."
+  },
+  {
+   "error": "\"Same mean, same data.\"",
+   "why": "Center is the first thing compared.",
+   "response": "Both shops average 5 minutes, but s is 1.22 for Shop A and 2.69 for Shop B."
+  }
+ ],
+ "facilitation": [
+  "Which shop would you choose if you have exactly 6 minutes? Why?",
+  "Why do we square the deviations?",
+  "What would s = 0 mean?",
+  "Which is easier to read from a box plot: spread or center?",
+  "Describe s = 2.69 minutes in a sentence a customer would understand."
+ ],
+ "demo": {
+  "tool": "Statistics Explorer",
+  "presets": [
+   {
+    "id": "quiz-by-hand",
+    "title": "Quiz scores 4, 7, 8, 9, 12 (made-up data)",
+    "inputs": {
+     "data": [
+      4,
+      7,
+      8,
+      9,
+      12
+     ]
+    },
+    "explore": "Show the by-hand table (x, x − x̄, (x − x̄)²) in the Explain tab; switch between s and σ.",
+    "explain": "Mean 8; squared deviations sum to 34; variance 34/4 = 8.5; s = √8.5.",
+    "interpret": "\"What does s = 2.92 mean?\" (Scores typically sit about 2.92 points from the mean of 8.)",
+    "evaluate": "Predict whether σ is larger or smaller than s (2.61)."
+   },
+   {
+    "id": "two-shops",
+    "title": "Two coffee shops' wait times in minutes (made-up data)",
+    "inputs": {
+     "A": [
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      7
+     ],
+     "B": [
+      1,
+      2,
+      3,
+      5,
+      5,
+      5,
+      7,
+      8,
+      9
+     ]
+    },
+    "explore": "Show side-by-side box plots and the summary.",
+    "explain": "Compares centers and spreads.",
+    "interpret": "\"Which shop is more consistent?\" (Shop A: s = 1.22, middle half 4 to 6; Shop B: s = 2.69, middle half 3 to 7.)",
+    "evaluate": "Predict what happens to Shop B's s if its 1-minute and 9-minute waits both become 5 minutes."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Which shop?",
+    "instructor": "Show two lists of wait times with the same mean (5 minutes). Ask which shop students would choose before class.",
+    "students": "Choose and explain.",
+    "slide": "Shop A and Shop B both average 5 minutes. Which would you choose? Why?"
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Standard deviation by hand",
+    "instructor": "Model the five quiz scores with the by-hand table: mean, deviations, squares, sum, divide by n − 1, square root.",
+    "students": "Mean 8; Σ(x − x̄)² = 34; variance 8.5; s = 2.92.",
+    "demo": "quiz-by-hand"
+   },
+   {
+    "min": 10,
+    "type": "Explore",
+    "title": "Same mean, different spread",
+    "instructor": "Pairs compute the range and use the tool for s for both shops, then compare box plots with \"two-shops\".",
+    "students": "Shop A: range 4, s = 1.22. Shop B: range 8, s = 2.69.",
+    "demo": "two-shops"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Describing and contrasting measures",
+    "instructor": "Write sentences in context: \"Shop B's waits typically differ from 5 minutes by about 2.7 minutes.\" Contrast s with the range and the middle half.",
+    "students": "Middle halves: A 4 to 6, B 3 to 7."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign st-009 (by hand) and st-011 items.",
+    "students": "Compute and interpret s."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Which shop?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Choose and explain."
+   },
+   {
+    "min": 15,
+    "type": "Launch",
+    "title": "Standard deviation by hand",
+    "instructor": "Model the by-hand table; compare s and σ.",
+    "students": "34; 8.5; s = 2.92; population variance 6.8, σ = 2.61.",
+    "demo": "quiz-by-hand"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Same mean, different spread",
+    "instructor": "Compare the two shops with all measures.",
+    "students": "A: 1.22; B: 2.69.",
+    "demo": "two-shops"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Describing and contrasting measures",
+    "instructor": "Write context sentences; compare range, middle half, and s.",
+    "students": "4 to 6 vs 3 to 7."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Compare and recommend",
+    "instructor": "Groups get two made-up data sets (two study-room booking times, two bus routes) and write a recommendation using center and spread; then st-011 items.",
+    "students": "Recommendation with at least two measures."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Predict the spread",
+    "instructor": "Show three dot plots and ask students to order them by s before computing.",
+    "students": "Order and check."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the sample standard deviation of 4, 7, 8, 9, 12 by hand.",
+   "answer": "Mean 8; Σ(x − x̄)² = 34; s² = 34/4 = 8.5; s = 2.92."
+  },
+  {
+   "prompt": "Both shops average 5 minutes. Shop A has s = 1.22; Shop B has s = 2.69. Which is more consistent?",
+   "answer": "Shop A: its waits are typically about 1.22 minutes from the mean, compared with 2.69 for Shop B."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Find the sample standard deviation of 10, 12, 14, 16, 18.",
+   "answer": "Mean 14; Σ(x − x̄)² = 40; s = √(40/4) = 3.16."
+  },
+  {
+   "prompt": "Describe what this standard deviation means.",
+   "answer": "The values are typically about 3.16 units from the mean of 14."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute (−4)², (−1)², and √8.5 on a calculator."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the quiz-score table (s = 2.92). Students then complete the table for 10, 12, 14, 16, 18 (s = 3.16)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three errors: unsquared deviations (sum 0); dividing by n (2.61); no square root (8.5). Students fix each."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-009",
+   "note": "Standard Deviation Worksheet"
+  },
+  {
+   "resource": "st-011",
+   "note": "Standard Deviation Practice with Empirical Rule (standard deviation items)"
+  }
+ ],
+ "accessibility": [
+  "Every Statistics Explorer chart has a table view and a text summary; histograms and box plots have SVG titles and descriptions.",
+  "Data sets are short enough to read aloud; provide them as a typed list as well as a display.",
+  "Groups in comparison charts are labeled by name, not only by color.",
+  "The by-hand table has one row per value and a sum row, so each step can be read aloud."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-M1d": "Variance and standard deviation (by hand and with technology).",
+  "ST-M3": "Describe what each statistical measure represents in context of its data set.",
+  "ST-M4": "Contrast calculated statistical measure for a data set.",
+  "ST-I3": "Compare, contrast, and analyze statistical measures for related data sets.",
+  "ST-M1c": "Five number summary.",
+  "ST-I2": "Interpret the spread of a data set from a box and whisker plot."
+ },
+ "resources": [
+  "st-009",
+  "st-011",
+  "pt-002"
+ ],
+ "mathChecks": [
+  {
+   "id": "ST04-qM",
+   "quantity": "Quiz scores: mean",
+   "value": "8",
+   "computedBy": "sum/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST04-qSS",
+   "quantity": "Quiz: sum of squared deviations",
+   "value": "34",
+   "computedBy": "Σ(x − x̄)²",
+   "checkedBy": "Σx² − (Σx)²/n",
+   "passed": true
+  },
+  {
+   "id": "ST04-qV",
+   "quantity": "Quiz: sample variance",
+   "value": "8.5",
+   "computedBy": "Σ(x − x̄)²/(n − 1)",
+   "checkedBy": "shortcut formula",
+   "passed": true
+  },
+  {
+   "id": "ST04-qS",
+   "quantity": "Quiz: sample SD s",
+   "value": "2.92",
+   "computedBy": "√variance",
+   "checkedBy": "statistics.stdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-qVp",
+   "quantity": "Quiz: population variance",
+   "value": "6.8",
+   "computedBy": "Σ(x − μ)²/n",
+   "checkedBy": "statistics.pvariance",
+   "passed": true
+  },
+  {
+   "id": "ST04-qSp",
+   "quantity": "Quiz: population SD σ",
+   "value": "2.61",
+   "computedBy": "√variance",
+   "checkedBy": "statistics.pstdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-aM",
+   "quantity": "Shop A: mean wait",
+   "value": "5",
+   "computedBy": "sum/n",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "ST04-bM",
+   "quantity": "Shop B: mean wait",
+   "value": "5",
+   "computedBy": "sum/n",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "ST04-aS",
+   "quantity": "Shop A: s",
+   "value": "1.22",
+   "computedBy": "formula",
+   "checkedBy": "statistics.stdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-bS",
+   "quantity": "Shop B: s",
+   "value": "2.69",
+   "computedBy": "formula",
+   "checkedBy": "statistics.stdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-aQ",
+   "quantity": "Shop A: Q1 to Q3",
+   "value": "4 to 6",
+   "computedBy": "course quartiles",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST04-bQ",
+   "quantity": "Shop B: Q1 to Q3",
+   "value": "3 to 7",
+   "computedBy": "course quartiles",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST04-aR",
+   "quantity": "Shop A: range",
+   "value": "4",
+   "computedBy": "max − min",
+   "checkedBy": "sorted",
+   "passed": true
+  },
+  {
+   "id": "ST04-bR",
+   "quantity": "Shop B: range",
+   "value": "8",
+   "computedBy": "max − min",
+   "checkedBy": "sorted",
+   "passed": true
+  },
+  {
+   "id": "ST04-eM",
+   "quantity": "Exit: mean",
+   "value": "14",
+   "computedBy": "sum/n",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "ST04-eSS",
+   "quantity": "Exit: Σ(x − x̄)²",
+   "value": "40",
+   "computedBy": "deviations",
+   "checkedBy": "shortcut",
+   "passed": true
+  },
+  {
+   "id": "ST04-eS",
+   "quantity": "Exit: s",
+   "value": "3.16",
+   "computedBy": "formula",
+   "checkedBy": "statistics.stdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-W1",
+   "quantity": "Error: dividing by n instead of n − 1 (quiz)",
+   "value": "2.61",
+   "computedBy": "σ formula",
+   "checkedBy": "statistics.pstdev",
+   "passed": true
+  },
+  {
+   "id": "ST04-W2",
+   "quantity": "Error: sum of deviations (not squared)",
+   "value": "0",
+   "computedBy": "Σ(x − x̄)",
+   "checkedBy": "always 0",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 19
+ }
+}

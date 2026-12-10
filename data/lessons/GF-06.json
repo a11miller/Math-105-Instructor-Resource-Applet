@@ -1,0 +1,489 @@
+{
+ "id": "GF-06",
+ "title": "Compound interest",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-E5",
+  "GF-E5a",
+  "GF-E5b",
+  "GF-E5d"
+ ],
+ "reviewOutcomes": [
+  "GF-E1",
+  "GF-L4"
+ ],
+ "bigIdea": "Compound interest pays interest on the interest already earned, so the balance grows exponentially: P_t = P_0(1 + r/n)^(nt), where n is the number of compounding periods per year. More frequent compounding helps, but by less and less; over long times the gap between compound and simple interest becomes large.",
+ "whyItMatters": "Savings accounts, many loans, and credit cards compound. Reading r, n, and t from a formula, and knowing what changes the outcome most (rate and time, more than the compounding period), supports real decisions.",
+ "prerequisites": [
+  "Exponential growth P_t = P_0(1 + r)^t (GF-04)",
+  "Simple interest (GF-03)",
+  "Entering exponents with parentheses on a calculator"
+ ],
+ "prereqLessons": [
+  "GF-03",
+  "GF-04"
+ ],
+ "materials": [
+  {
+   "resource": "gf-016",
+   "use": "Compound interest problems and examples"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet: compound interest"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: compound interest"
+  }
+ ],
+ "technology": "Finance Studio presets \"notes-monthly\", \"quarterly-ten\", and \"simple-vs-compound-30\" (Compound interest module).",
+ "terms": [
+  "compound interest",
+  "compounding period",
+  "n (periods per year)",
+  "r/n (rate per period)",
+  "nt (number of periods)"
+ ],
+ "misconceptions": [
+  {
+   "error": "Using t instead of nt as the exponent.",
+   "why": "The exponential model used t.",
+   "response": "1,000(1 + 0.05/12)^3 = $1,012.55: only 3 months of interest. Monthly for 3 years is 36 periods."
+  },
+  {
+   "error": "Entering the rate as 5 instead of 0.05.",
+   "why": "Percent conversion is skipped.",
+   "response": "1,000(1 + 5/12)^36 is about $279,020,628. Ask whether a savings account could do that."
+  },
+  {
+   "error": "\"Daily compounding must be much better than monthly.\"",
+   "why": "More periods sounds like much more interest.",
+   "response": "Compare n = 12 ($1,161.47) and n = 365 ($1,161.82) on $1,000 for 3 years: a difference of cents."
+  },
+  {
+   "error": "\"Doubling the rate doubles the interest.\"",
+   "why": "True for simple interest (GF-03).",
+   "response": "Over 20 years, 3% earns $820.75 and 6% earns $2,310.20: more than double."
+  }
+ ],
+ "facilitation": [
+  "What is the interest earned on in month 2 that it was not earned on in month 1?",
+  "What do r, n, and t mean in 3,500(1 + 0.06/4)^(4t)?",
+  "Why does more frequent compounding help less and less?",
+  "When does the choice between simple and compound interest matter most?",
+  "For a loan, is compounding good or bad for you?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "notes-monthly",
+    "title": "Course-notes example: $1,000 at 5% compounded monthly for 3 years",
+    "inputs": {
+     "P0": 1000,
+     "r": 0.05,
+     "n": 12,
+     "t": 3
+    },
+    "explore": "Show P_t, then the \"Effect of the compounding period\" table.",
+    "explain": "Shows r/n, nt, and the substitution into P_t = P_0(1 + r/n)^(nt).",
+    "interpret": "\"How much interest is earned?\" ($161.47) \"How much does daily compounding add over monthly?\" ($1,161.82 vs $1,161.47)",
+    "evaluate": "Predict the annual-compounding value before revealing ($1,157.63)."
+   },
+   {
+    "id": "quarterly-ten",
+    "title": "Course-notes example: $4,200 at 4% compounded quarterly for 10 years",
+    "inputs": {
+     "P0": 4200,
+     "r": 0.04,
+     "n": 4,
+     "t": 10
+    },
+    "explore": "Enter the problem from the course notes and compare.",
+    "explain": "r/n = 0.01 and nt = 40.",
+    "interpret": "\"What is the account worth after 10 years?\" ($6,253.23)",
+    "evaluate": "Predict the value after 20 years: about double the gain, or more?"
+   },
+   {
+    "id": "simple-vs-compound-30",
+    "title": "Simple vs compound over 30 years",
+    "inputs": {
+     "P0": 1000,
+     "r": 0.05,
+     "n": 12,
+     "t": 30
+    },
+    "explore": "Show the graph of compound and simple interest together.",
+    "explain": "Same formulas with t = 30.",
+    "interpret": "\"How far apart are the two after 30 years?\" (Compound $4,467.74; simple $2,500.00.)",
+    "evaluate": "Predict where the two curves are closest and where they are farthest apart."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: simple interest",
+    "instructor": "Ask for the simple interest on $1,000 at 5% for 3 years.",
+    "students": "I = $150.00; P_t = $1,150.00.",
+    "slide": "$1,000 at 5% simple interest for 3 years. Interest? Total?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Interest on interest",
+    "instructor": "Work the first three months of $1,000 at 5% compounded monthly: each month multiplies by 1 + 0.05/12. Ask how this differs from simple interest.",
+    "students": "Compute months 1 to 3 and notice the growing monthly interest.",
+    "prompts": [
+     "What is the interest in month 2 earned on?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "The formula and the course-notes examples",
+    "instructor": "Build P_t = P_0(1 + r/n)^(nt) from repeated multiplication. Pairs reproduce the two course-notes examples and check with the presets.",
+    "students": "$1,000 at 5% monthly for 3 years: $1,161.47; $4,200 at 4% quarterly for 10 years: $6,253.23.",
+    "demo": "notes-monthly"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Key features and compounding periods",
+    "instructor": "Read P_0, r, and n from 3,500(1 + 0.06/4)^(4t). Show the compounding-period table for $1,000 at 5% for 3 years.",
+    "students": "P_0 = 3,500, r = 6%, n = 4 (value after 1 year $3,714.77). Table: annual $1,157.63, semiannual $1,159.69, quarterly $1,160.75, monthly $1,161.47, daily $1,161.82."
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Accounts, loans, simple vs compound",
+    "instructor": "Assign gf-016 items, including a loan: $2,000 at 7% compounded monthly with no payments for 2 years. Show the 30-year comparison.",
+    "students": "Loan balance $2,299.61; after 30 years: compound $4,467.74 vs simple $2,500.00.",
+    "demo": "simple-vs-compound-30"
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: simple interest",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "P_t = $1,150.00."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Interest on interest",
+    "instructor": "Work months 1 to 3 by hand and compare with simple interest.",
+    "students": "Compute the first months."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "The formula and the course-notes examples",
+    "instructor": "Build the formula; reproduce both course-notes examples.",
+    "students": "$1,161.47 and $6,253.23.",
+    "demo": "quarterly-ten"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Key features, compounding periods, and rates",
+    "instructor": "Read key features; show the compounding-period table; compare 3% and 6% over 20 years.",
+    "students": "Daily vs monthly: $1,161.82 vs $1,161.47. 20 years: 3% gives $1,820.75, 6% gives $3,310.20.",
+    "demo": "notes-monthly"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Decision cards",
+    "instructor": "Groups get four cards: an account, a deferred loan, a simple vs compound choice, and a \"which matters most: r, n, or t?\" card. Each group presents one card.",
+    "students": "Deferred loan: $2,299.61. 30-year comparison: $4,467.74 vs $2,500.00.",
+    "demo": "simple-vs-compound-30"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "What matters most?",
+    "instructor": "Ask which change helps a saver most: a higher rate, more time, or more frequent compounding.",
+    "students": "Rank the three and justify."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the value of $1,000 at 5% compounded monthly for 3 years.",
+   "answer": "1,000(1 + 0.05/12)^36 = $1,161.47."
+  },
+  {
+   "prompt": "In P_t = 3,500(1 + 0.06/4)^(4t), name P_0, r, and n.",
+   "answer": "P_0 = $3,500; r = 6% per year; n = 4 (quarterly)."
+  },
+  {
+   "prompt": "Daily or monthly compounding: how much difference does it make on $1,000 at 5% for 3 years?",
+   "answer": "Daily $1,161.82, monthly $1,161.47: well under a dollar."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Find the value of $2,400 at 4.5% compounded monthly for 5 years.",
+   "answer": "2,400(1 + 0.045/12)^60 = $3,004.31."
+  },
+  {
+   "prompt": "How much more is this than simple interest at the same rate?",
+   "answer": "Simple interest gives $2,940.00; compound gives $64.31 more."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "For \"6% compounded quarterly for 5 years\", state r/n and nt. For \"4.5% monthly for 2 years\", state r/n and nt."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: $1,000 at 5% monthly for 3 years ($1,161.47), with each keystroke. Students then do $4,200 at 4% quarterly for 10 years ($6,253.23)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Two errors: exponent t instead of nt ($1,012.55); r = 5 instead of 0.05 (about $279,020,628). Students fix both. See also the 105T session T-01."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-016",
+   "note": "Compound Interest Problems and Examples"
+  },
+  {
+   "resource": "gf-019",
+   "note": "Compound Interest and Solving (evaluating items)"
+  }
+ ],
+ "accessibility": [
+  "Finance Studio results appear as a table and a text summary; charts have a table view.",
+  "Say each formula entry aloud with its parentheses (\"one plus r over n, all to the n t power\").",
+  "Allow a scientific calculator, the Finance Studio, or a spreadsheet; the method matters, not the device.",
+  "The compounding-period comparison is a table first; the chart repeats it."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content. The 105T session T-01 targets compound-interest entry errors.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-E5": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:",
+  "GF-E5a": "Model compound interest bank accounts and loans.",
+  "GF-E5b": "Analyze a compound interest formula given the equation by identifying key features.",
+  "GF-E5d": "Understand the impacts of compounding periods, interest rates, and contrasts to simple interest models.",
+  "GF-E1": "Understand exponential growth in recursive, explicit, and visual form.",
+  "GF-L4": "In particular, students will be able to apply linear growth models to simple interest finance problems, for example:"
+ },
+ "resources": [
+  "gf-016",
+  "gf-029",
+  "pt-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF06-N1",
+   "quantity": "$1,000 at 5% for 3 years, n = 1",
+   "value": "$1,157.63",
+   "computedBy": "P_0(1 + r/n)^(nt)",
+   "checkedBy": "exact fractions, rounded half up to cents",
+   "passed": true
+  },
+  {
+   "id": "GF06-N2",
+   "quantity": "$1,000 at 5% for 3 years, n = 2",
+   "value": "$1,159.69",
+   "computedBy": "P_0(1 + r/n)^(nt)",
+   "checkedBy": "exact fractions, rounded half up to cents",
+   "passed": true
+  },
+  {
+   "id": "GF06-N4",
+   "quantity": "$1,000 at 5% for 3 years, n = 4",
+   "value": "$1,160.75",
+   "computedBy": "P_0(1 + r/n)^(nt)",
+   "checkedBy": "exact fractions, rounded half up to cents",
+   "passed": true
+  },
+  {
+   "id": "GF06-N12",
+   "quantity": "$1,000 at 5% for 3 years, n = 12",
+   "value": "$1,161.47",
+   "computedBy": "P_0(1 + r/n)^(nt)",
+   "checkedBy": "exact fractions, rounded half up to cents",
+   "passed": true
+  },
+  {
+   "id": "GF06-N365",
+   "quantity": "$1,000 at 5% for 3 years, n = 365",
+   "value": "$1,161.82",
+   "computedBy": "P_0(1 + r/n)^(nt)",
+   "checkedBy": "exact fractions, rounded half up to cents",
+   "passed": true
+  },
+  {
+   "id": "GF06-S3",
+   "quantity": "$1,000 at 5% simple interest for 3 years",
+   "value": "$1,150.00",
+   "computedBy": "P_0(1 + r·t)",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF06-SI",
+   "quantity": "$1,000 at 5% simple interest for 3 years: interest",
+   "value": "$150.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF06-I12",
+   "quantity": "Interest earned, monthly, 3 years",
+   "value": "$161.47",
+   "computedBy": "P_t − P_0",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-Q",
+   "quantity": "$4,200 at 4% quarterly for 10 years",
+   "value": "$6,253.23",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-C30",
+   "quantity": "$1,000 at 5% monthly for 30 years",
+   "value": "$4,467.74",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-S30",
+   "quantity": "$1,000 at 5% simple for 30 years",
+   "value": "$2,500.00",
+   "computedBy": "formula",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF06-LN",
+   "quantity": "Loan: $2,000 at 7% monthly, no payments for 2 years",
+   "value": "$2,299.61",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-R3",
+   "quantity": "$1,000 at 3% monthly for 20 years",
+   "value": "$1,820.75",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-R6",
+   "quantity": "$1,000 at 6% monthly for 20 years",
+   "value": "$3,310.20",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-I3",
+   "quantity": "Interest at 3%",
+   "value": "$820.75",
+   "computedBy": "P_t − P_0",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-I6",
+   "quantity": "Interest at 6%",
+   "value": "$2,310.20",
+   "computedBy": "P_t − P_0",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-K1",
+   "quantity": "Key features: 3,500(1 + 0.06/4)^(4t) at t = 1",
+   "value": "$3,714.77",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-W1",
+   "quantity": "Error: r/n entered as 0.05/12 but exponent t instead of nt",
+   "value": "$1,012.55",
+   "computedBy": "formula with t",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF06-W2",
+   "quantity": "Error: 5 used instead of 0.05",
+   "value": "$279,020,628",
+   "computedBy": "formula with r = 5",
+   "checkedBy": "fraction form",
+   "passed": true
+  },
+  {
+   "id": "GF06-eC",
+   "quantity": "Exit: $2,400 at 4.5% monthly for 5 years",
+   "value": "$3,004.31",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF06-eS",
+   "quantity": "Exit: simple interest total",
+   "value": "$2,940.00",
+   "computedBy": "formula",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF06-eD",
+   "quantity": "Exit: difference",
+   "value": "$64.31",
+   "computedBy": "difference",
+   "checkedBy": "recursive",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 22
+ }
+}

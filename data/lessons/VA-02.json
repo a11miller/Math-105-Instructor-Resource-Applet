@@ -1,0 +1,647 @@
+{
+ "id": "VA-02",
+ "proto": 6,
+ "representative": "Voting-method comparison",
+ "title": "Plurality with elimination and pairwise comparison",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-V2c",
+  "VA-V2d",
+  "VA-V3",
+  "VA-V4"
+ ],
+ "reviewOutcomes": [
+  "VA-V1",
+  "VA-V2a",
+  "VA-V2b"
+ ],
+ "bigIdea": "Plurality with elimination (instant runoff) removes the weakest candidate and transfers ballots until someone has a majority; pairwise comparison (Copeland's method) runs every head-to-head matchup. Applied to the same ballots, different methods can choose different winners.",
+ "whyItMatters": "Cities and organizations are adopting ranked-choice voting. Seeing four reasonable methods pick four winners shows that the choice of method is itself a decision with consequences (OBJ-3, OBJ-4).",
+ "prerequisites": [
+  "Reading a preference schedule (VA-01)",
+  "Plurality and Borda count (VA-01)",
+  "Majority means more than half of the votes",
+  "Adding counts accurately and organizing work in a table"
+ ],
+ "prereqLessons": [
+  "VA-01"
+ ],
+ "materials": [
+  {
+   "resource": "va-001",
+   "use": "Voting Methods guided worksheet (plurality with elimination and pairwise sections)"
+  },
+  {
+   "resource": "va-007",
+   "use": "Voting Practice (No Fairness) — practice schedules"
+  },
+  {
+   "resource": "va-005",
+   "use": "Voting Methods Practice Problems (later, with fairness questions)"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: voting methods"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Reading: Math in Society, Voting Theory chapter (preferred text, DS-07)"
+  }
+ ],
+ "technology": "Voting Lab presets \"spring-event\" and \"exit-check\"; no calculator needed.",
+ "terms": [
+  "preference schedule",
+  "majority (more than half)",
+  "plurality with elimination (instant runoff)",
+  "transfer of votes",
+  "head-to-head matchup",
+  "pairwise comparison (Copeland's method)",
+  "Condorcet (head-to-head) winner"
+ ],
+ "table": {
+  "caption": "Preference schedule: 29 activities-committee members rank four spring events (made-up)",
+  "header": [
+   "Number of voters",
+   "2",
+   "9",
+   "13",
+   "5"
+  ],
+  "rows": [
+   [
+    "1st choice",
+    "A",
+    "C",
+    "B",
+    "D"
+   ],
+   [
+    "2nd choice",
+    "C",
+    "D",
+    "A",
+    "C"
+   ],
+   [
+    "3rd choice",
+    "D",
+    "A",
+    "D",
+    "A"
+   ],
+   [
+    "4th choice",
+    "B",
+    "B",
+    "C",
+    "B"
+   ]
+  ],
+  "key": "A = Arcade night, B = Bowling, C = Comedy show, D = Dance"
+ },
+ "exitTable": {
+  "caption": "Exit-ticket preference schedule (16 voters, made-up)",
+  "header": [
+   "Number of voters",
+   "7",
+   "5",
+   "4"
+  ],
+  "rows": [
+   [
+    "1st choice",
+    "X",
+    "Y",
+    "Z"
+   ],
+   [
+    "2nd choice",
+    "Y",
+    "Z",
+    "Y"
+   ],
+   [
+    "3rd choice",
+    "Z",
+    "X",
+    "X"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Treating \"most votes\" as a majority.",
+   "why": "Everyday speech uses \"majority\" loosely.",
+   "response": "B has the most first-place votes (13) but not a majority: a majority of 29 needs 15 (more than half), which is why elimination rounds are needed."
+  },
+  {
+   "error": "Eliminating the candidate with the fewest total mentions, or dropping the eliminated candidate's ballots.",
+   "why": "The transfer step is new.",
+   "response": "Only first-place votes count in each round; the 2 ballots for A move to their next choice still in the race (C)."
+  },
+  {
+   "error": "Using only first-place votes in a head-to-head matchup.",
+   "why": "Plurality habits carry over.",
+   "response": "For A vs C, look at every ballot and ask which of the two is ranked higher: A wins 15–14."
+  },
+  {
+   "error": "Reversing Borda points (1 point for first place).",
+   "why": "Point schemes vary between sources.",
+   "response": "In this course (as in Math in Society), first place earns the most points: 4, 3, 2, 1 with four candidates."
+  },
+  {
+   "error": "Concluding one method is \"the correct\" one.",
+   "why": "Students expect one right answer.",
+   "response": "Each method measures a different idea of \"most preferred\". The next lesson (VA-03) uses fairness criteria to judge them."
+  }
+ ],
+ "facilitation": [
+  "Does anyone have a majority after round 1? How many votes is a majority here?",
+  "Where do the eliminated candidate's ballots go, and why?",
+  "In the A vs C matchup, which ballots prefer A? How did you decide?",
+  "A has only 2 first-place votes but wins every head-to-head matchup. How is that possible?",
+  "If you were on the committee, which method would you want, and why?",
+  "Explain plurality with elimination to someone who missed class, in two sentences."
+ ],
+ "demo": {
+  "tool": "Voting Lab",
+  "presets": [
+   {
+    "id": "spring-event",
+    "title": "Spring event: 29 voters, four options",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "ACDB",
+       "count": 2
+      },
+      {
+       "rank": "CDAB",
+       "count": 9
+      },
+      {
+       "rank": "BADC",
+       "count": 13
+      },
+      {
+       "rank": "DCAB",
+       "count": 5
+      }
+     ],
+     "names": {
+      "A": "Arcade night",
+      "B": "Bowling",
+      "C": "Comedy show",
+      "D": "Dance"
+     }
+    },
+    "explore": "Step through elimination rounds; open each head-to-head matchup; switch methods.",
+    "explain": "Each round lists the first-place counts, the eliminated candidate, and where each transferred ballot goes; each matchup lists the ballot columns for each side.",
+    "interpret": "Plurality: B (13 votes, short of the 15 needed for a majority); Borda count: D (77 points); plurality with elimination: C; pairwise comparison: A (3 points).",
+    "evaluate": "Before each method is revealed, students predict its winner."
+   },
+   {
+    "id": "exit-check",
+    "title": "Exit-ticket schedule (for self-check after the ticket)",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "XYZ",
+       "count": 7
+      },
+      {
+       "rank": "YZX",
+       "count": 5
+      },
+      {
+       "rank": "ZYX",
+       "count": 4
+      }
+     ]
+    },
+    "explore": "Run all four methods.",
+    "explain": "Same steps as above.",
+    "interpret": "Plurality picks X; the other methods pick Y.",
+    "evaluate": "Students compare with their exit-ticket answers."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: plurality and Borda",
+    "instructor": "Project the spring-event schedule. Ask for the plurality winner and whether it has a majority; give the Borda totals and ask who wins.",
+    "students": "Plurality: B with 13 of 29 (no majority; 15 needed). Borda: D with 77.",
+    "slide": "29 voters, four events. Plurality winner? Is it a majority?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Plurality with elimination",
+    "instructor": "Model round 1: no majority, so eliminate A (2 votes) and transfer those ballots to C. Students lead round 2.",
+    "students": "Round 2: B 13, C 11, D 5; eliminate D; round 3: B 13, C 16; C wins with a majority.",
+    "prompts": [
+     "Who is eliminated and why?",
+     "Where do the 5 ballots for D go?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Pairwise matchups",
+    "instructor": "Assign each group one or two of the six matchups. Groups report; record a points table. Confirm in Voting Lab \"spring-event\".",
+    "students": "Results: A–B 16–13, A–C 15–14, A–D 15–14, B–C 13–16, B–D 13–16, C–D 11–18. Points: A 3, B 0, C 1, D 2.",
+    "demo": "spring-event"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Same ballots, four winners",
+    "instructor": "Post the summary: Plurality: B (13 votes, short of the 15 needed for a majority); Borda count: D (77 points); plurality with elimination: C; pairwise comparison: A (3 points). Discuss what each method rewards (first choices, overall ranking, surviving rounds, winning matchups).",
+    "students": "Write one sentence on what each method rewards."
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "In your own words, then a practice schedule",
+    "instructor": "Pairs write two-sentence descriptions of plurality with elimination and pairwise comparison (VA-V4), then start a va-007 schedule.",
+    "students": "Write descriptions; begin the practice schedule."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket schedule.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: plurality and Borda",
+    "instructor": "Same as the 50-minute opener, but students compute the Borda totals in pairs.",
+    "students": "Borda: A 75, B 68, C 70, D 77."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Plurality with elimination",
+    "instructor": "Model round 1; students lead rounds 2 and 3.",
+    "students": "Rounds: A 2, B 13, C 9, D 5 → B 13, C 11, D 5 → B 13, C 16; C wins."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Pairwise matchups",
+    "instructor": "Groups take matchups; report; build the points table; confirm with Voting Lab.",
+    "students": "Points: A 3, B 0, C 1, D 2.",
+    "demo": "spring-event"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Comparing methods",
+    "instructor": "Post the four winners. Point out that A beats every other option head to head yet wins under only one method. Ask: which method should the committee use, and why?",
+    "students": "Small-group discussion; each group commits to a method with one reason."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Jigsaw on a new schedule",
+    "instructor": "Groups receive a va-007 schedule; each member applies a different method, then the group compares winners and writes a two-sentence description of each method (VA-V4).",
+    "students": "Apply a method, compare, and write descriptions."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Preview: is there a fair method?",
+    "instructor": "Ask: \"B had the most first-place votes; A won every matchup. Which result seems fairer?\" Collect ideas to start the next lesson on fairness criteria.",
+    "students": "Give one idea of what \"fair\" should mean."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket schedule.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "In round 2 of plurality with elimination, which candidate is eliminated, and where do its ballots go?",
+   "answer": "D (5 first-place votes) is eliminated; those 5 ballots go to C, their next choice still in the race."
+  },
+  {
+   "prompt": "Who wins the A vs C matchup, and by how much?",
+   "answer": "A, 15–14."
+  },
+  {
+   "prompt": "Describe pairwise comparison in your own words.",
+   "answer": "Compare every pair of candidates; a candidate earns 1 point for each matchup it wins (½ for a tie); the most points wins."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Exit schedule (16 voters): 7 rank X > Y > Z, 5 rank Y > Z > X, 4 rank Z > Y > X. Who wins by plurality with elimination? Show the rounds.",
+   "answer": "Round 1: X 7, Y 5, Z 4; eliminate Z. Round 2: X 7, Y 9. Winner: Y."
+  },
+  {
+   "prompt": "Who wins by pairwise comparison?",
+   "answer": "Y (beats X 9–7 and Z 12–4)."
+  },
+  {
+   "prompt": "Who wins by plurality? Do the methods agree?",
+   "answer": "X wins by plurality, so no: plurality picks X, while plurality with elimination and pairwise comparison pick Y."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "How many votes make a majority of 29? Of 16? Of 120?"
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Two flawed elimination solutions on the spring-event schedule: one eliminates B (the candidate with the most last-place votes); one drops the 2 ballots for A instead of transferring them. Students find and fix each error."
+   },
+   {
+    "type": "Explain it",
+    "minutes": 8,
+    "text": "Partners each explain one method aloud using the exit schedule while the other checks the steps against the Voting Lab."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-007",
+   "note": "Voting Practice (No Fairness)"
+  },
+  {
+   "resource": "va-001",
+   "note": "Voting Methods guided worksheet"
+  }
+ ],
+ "accessibility": [
+  "Preference schedules are HTML tables with a header row for voter counts and a header column for rank, so each cell is announced as \"13 voters, 1st choice, B\".",
+  "Eliminated candidates are marked with a strikethrough and the word \"eliminated\", not only by graying out.",
+  "Candidate letters are always paired with names in the key.",
+  "Round-by-round results are given as text lists as well as bar charts."
+ ],
+ "note105T": "Students often confuse \"most votes\" with \"majority\" and skip transfers; the T-hour error analysis targets both.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-V2c": "Plurality with Elimination method.",
+  "VA-V2d": "Pairwise Comparison method.",
+  "VA-V3": "Compare and contrast voting methods.",
+  "VA-V4": "Convey the voting method in their own words.",
+  "VA-V1": "Interpret and understand preference ballots and tables.",
+  "VA-V2a": "Plurality method.",
+  "VA-V2b": "Borda Count method."
+ },
+ "resources": [
+  "va-001",
+  "va-007",
+  "va-005",
+  "pt-004",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 28
+ },
+ "mathChecks": [
+  {
+   "id": "VA02-PLB",
+   "quantity": "Plurality: first-place votes for B",
+   "value": "13",
+   "computedBy": "tally of first choices",
+   "checkedBy": "count of 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-MAJ",
+   "quantity": "Votes needed for a majority (more than half of 29)",
+   "value": "15",
+   "computedBy": "floor(29/2) + 1",
+   "checkedBy": "smallest whole number above 14.5",
+   "passed": true
+  },
+  {
+   "id": "VA02-BOA",
+   "quantity": "Borda points for A",
+   "value": "75",
+   "computedBy": "positional points 4-3-2-1",
+   "checkedBy": "head-to-head support + number of voters",
+   "passed": true
+  },
+  {
+   "id": "VA02-BOB",
+   "quantity": "Borda points for B",
+   "value": "68",
+   "computedBy": "positional points 4-3-2-1",
+   "checkedBy": "head-to-head support + number of voters",
+   "passed": true
+  },
+  {
+   "id": "VA02-BOC",
+   "quantity": "Borda points for C",
+   "value": "70",
+   "computedBy": "positional points 4-3-2-1",
+   "checkedBy": "head-to-head support + number of voters",
+   "passed": true
+  },
+  {
+   "id": "VA02-BOD",
+   "quantity": "Borda points for D",
+   "value": "77",
+   "computedBy": "positional points 4-3-2-1",
+   "checkedBy": "head-to-head support + number of voters",
+   "passed": true
+  },
+  {
+   "id": "VA02-R1",
+   "quantity": "Plurality with elimination, round 1 counts",
+   "value": "A 2, B 13, C 9, D 5",
+   "computedBy": "transfer tallies",
+   "checkedBy": "expand to 29 ballots each round",
+   "passed": true
+  },
+  {
+   "id": "VA02-R2",
+   "quantity": "Round 2 counts (A eliminated)",
+   "value": "B 13, C 11, D 5",
+   "computedBy": "transfer tallies",
+   "checkedBy": "expand ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-R3",
+   "quantity": "Round 3 counts (D eliminated)",
+   "value": "B 13, C 16",
+   "computedBy": "transfer tallies",
+   "checkedBy": "expand ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-WPE",
+   "quantity": "Plurality with elimination winner",
+   "value": "C",
+   "computedBy": "ref implementation",
+   "checkedBy": "independent implementation",
+   "passed": true
+  },
+  {
+   "id": "VA02-HAB",
+   "quantity": "Head-to-head A vs B",
+   "value": "16–13",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-HAC",
+   "quantity": "Head-to-head A vs C",
+   "value": "15–14",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-HAD",
+   "quantity": "Head-to-head A vs D",
+   "value": "15–14",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-HBC",
+   "quantity": "Head-to-head B vs C",
+   "value": "13–16",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-HBD",
+   "quantity": "Head-to-head B vs D",
+   "value": "13–16",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-HCD",
+   "quantity": "Head-to-head C vs D",
+   "value": "11–18",
+   "computedBy": "weighted ballot columns",
+   "checkedBy": "count 29 individual ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-PTA",
+   "quantity": "Pairwise-comparison points for A",
+   "value": "3",
+   "computedBy": "Copeland points",
+   "checkedBy": "count of head-to-head wins (no ties occur)",
+   "passed": true
+  },
+  {
+   "id": "VA02-PTB",
+   "quantity": "Pairwise-comparison points for B",
+   "value": "0",
+   "computedBy": "Copeland points",
+   "checkedBy": "count of head-to-head wins (no ties occur)",
+   "passed": true
+  },
+  {
+   "id": "VA02-PTC",
+   "quantity": "Pairwise-comparison points for C",
+   "value": "1",
+   "computedBy": "Copeland points",
+   "checkedBy": "count of head-to-head wins (no ties occur)",
+   "passed": true
+  },
+  {
+   "id": "VA02-PTD",
+   "quantity": "Pairwise-comparison points for D",
+   "value": "2",
+   "computedBy": "Copeland points",
+   "checkedBy": "count of head-to-head wins (no ties occur)",
+   "passed": true
+  },
+  {
+   "id": "VA02-W4",
+   "quantity": "Four methods give four different winners",
+   "value": "True",
+   "computedBy": "set of winners",
+   "checkedBy": "listed by hand: B, D, C, A",
+   "passed": true
+  },
+  {
+   "id": "VA02-XPE",
+   "quantity": "Exit: plurality with elimination winner",
+   "value": "Y",
+   "computedBy": "ref",
+   "checkedBy": "independent",
+   "passed": true
+  },
+  {
+   "id": "VA02-XPW",
+   "quantity": "Exit: pairwise comparison winner",
+   "value": "Y",
+   "computedBy": "Copeland points",
+   "checkedBy": "candidate who wins every matchup",
+   "passed": true
+  },
+  {
+   "id": "VA02-XPL",
+   "quantity": "Exit: plurality winner",
+   "value": "X",
+   "computedBy": "tally",
+   "checkedBy": "hand: X has 7 first-place votes",
+   "passed": true
+  },
+  {
+   "id": "VA02-XR2",
+   "quantity": "Exit: round 2 counts",
+   "value": "X 7, Y 9",
+   "computedBy": "ref",
+   "checkedBy": "independent",
+   "passed": true
+  },
+  {
+   "id": "VA02-XYX",
+   "quantity": "Exit: Y vs X",
+   "value": "9–7",
+   "computedBy": "Copeland table",
+   "checkedBy": "count ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-XYZ",
+   "quantity": "Exit: Y vs Z",
+   "value": "12–4",
+   "computedBy": "Copeland table",
+   "checkedBy": "count ballots",
+   "passed": true
+  },
+  {
+   "id": "VA02-XBO",
+   "quantity": "Exit: Borda winner (exit-ticket answer)",
+   "value": "Y",
+   "computedBy": "positional",
+   "checkedBy": "pairs identity",
+   "passed": true
+  }
+ ]
+}

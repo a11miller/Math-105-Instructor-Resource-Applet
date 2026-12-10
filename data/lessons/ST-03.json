@@ -1,0 +1,494 @@
+{
+ "id": "ST-03",
+ "title": "Five-number summary and box plots",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-M1c",
+  "ST-D2",
+  "ST-I2",
+  "ST-M2"
+ ],
+ "reviewOutcomes": [
+  "ST-M1a"
+ ],
+ "bigIdea": "The five-number summary (minimum, Q1, median, Q3, maximum) splits ordered data into four parts with about a quarter of the values in each. A box plot draws it: the box holds the middle half, and long whiskers or a wide box show spread.",
+ "whyItMatters": "Box plots summarize large data sets in one picture and make comparisons easy (ST-04). Reading spread from a box plot, and computing measures from one, appears throughout the course materials.",
+ "prerequisites": [
+  "Finding a median (ST-02)",
+  "Ordering data",
+  "Reading a number line scale"
+ ],
+ "prereqLessons": [
+  "ST-02"
+ ],
+ "materials": [
+  {
+   "resource": "st-007",
+   "use": "Measures of center with five-number summary"
+  },
+  {
+   "resource": "st-025",
+   "use": "Box and whisker plot worksheet"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: five-number summary and box plots"
+  }
+ ],
+ "technology": "Statistics Explorer presets \"homework-minutes\" and \"even-ten\" (Describe a data set: box plot and summary table).",
+ "terms": [
+  "five-number summary",
+  "first quartile Q1",
+  "third quartile Q3",
+  "box plot (box-and-whisker plot)",
+  "middle half (Q3 − Q1)",
+  "whisker"
+ ],
+ "misconceptions": [
+  {
+   "error": "Using a different quartile method from the course.",
+   "why": "Calculators and spreadsheets differ.",
+   "response": "The course method (PreTeXt notes) includes the median in both halves when n is odd: Q1 = 32.5, Q3 = 65. Leaving it out gives 30 and 70; name the method used."
+  },
+  {
+   "error": "\"A longer whisker has more data in it.\"",
+   "why": "Length looks like amount.",
+   "response": "Each whisker holds about a quarter of the values; a long whisker means those values are spread out, not that there are more of them."
+  },
+  {
+   "error": "Reading the median as the middle of the box.",
+   "why": "Boxes look symmetric.",
+   "response": "The median line can sit anywhere inside the box; read it from the scale."
+  },
+  {
+   "error": "Forgetting to sort before finding quartiles.",
+   "why": "Rushing to split the list.",
+   "response": "Sort, then split at the median, then find the median of each half."
+  }
+ ],
+ "facilitation": [
+  "About what fraction of the data lies between Q1 and Q3?",
+  "What does a long right whisker tell you?",
+  "Can you find the mean from a box plot? Why not?",
+  "Which part of the box plot changes if the largest value doubles?",
+  "Why might your calculator give a different Q1?"
+ ],
+ "demo": {
+  "tool": "Statistics Explorer",
+  "presets": [
+   {
+    "id": "homework-minutes",
+    "title": "Homework minutes for 11 students (made-up data)",
+    "inputs": {
+     "data": [
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      60,
+      70,
+      80,
+      120
+     ]
+    },
+    "explore": "Show the box plot and the five-number summary; change 120 to 85.",
+    "explain": "Sorts the data, splits it at the median (included in both halves because n is odd), and finds each half's median.",
+    "interpret": "\"How spread out is the middle half?\" (32.5 minutes, from 32.5 to 65.) \"What does the long right whisker mean?\"",
+    "evaluate": "Predict which numbers in the summary change if 120 becomes 85."
+   },
+   {
+    "id": "even-ten",
+    "title": "Ten values (even n, made-up data)",
+    "inputs": {
+     "data": [
+      3,
+      5,
+      6,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      20
+     ]
+    },
+    "explore": "Compare the even-n case with the odd-n case.",
+    "explain": "With n even, each half has 5 values; the median is the average of the 5th and 6th values.",
+    "interpret": "\"What is Q1, and what does it mean?\" (6: about a quarter of the values are at or below it.)",
+    "evaluate": "Predict the summary if 20 becomes 40."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: medians",
+    "instructor": "Ask for the median of 20, 25, 30, 35, 40, 45 and of 45, 50, 60, 70, 80, 120.",
+    "students": "32.5 and 65.",
+    "slide": "Medians: 20, 25, 30, 35, 40, 45? And 45, 50, 60, 70, 80, 120?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Cutting data into quarters",
+    "instructor": "Model the five-number summary for the 11 homework times with the course method (median in both halves).",
+    "students": "Summary 20, 32.5, 45, 65, 120; range 100.",
+    "demo": "homework-minutes"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Draw the box plot; even n",
+    "instructor": "Pairs draw the box plot by hand on a scale, then compute the summary for the ten values (even n).",
+    "students": "Ten values: 3, 6, 9.5, 14, 20.",
+    "demo": "even-ten"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Reading spread from a box plot",
+    "instructor": "Project a box plot with summary 40, 55, 62, 70, 95 (120 made-up exam scores). Ask for the range, the middle half, and about how many scores are above 70.",
+    "students": "Range 55; middle half 15; about 30 scores above 70."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign st-025 and st-007 items.",
+    "students": "Compute summaries and read box plots."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: medians",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "32.5 and 65."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Cutting data into quarters",
+    "instructor": "Model the five-number summary; discuss the calculator-method note.",
+    "students": "20, 32.5, 45, 65, 120.",
+    "demo": "homework-minutes"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Draw the box plot; even n",
+    "instructor": "Pairs draw the box plot by hand and do the even-n data.",
+    "students": "6, 9.5, 14.",
+    "demo": "even-ten"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Reading spread from a box plot",
+    "instructor": "Read range, middle half, and quarter counts from a projected box plot.",
+    "students": "55; 15; about 30."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Human box plot and worksheet",
+    "instructor": "Groups receive 9 to 11 cards with made-up values, line up in order, and physically form the five-number summary; then st-025 items.",
+    "students": "Form the summary; draw the plot."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "What can't a box plot show?",
+    "instructor": "Ask whether you can read the mean or the number of values from a box plot.",
+    "students": "Explain what is lost."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the five-number summary of 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 120 (course method).",
+   "answer": "20, 32.5, 45, 65, 120."
+  },
+  {
+   "prompt": "A box plot shows 40, 55, 62, 70, 95 for 120 exam scores. About how many scores are above 70?",
+   "answer": "About a quarter: 30."
+  },
+  {
+   "prompt": "What does the middle half (Q3 − Q1) measure?",
+   "answer": "The spread of the middle 50% of the data; a wider box means the middle values are more spread out."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Find the five-number summary of 4, 7, 8, 10, 12, 13, 15, 18, 30.",
+   "answer": "4, 8, 12, 15, 30."
+  },
+  {
+   "prompt": "Find Q3 − Q1 and describe the spread in one sentence.",
+   "answer": "7: the middle half of the values lies within 7 units, between 8 and 15; the long right whisker shows a few large values."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Find the median of 3, 5, 6, 8, 9 and of 10, 12, 14, 15, 20."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the homework data (20, 32.5, 45, 65, 120). Students then do the exit-ticket style data set 4, 7, 8, … , 30."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student finds quartiles from an unsorted list, and another excludes the median from both halves. Students identify each and redo it with the course method."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-025",
+   "note": "Box and Whisker Plot Worksheet"
+  },
+  {
+   "resource": "st-007",
+   "note": "Measures of Center with Five-Number Summary"
+  }
+ ],
+ "accessibility": [
+  "Every Statistics Explorer chart has a table view and a text summary; histograms and box plots have SVG titles and descriptions.",
+  "Data sets are short enough to read aloud; provide them as a typed list as well as a display.",
+  "Groups in comparison charts are labeled by name, not only by color.",
+  "Box plots have a text description listing all five numbers; students can build a \"box plot\" as a labeled number line in text."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-M1c": "Five number summary.",
+  "ST-D2": "Display and organize data using frequency distributions, histograms, and box and whisker plots.",
+  "ST-I2": "Interpret the spread of a data set from a box and whisker plot.",
+  "ST-M2": "Calculate appropriate statistical measures given graphical displays of data sets.",
+  "ST-M1a": "Mean, median, and mode."
+ },
+ "resources": [
+  "st-007",
+  "st-025",
+  "pt-002"
+ ],
+ "mathChecks": [
+  {
+   "id": "ST03-H0",
+   "quantity": "Homework minutes: minimum",
+   "value": "20",
+   "computedBy": "halves including the median (n odd)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-H1",
+   "quantity": "Homework minutes: Q1",
+   "value": "32.5",
+   "computedBy": "halves including the median (n odd)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-H2",
+   "quantity": "Homework minutes: median",
+   "value": "45",
+   "computedBy": "halves including the median (n odd)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-H3",
+   "quantity": "Homework minutes: Q3",
+   "value": "65",
+   "computedBy": "halves including the median (n odd)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-H4",
+   "quantity": "Homework minutes: maximum",
+   "value": "120",
+   "computedBy": "halves including the median (n odd)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-HQ",
+   "quantity": "Homework: Q3 − Q1 (middle half)",
+   "value": "32.5",
+   "computedBy": "Q3 − Q1",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-HR",
+   "quantity": "Homework: range",
+   "value": "100",
+   "computedBy": "max − min",
+   "checkedBy": "list",
+   "passed": true
+  },
+  {
+   "id": "ST03-T0",
+   "quantity": "Ten values: minimum",
+   "value": "3",
+   "computedBy": "halves (n even)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-T1",
+   "quantity": "Ten values: Q1",
+   "value": "6",
+   "computedBy": "halves (n even)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-T2",
+   "quantity": "Ten values: median",
+   "value": "9.5",
+   "computedBy": "halves (n even)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-T3",
+   "quantity": "Ten values: Q3",
+   "value": "14",
+   "computedBy": "halves (n even)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-T4",
+   "quantity": "Ten values: maximum",
+   "value": "20",
+   "computedBy": "halves (n even)",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-X0",
+   "quantity": "Exit data: minimum",
+   "value": "4",
+   "computedBy": "halves including the median",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-X1",
+   "quantity": "Exit data: Q1",
+   "value": "8",
+   "computedBy": "halves including the median",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-X2",
+   "quantity": "Exit data: median",
+   "value": "12",
+   "computedBy": "halves including the median",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-X3",
+   "quantity": "Exit data: Q3",
+   "value": "15",
+   "computedBy": "halves including the median",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-X4",
+   "quantity": "Exit data: maximum",
+   "value": "30",
+   "computedBy": "halves including the median",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-XQ",
+   "quantity": "Exit: Q3 − Q1",
+   "value": "7",
+   "computedBy": "Q3 − Q1",
+   "checkedBy": "index arithmetic",
+   "passed": true
+  },
+  {
+   "id": "ST03-BR",
+   "quantity": "Box plot 40, 55, 62, 70, 95: range",
+   "value": "55",
+   "computedBy": "max − min",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST03-BQ",
+   "quantity": "Box plot: Q3 − Q1",
+   "value": "15",
+   "computedBy": "Q3 − Q1",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST03-BN",
+   "quantity": "Box plot from 120 scores: about how many above 70",
+   "value": "30",
+   "computedBy": "25% of 120",
+   "checkedBy": "quarter of 120",
+   "passed": true
+  },
+  {
+   "id": "ST03-CQ1",
+   "quantity": "Median excluded from halves: Q1",
+   "value": "30",
+   "computedBy": "median of 5 lower values",
+   "checkedBy": "index",
+   "passed": true
+  },
+  {
+   "id": "ST03-CQ3",
+   "quantity": "Median excluded from halves: Q3",
+   "value": "70",
+   "computedBy": "median of 5 upper values",
+   "checkedBy": "index",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 23
+ }
+}

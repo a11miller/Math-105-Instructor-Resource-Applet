@@ -1,0 +1,416 @@
+{
+ "id": "T-01",
+ "proto": 10,
+ "representative": "One Math 105T intervention based on a common student difficulty",
+ "title": "Getting finance formulas into the calculator: rates, periods, and parentheses",
+ "unit": "GF",
+ "status": "105T support session",
+ "kind": "T-hour intervention",
+ "outcomes": [
+  "GF-E5a",
+  "GF-E5c",
+  "GF-F1",
+  "GF-F3"
+ ],
+ "reviewOutcomes": [
+  "GF-E3"
+ ],
+ "difficulty": "Students set up compound-interest, annuity, and loan formulas correctly but get wrong answers from entry errors: the percent not converted, r used instead of r/n, t instead of nt, missing parentheses around the exponent, rounding too early, or dropping a negative exponent. These errors appear in the misconception lists of all three Growth/Finance prototypes (GF-04, GF-08, GF-09), and Growth Models and Personal Finance is taught in every section, so every 105T group meets them.",
+ "bigIdea": "Get the structure right first (what are r/n and nt?), compute those two numbers, then enter the formula with parentheses around the base and the whole exponent, and round only at the end. Estimate before computing so wrong answers stand out.",
+ "whyItMatters": "The finance unit's decisions (savings, loans) depend on correct numbers. A reliable entry routine turns \"I understand it but get it wrong\" into correct answers on quizzes and exams.",
+ "noNewContent": "This session uses only formulas and problem types already taught in GF-06 to GF-09. It adds no new content (105E/T policy).",
+ "prerequisites": [
+  "GF-06 compound interest, GF-08 annuities, and GF-09 loans have been taught",
+  "The course formula sheet (gf-029)",
+  "A scientific or graphing calculator (or phone calculator app with parentheses and a power key)"
+ ],
+ "prereqLessons": [
+  "GF-06",
+  "GF-07",
+  "GF-08",
+  "GF-09"
+ ],
+ "materials": [
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet"
+  },
+  {
+   "resource": "gf-019",
+   "use": "Compound Interest and Solving (practice)"
+  },
+  {
+   "resource": "gf-021",
+   "use": "Annuities and Saving (practice)"
+  },
+  {
+   "resource": "gf-025",
+   "use": "Loans (Cars Only) Practice (practice)"
+  }
+ ],
+ "technology": "Finance Studio \"entry-check\" preset (Explain tab shows each substitution and the intermediate values r/n, nt, and (1 + r/n)^(nt)); calculators. A \"common entry errors\" panel for this preset is proposed as Version 1 desirable (Gate 3 review item G3-04).",
+ "terms": [
+  "r/n (rate per period)",
+  "nt (number of periods)",
+  "base",
+  "exponent",
+  "order of operations",
+  "rounding at the end"
+ ],
+ "gallery": [
+  {
+   "label": "Solution A",
+   "work": "5,000(1 + 4.2/12)^(12·6)",
+   "result": "about $12.1 trillion",
+   "error": "The percent was not converted to a decimal (4.2 instead of 0.042)."
+  },
+  {
+   "label": "Solution B",
+   "work": "5,000(1 + 0.042)^(12·6)",
+   "result": "$96,704.30",
+   "error": "Used r instead of r/n: the annual rate was applied every month."
+  },
+  {
+   "label": "Solution C",
+   "work": "5,000(1 + 0.042/12)^6",
+   "result": "$5,105.92",
+   "error": "Used t instead of nt: only 6 compounding periods instead of 72."
+  },
+  {
+   "label": "Solution D",
+   "work": "typed 5000(1+0.042/12)^12*6",
+   "result": "$31,284.54",
+   "error": "Missing parentheses around the exponent: the calculator raised to the 12th power and then multiplied by 6."
+  },
+  {
+   "label": "Solution E",
+   "work": "5,000(1.004)^72",
+   "result": "$6,664.96",
+   "error": "Rounded 1.0035 to 1.004 before raising to the 72nd power; the answer is $234.81 too high."
+  },
+  {
+   "label": "Solution F",
+   "work": "5,000(1 + 0.042/12)^(12·6)",
+   "result": "$6,430.15",
+   "error": "Correct."
+  }
+ ],
+ "misconceptions": [
+  {
+   "error": "Entering the percent (4.2) instead of the decimal (0.042).",
+   "why": "Habit from reading rates aloud.",
+   "response": "Solution A gives about $12.1 trillion. Rule: move the decimal two places before anything else."
+  },
+  {
+   "error": "Applying the annual rate every period (r instead of r/n).",
+   "why": "The /n is easy to skip.",
+   "response": "Solution B gives $96,704.30, more than 10 times the correct $6,430.15."
+  },
+  {
+   "error": "Using t instead of nt in the exponent.",
+   "why": "t is the number on the page.",
+   "response": "Solution C gives $5,105.92: barely any growth."
+  },
+  {
+   "error": "No parentheses around the exponent on the calculator.",
+   "why": "Calculators follow order of operations literally.",
+   "response": "Typing ^12*6 computes one year of growth and multiplies it by 6, giving $31,284.54, nearly five times the correct value. Type ^(12*6) or compute 72 first."
+  },
+  {
+   "error": "Rounding the base or r/n early.",
+   "why": "Long decimals look messy.",
+   "response": "1.004 instead of 1.0035 adds $234.81. Keep full precision; round only the final answer to the cent."
+  },
+  {
+   "error": "Dropping the negative sign in the loan exponent.",
+   "why": "The sign sits inside the exponent.",
+   "response": "For a $20,000 loan at 7.2% for 5 years, +60 gives −$277.91 instead of $397.91. A negative payment means: check the exponent."
+  }
+ ],
+ "facilitation": [
+  "Before typing anything: what are r/n and nt for this problem?",
+  "Estimate: about how much should the answer be? More or less than the starting amount? Twice as much?",
+  "Read your keystrokes aloud. Where does the exponent start and end?",
+  "Which solution in the gallery is closest to correct? Why is it still wrong?",
+  "What is your personal checklist for the next quiz?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "entry-check",
+    "title": "Compound interest entry check: $5,000, 4.2%, monthly, 6 years",
+    "inputs": {
+     "P0": 5000,
+     "r": 0.042,
+     "n": 12,
+     "t": 6
+    },
+    "explore": "Students type their own answer; the tool shows r/n, nt, the base 1.0035, the power, and the final amount.",
+    "explain": "r/n = 0.0035; nt = 72; 1.0035^72 then × 5,000 = $6,430.15.",
+    "interpret": "Which intermediate value did your work get wrong (if any)?",
+    "evaluate": "Match each gallery answer to the step where it went wrong."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 6,
+    "type": "Retrieval warm-up",
+    "title": "Three quick computations",
+    "instructor": "Project three items: (a) 0.042 ÷ 12, (b) 12 × 6, (c) 5,000(1 + 0.042/12)^(12·6). Students work silently, then compare with a partner. Do not give answers yet.",
+    "students": "(a) 0.0035; (b) 72; (c) $6,430.15. Note any disagreement with the partner.",
+    "slide": "(a) 0.042 ÷ 12   (b) 12 × 6   (c) 5,000(1 + 0.042/12)^(12·6)"
+   },
+   {
+    "min": 12,
+    "type": "Error analysis",
+    "title": "Error gallery",
+    "instructor": "Post six solutions to item (c) (A–F, with results). Pairs decide which is correct and name the error in each of the others. Debrief with the Finance Studio \"entry-check\" preset.",
+    "students": "Match each wrong answer to its error; write one sentence per error.",
+    "demo": "entry-check"
+   },
+   {
+    "min": 10,
+    "type": "Worked-example pair",
+    "title": "A four-step entry routine",
+    "instructor": "Model the routine on an annuity ($200 a month, 6%, monthly, 10 years): 1) write r/n and nt; 2) estimate; 3) enter with parentheses: 200((1 + 0.06/12)^(12·10) − 1)/(0.06/12); 4) round at the end. Students apply it to the loan ($20,000 at 7.2% for 5 years).",
+    "students": "Annuity: $32,775.87. Loan payment: $397.91.",
+    "prompts": [
+     "Where does the \"− 1\" go? (Without it the annuity comes out $72,775.87.)",
+     "Why is the loan exponent negative?"
+    ]
+   },
+   {
+    "min": 17,
+    "type": "Course worksheet practice",
+    "title": "Mixed practice with estimates",
+    "instructor": "Pairs choose two items each from gf-019, gf-021, and gf-025. For every item, they write the estimate before computing and check with Finance Studio's Explain tab. Circulate and ask the facilitation prompts.",
+    "students": "Six items, each with r/n, nt, estimate, and answer."
+   },
+   {
+    "min": 5,
+    "type": "Exit check",
+    "title": "Exit check and checklist",
+    "instructor": "Give the two-item exit check; students write a personal three-item checklist on an index card to keep with their formula sheet.",
+    "students": "Complete the exit check and the checklist."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "What are r/n and nt for 5.4% compounded monthly for 4 years?",
+   "answer": "r/n = 0.0045; nt = 48."
+  },
+  {
+   "prompt": "Which gallery solution used t instead of nt, and what did it give?",
+   "answer": "Solution C, $5,105.92."
+  },
+  {
+   "prompt": "Why is Solution D so large?",
+   "answer": "Without parentheses the calculator computes (1.0035)^12, one year of growth, and then multiplies the result by 6."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Find the value of $3,000 invested at 5.4% compounded monthly for 4 years.",
+   "answer": "$3,721.50."
+  },
+  {
+   "prompt": "Which keystroke line is correct? (A) 3000(1+0.054/12)^(12*4)  (B) 3000(1+0.054/12)^12*4  (C) 3000(1+0.054)^(12*4)",
+   "answer": "A. Line B gives $12,664.28; line C gives $37,451.62."
+  }
+ ],
+ "tExtension": null,
+ "practice": [
+  {
+   "resource": "gf-019",
+   "note": "Compound Interest and Solving"
+  },
+  {
+   "resource": "gf-021",
+   "note": "Annuities and Saving"
+  },
+  {
+   "resource": "gf-025",
+   "note": "Loans (Cars Only) Practice"
+  }
+ ],
+ "accessibility": [
+  "The error gallery is a list of text solutions (not photos of handwriting), so screen readers read every step.",
+  "Keystroke lines are shown in a monospaced font and read with \"open parenthesis\" and \"close parenthesis\" spoken.",
+  "Students using a screen-reader calculator or phone calculator follow the same four-step routine; no specific calculator model is required.",
+  "The personal checklist can be typed in Student mode instead of written on an index card."
+ ],
+ "adaptations": [
+  "Shorter T hour (30–40 minutes): keep the warm-up, the error gallery, and the exit check; assign the worksheet practice as homework.",
+  "If most students are already accurate, replace the gallery with \"make your own error\": each pair creates a wrong solution for another pair to diagnose."
+ ],
+ "note105T": "Run this session in the T hour after GF-09, or after the first quiz that includes compound interest.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-E5a": "Model compound interest bank accounts and loans.",
+  "GF-E5c": "Solve the compound interest formula for principal, rate, and time.",
+  "GF-F1": "Understand annuities and their differences from one-time deposits (aka CDs).",
+  "GF-F3": "Apply algebraic techniques to solve for unknown quantities, for example, regular payment and the future values of annuities or loans.",
+  "GF-E3": "Model exponential growth applications using a recursive or explicit formula."
+ },
+ "resources": [
+  "gf-029",
+  "gf-019",
+  "gf-021",
+  "gf-025"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 18
+ },
+ "mathChecks": [
+  {
+   "id": "T01-I",
+   "quantity": "r/n for 4.2% compounded monthly",
+   "value": "0.0035",
+   "computedBy": "0.042 ÷ 12",
+   "checkedBy": "exact fraction 7/2000",
+   "passed": true
+  },
+  {
+   "id": "T01-N",
+   "quantity": "nt for 6 years monthly",
+   "value": "72",
+   "computedBy": "12 × 6",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "T01-OK",
+   "quantity": "Correct: 5,000(1 + 0.042/12)^(12·6)",
+   "value": "$6,430.15",
+   "computedBy": "compound formula",
+   "checkedBy": "exact base 2007/2000 raised to 72",
+   "passed": true
+  },
+  {
+   "id": "T01-E1",
+   "quantity": "Error 1: r entered as 4.2 (not 0.042), in trillions of dollars",
+   "value": "12.1",
+   "computedBy": "5,000(1 + 4.2/12)^72",
+   "checkedBy": "logarithms: exp(ln 5,000 + 72 ln 1.35)",
+   "passed": true
+  },
+  {
+   "id": "T01-E2",
+   "quantity": "Error 2: r used instead of r/n",
+   "value": "$96,704.30",
+   "computedBy": "5,000(1.042)^72",
+   "checkedBy": "direct",
+   "passed": true
+  },
+  {
+   "id": "T01-E3",
+   "quantity": "Error 3: exponent t instead of nt",
+   "value": "$5,105.92",
+   "computedBy": "5,000(1.0035)^6",
+   "checkedBy": "direct",
+   "passed": true
+  },
+  {
+   "id": "T01-E4",
+   "quantity": "Error 4: typed ^12*6 (exponent 12, then times 6)",
+   "value": "$31,284.54",
+   "computedBy": "5,000(1.0035)^12 × 6",
+   "checkedBy": "6 × one-year value",
+   "passed": true
+  },
+  {
+   "id": "T01-E5",
+   "quantity": "Error 5: rounded 1.0035 to 1.004 early",
+   "value": "$6,664.96",
+   "computedBy": "5,000(1.004)^72",
+   "checkedBy": "exact base 251/250",
+   "passed": true
+  },
+  {
+   "id": "T01-E5D",
+   "quantity": "Size of the early-rounding error",
+   "value": "$234.81",
+   "computedBy": "difference",
+   "checkedBy": "difference with exact bases",
+   "passed": true
+  },
+  {
+   "id": "T01-AOK",
+   "quantity": "Annuity: $200 a month, 6%, monthly, 10 years",
+   "value": "$32,775.87",
+   "computedBy": "course formula",
+   "checkedBy": "120-month simulation",
+   "passed": true
+  },
+  {
+   "id": "T01-AE",
+   "quantity": "Annuity error: forgot to subtract 1",
+   "value": "$72,775.87",
+   "computedBy": "200(1.005)^120 ÷ 0.005",
+   "checkedBy": "correct + 200 ÷ 0.005",
+   "passed": true
+  },
+  {
+   "id": "T01-LOK",
+   "quantity": "Loan: $20,000 at 7.2% for 5 years, payment",
+   "value": "$397.91",
+   "computedBy": "course PMT formula",
+   "checkedBy": "payment that amortizes to zero",
+   "passed": true
+  },
+  {
+   "id": "T01-LE",
+   "quantity": "Loan error: exponent +60 instead of −60",
+   "value": "−$277.91",
+   "computedBy": "formula with +nt",
+   "checkedBy": "rearranged",
+   "passed": true
+  },
+  {
+   "id": "T01-X1",
+   "quantity": "Exit: $3,000 at 5.4% compounded monthly for 4 years",
+   "value": "$3,721.50",
+   "computedBy": "compound formula",
+   "checkedBy": "exact base 1.0045 to the 48th",
+   "passed": true
+  },
+  {
+   "id": "T01-X1i",
+   "quantity": "Exit: r/n for 5.4% monthly",
+   "value": "0.0045",
+   "computedBy": "0.054 ÷ 12",
+   "checkedBy": "exact 9/2000",
+   "passed": true
+  },
+  {
+   "id": "T01-X2b",
+   "quantity": "Exit option B (exponent typed as ^12*4)",
+   "value": "$12,664.28",
+   "computedBy": "3,000(1.0045)^12 × 4",
+   "checkedBy": "4 × one-year value",
+   "passed": true
+  },
+  {
+   "id": "T01-X2c",
+   "quantity": "Exit option C (r instead of r/n)",
+   "value": "$37,451.62",
+   "computedBy": "3,000(1.054)^48",
+   "checkedBy": "exact base",
+   "passed": true
+  },
+  {
+   "id": "T01-WU",
+   "quantity": "Warm-up: 0.054 ÷ 12",
+   "value": "0.0045",
+   "computedBy": "division",
+   "checkedBy": "hand",
+   "passed": true
+  }
+ ]
+}

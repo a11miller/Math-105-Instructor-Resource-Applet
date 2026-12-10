@@ -1,0 +1,475 @@
+{
+ "id": "GF-03",
+ "title": "Simple interest",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-L4",
+  "GF-L4a",
+  "GF-L4b",
+  "GF-L4c",
+  "GF-L4d"
+ ],
+ "reviewOutcomes": [
+  "GF-L2",
+  "GF-L3"
+ ],
+ "bigIdea": "Simple interest is paid only on the original principal, so the same interest I = P_0·r per year is added every year: a linear model with d = P_0·r. The total is P_t = P_0(1 + r·t), and we can solve it for P_0, r, or t.",
+ "whyItMatters": "Some short-term loans, savings certificates, and the interest that builds up on a student loan before repayment use simple interest. Seeing it as linear growth explains why doubling the rate or the time doubles the interest.",
+ "prerequisites": [
+  "Linear models and solving them (GF-01, GF-02)",
+  "Converting a percent to a decimal and months to years",
+  "Order of operations with parentheses"
+ ],
+ "prereqLessons": [
+  "GF-01",
+  "GF-02"
+ ],
+ "materials": [
+  {
+   "resource": "gf-006",
+   "use": "Exploration: simple interest as linear growth"
+  },
+  {
+   "resource": "gf-009",
+   "use": "Simple interest practice"
+  },
+  {
+   "resource": "gf-004",
+   "use": "Mixed linear and simple-interest practice"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet: simple interest"
+  }
+ ],
+ "technology": "Finance Studio presets \"savings-simple\", \"deposit-goal-simple\", \"rate-from-growth\", and \"time-to-target\" (Simple interest module).",
+ "terms": [
+  "principal P_0",
+  "interest I",
+  "annual rate r",
+  "simple interest",
+  "total amount P_t"
+ ],
+ "misconceptions": [
+  {
+   "error": "Entering 4 for a 4% rate.",
+   "why": "Percent-to-decimal conversion is skipped.",
+   "response": "2,500 × 4 × 3 = $30,000.00 in interest on a $2,500 deposit. Ask whether that is believable; r = 0.04."
+  },
+  {
+   "error": "Using months as years.",
+   "why": "The problem says 18 months, and 18 is the number students see.",
+   "response": "1,800 × 0.09 × 18 = $2,916.00, more than the loan. Convert: t = 18/12 = 1.5, so I = $243.00."
+  },
+  {
+   "error": "Confusing the interest I with the total P_t.",
+   "why": "Both are \"how much\".",
+   "response": "I = $300.00 is what the bank adds; P_t = $2,800.00 is what the account holds."
+  },
+  {
+   "error": "Thinking simple interest earns interest on interest.",
+   "why": "Everyday use of \"interest grows\".",
+   "response": "Show the yearly table: $100.00 is added each year, every year. Interest on interest is compound interest (next lessons: $2,812.16 after 3 years)."
+  }
+ ],
+ "facilitation": [
+  "How much interest is added in year 1? Year 2? Why the same?",
+  "Where is d in P_t = P_0(1 + r·t)?",
+  "What happens to the interest if the rate doubles? If the time doubles?",
+  "Which number is the principal, and which is the total?",
+  "How do you turn 18 months into years?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "savings-simple",
+    "title": "$2,500 at 4% simple interest for 3 years",
+    "inputs": {
+     "P0": 2500,
+     "r": 0.04,
+     "t": 3
+    },
+    "explore": "Show I and P_t; change t from 1 to 3 and watch the interest grow by the same amount each year.",
+    "explain": "Shows the rate conversion, I = P_0·r·t, and P_t = P_0 + I, and the linear form d = P_0·r.",
+    "interpret": "\"What does d = $100.00 per year mean?\" (The account earns $100.00 every year.) \"How does 6% compare?\" ($450.00 in interest)",
+    "evaluate": "Predict the interest at 2% before revealing ($150.00)."
+   },
+   {
+    "id": "deposit-goal-simple",
+    "title": "Deposit needed for $5,000 in 4 years at 3.5%",
+    "inputs": {
+     "Pt": 5000,
+     "r": 0.035,
+     "t": 4
+    },
+    "explore": "Solve for P_0 and check by substituting.",
+    "explain": "Shows P_0 = P_t/(1 + r·t).",
+    "interpret": "\"How much must be deposited now?\" ($4,385.96)",
+    "evaluate": "Predict whether a longer time needs a larger or smaller deposit."
+   },
+   {
+    "id": "rate-from-growth",
+    "title": "What rate turns $1,200 into $1,344 in 3 years?",
+    "inputs": {
+     "P0": 1200,
+     "Pt": 1344,
+     "t": 3
+    },
+    "explore": "Solve for r.",
+    "explain": "Shows r = (P_t/P_0 − 1)/t.",
+    "interpret": "\"What simple interest rate is this?\" (4.0%)",
+    "evaluate": "Predict the rate if the same growth took 6 years instead."
+   },
+   {
+    "id": "time-to-target",
+    "title": "How long for $4,000 at 5% to reach $5,000?",
+    "inputs": {
+     "P0": 4000,
+     "r": 0.05,
+     "Pt": 5000
+    },
+    "explore": "Solve for t.",
+    "explain": "Shows t = (P_t/P_0 − 1)/r.",
+    "interpret": "\"How many years?\" (5)",
+    "evaluate": "Predict the time at 10% before checking."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: linear growth",
+    "instructor": "Ask for the explicit form of a model that starts at 2,500 and adds 100 each year, and its value at year 3.",
+    "students": "P_t = 2,500 + 100t; P_3 = $2,800.00.",
+    "slide": "Start at 2,500, add 100 per year. Formula? Year 3?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Where does the 100 come from?",
+    "instructor": "Reveal that the 100 is 4% of $2,500, paid each year on the original deposit. Name simple interest and write I = P_0·r·t and P_t = P_0(1 + r·t).",
+    "students": "Compute I = $300.00 and P_t = $2,800.00; match d = P_0·r = $100.00.",
+    "demo": "savings-simple"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Accounts and loans",
+    "instructor": "Pairs do one account and one loan from gf-006: the $2,500 account, and a $1,800 loan at 9% for 2 years, then for 18 months.",
+    "students": "Loan: I = $324.00, total $2,124.00; for 18 months, t = 1.5 and I = $243.00."
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Reading and solving the formula",
+    "instructor": "Model reading key features from P_t = 3,000 + 135t (P_0 = 3,000, d = 135, r = 135/3,000). Then solve for P_0, r, and t with the three presets.",
+    "students": "r = 4.5%; deposit for $5,000 in 4 years at 3.5%: $4,385.96; rate: 4.0%; time: 5 years.",
+    "demo": "deposit-goal-simple"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Impact of the rate",
+    "instructor": "Assign gf-009 items and the rate table: $2,500 for 3 years at 2%, 4%, and 6%.",
+    "students": "Interest $150.00, $300.00, $450.00: doubling the rate doubles the interest."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: linear growth",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "P_3 = $2,800.00."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Where does the 100 come from?",
+    "instructor": "Introduce simple interest as linear growth with d = P_0·r.",
+    "students": "I = $300.00; P_t = $2,800.00.",
+    "demo": "savings-simple"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Accounts and loans",
+    "instructor": "Pairs work gf-006 items, including the loan in years and in months.",
+    "students": "Loan: I = $324.00, total $2,124.00; 18 months: $243.00."
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Key features and solving",
+    "instructor": "Read P_0, d, and r from P_t = 3,000 + 135t; solve for P_0, r, and t, checking each with a preset.",
+    "students": "r = 4.5%; P_0 = $4,385.96; r = 4.0%; t = 5.",
+    "demo": "rate-from-growth"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Rate impact and mixed practice",
+    "instructor": "Groups build the 2%/4%/6% table and explain the pattern, then work gf-009 and gf-004 simple-interest items. Use \"time-to-target\" to check the time question.",
+    "students": "$150.00, $300.00, $450.00; time to reach $5,000: 5 years.",
+    "demo": "time-to-target"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Simple vs compound preview",
+    "instructor": "Show that annual compounding would give $2,812.16 instead of $2,800.00 after 3 years; ask why.",
+    "students": "Predict which grows faster over 20 years."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the simple interest and total on $1,800 borrowed at 9% for 2 years.",
+   "answer": "I = 1,800 × 0.09 × 2 = $324.00; total $2,124.00."
+  },
+  {
+   "prompt": "In P_t = 3,000 + 135t, find P_0, d, and the rate r.",
+   "answer": "P_0 = 3,000; d = 135 per year; r = 135/3,000 = 4.5%."
+  },
+  {
+   "prompt": "How long does $4,000 at 5% simple interest take to grow to $5,000?",
+   "answer": "t = (5,000/4,000 − 1)/0.05 = 5 years."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Find the interest and total for $3,200 at 5.5% simple interest for 4 years.",
+   "answer": "I = $704.00; P_t = $3,904.00."
+  },
+  {
+   "prompt": "How long would it take $3,200 to grow to $4,000 at 5.5%?",
+   "answer": "t = (4,000/3,200 − 1)/0.055 = 4.55 years."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Convert 4.5% and 0.75% to decimals; convert 18 months and 30 months to years."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: $2,500 at 4% for 3 years (I = $300.00, P_t = $2,800.00). Students then do the $1,800 loan at 9% for 18 months ($243.00)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Show three errors: r = 4 (interest $30,000.00), t = 18 for 18 months ($2,916.00), and reporting I as the total. Students fix each."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-009",
+   "note": "Simple Interest Practice"
+  },
+  {
+   "resource": "gf-004",
+   "note": "Linear Growth and Simple Interest Practice"
+  },
+  {
+   "resource": "gf-006",
+   "note": "Simple Interest Growth exploration"
+  }
+ ],
+ "accessibility": [
+  "Finance Studio results appear as a table and a text summary; charts have a table view.",
+  "Say each formula entry aloud with its parentheses (\"one plus r over n, all to the n t power\").",
+  "Allow a scientific calculator, the Finance Studio, or a spreadsheet; the method matters, not the device.",
+  "The simple-interest table lists I, P_t, and d = P_0·r in words, so the linear connection is available without the chart."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-L4": "In particular, students will be able to apply linear growth models to simple interest finance problems, for example:",
+  "GF-L4a": "Model simple interest bank accounts and loan.",
+  "GF-L4b": "Analyze a simple interest model given the equation by identifying key features.",
+  "GF-L4c": "Solve the simple interest formula for principal, rate, and time.",
+  "GF-L4d": "Understand the impact of interest rates.",
+  "GF-L2": "Model linear growth applications using a recursive or explicit growth formula.",
+  "GF-L3": "Apply algebraic techniques to solving linear growth models for initial amount, growth rate, growth period."
+ },
+ "resources": [
+  "gf-006",
+  "gf-009",
+  "gf-004",
+  "gf-029"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF03-I1",
+   "quantity": "Interest: $2,500 at 4% for 3 years",
+   "value": "$300.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "add one year of interest at a time",
+   "passed": true
+  },
+  {
+   "id": "GF03-T1",
+   "quantity": "Total: $2,500 at 4% for 3 years",
+   "value": "$2,800.00",
+   "computedBy": "P_0(1 + r·t)",
+   "checkedBy": "linear model with d = 100",
+   "passed": true
+  },
+  {
+   "id": "GF03-d1",
+   "quantity": "Interest per year (d) on $2,500 at 4%",
+   "value": "$100.00",
+   "computedBy": "P_0·r",
+   "checkedBy": "one year of interest",
+   "passed": true
+  },
+  {
+   "id": "GF03-R2",
+   "quantity": "Interest on $2,500 for 3 years at 2%",
+   "value": "$150.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF03-R6",
+   "quantity": "Interest on $2,500 for 3 years at 6%",
+   "value": "$450.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF03-IL",
+   "quantity": "Loan interest: $1,800 at 9% for 2 years",
+   "value": "$324.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF03-TL",
+   "quantity": "Loan total owed",
+   "value": "$2,124.00",
+   "computedBy": "P_0(1 + r·t)",
+   "checkedBy": "P_0 + I",
+   "passed": true
+  },
+  {
+   "id": "GF03-IM",
+   "quantity": "Loan interest for 18 months (t = 1.5)",
+   "value": "$243.00",
+   "computedBy": "P_0·r·t with t = 18/12",
+   "checkedBy": "add 18 monthly amounts",
+   "passed": true
+  },
+  {
+   "id": "GF03-WM",
+   "quantity": "Error: 18 used as years",
+   "value": "$2,916.00",
+   "computedBy": "P_0·r·18",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF03-W4",
+   "quantity": "Error: r entered as 4 instead of 0.04",
+   "value": "$30,000.00",
+   "computedBy": "2,500 × 4 × 3",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF03-rK",
+   "quantity": "Rate from P_t = 3,000 + 135t",
+   "value": "4.5%",
+   "computedBy": "d/P_0",
+   "checkedBy": "bisection on P_0·r = d",
+   "passed": true
+  },
+  {
+   "id": "GF03-P0",
+   "quantity": "Deposit needed for $5,000 in 4 years at 3.5%",
+   "value": "$4,385.96",
+   "computedBy": "P_t/(1 + r·t)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF03-rr",
+   "quantity": "Rate: $1,200 grows to $1,344 in 3 years",
+   "value": "4.0%",
+   "computedBy": "(P_t/P_0 − 1)/t",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF03-tt",
+   "quantity": "Time: $4,000 at 5% to reach $5,000",
+   "value": "5",
+   "computedBy": "(P_t/P_0 − 1)/r",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF03-eI",
+   "quantity": "Exit: interest on $3,200 at 5.5% for 4 years",
+   "value": "$704.00",
+   "computedBy": "P_0·r·t",
+   "checkedBy": "yearly sum",
+   "passed": true
+  },
+  {
+   "id": "GF03-eT",
+   "quantity": "Exit: total",
+   "value": "$3,904.00",
+   "computedBy": "P_0(1 + r·t)",
+   "checkedBy": "P_0 + I",
+   "passed": true
+  },
+  {
+   "id": "GF03-et",
+   "quantity": "Exit: years for $3,200 to reach $4,000 at 5.5%",
+   "value": "4.55",
+   "computedBy": "(P_t/P_0 − 1)/r",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF03-C1",
+   "quantity": "Compound (annual) total for comparison, $2,500 at 4% for 3 years",
+   "value": "$2,812.16",
+   "computedBy": "P_0(1.04)^3",
+   "checkedBy": "recursive",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 18
+ }
+}

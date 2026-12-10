@@ -1,0 +1,549 @@
+{
+ "id": "VA-06",
+ "title": "Huntington-Hill and comparing methods",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-A3e",
+  "VA-A2a",
+  "VA-A4",
+  "VA-A5"
+ ],
+ "reviewOutcomes": [
+  "VA-A3b",
+  "VA-A3c",
+  "VA-A3d"
+ ],
+ "bigIdea": "Huntington-Hill is a divisor method that rounds a modified quota up when it is at least the geometric mean √(L(L + 1)) of its lower quota L and L + 1, and down otherwise. Because the cutoff for L = 0 is 0, every group gets at least one item. Comparing all five methods on the same data shows how the rounding rule shifts items between large and small groups.",
+ "whyItMatters": "Huntington-Hill has apportioned the U.S. House of Representatives since 1941. Comparing it with the other methods, and checking each result against the quota rule, is how students judge which method is \"fairest\" for a situation (VA-A4).",
+ "prerequisites": [
+  "Divisor methods (VA-05)",
+  "The quota rule (VA-04)",
+  "Square roots on a calculator"
+ ],
+ "prereqLessons": [
+  "VA-05"
+ ],
+ "materials": [
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes (PreTeXt): Huntington-Hill and comparing methods"
+  },
+  {
+   "resource": "va-014",
+   "use": "Apportionment methods worksheet"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Apportionment chapter"
+  }
+ ],
+ "technology": "Apportionment Lab preset \"council-compare\" (all five methods; \"Try a modified divisor\" with 250).",
+ "terms": [
+  "Huntington-Hill method",
+  "geometric mean √(L(L + 1))",
+  "quota rule",
+  "compare methods",
+  "favoring large or small groups"
+ ],
+ "table": {
+  "caption": "Made-up data: 20 student-council seats for four campus groups",
+  "header": [
+   "Group",
+   "Students",
+   "Standard quota",
+   "Hamilton",
+   "Jefferson",
+   "Adams",
+   "Webster",
+   "Huntington-Hill"
+  ],
+  "rows": [
+   [
+    "North campus",
+    "2,360",
+    "9.63",
+    "10",
+    "10",
+    "9",
+    "10",
+    "9"
+   ],
+   [
+    "South campus",
+    "1,940",
+    "7.92",
+    "8",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "Downtown center",
+    "360",
+    "1.47",
+    "1",
+    "1",
+    "2",
+    "1",
+    "2"
+   ],
+   [
+    "Online program",
+    "240",
+    "0.98",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Using the ordinary 0.5 cutoff for Huntington-Hill.",
+   "why": "It looks like Webster's rounding.",
+   "response": "The cutoff between 1 and 2 is √2 = 1.414, not 1.5; between 9 and 10 it is √90 = 9.487."
+  },
+  {
+   "error": "Thinking a group with quota below 1 can get 0 seats under Huntington-Hill.",
+   "why": "Rounding 0.98 \"down\" seems natural.",
+   "response": "For L = 0 the cutoff is √0 = 0, so any positive quota rounds up to at least 1."
+  },
+  {
+   "error": "Computing the geometric mean as the average.",
+   "why": "Both are called a \"mean\".",
+   "response": "The average of 7 and 8 is 7.5; the geometric mean is √56 = 7.483."
+  },
+  {
+   "error": "Calling the method with the \"nicest\" numbers the fairest.",
+   "why": "Fairness is judged informally.",
+   "response": "Compare with a stated criterion: the quota rule, or how the method treats small versus large groups."
+  }
+ ],
+ "facilitation": [
+  "Where are the rounding cutoffs between 1 and 2 for Webster and for Huntington-Hill?",
+  "Which methods give the Downtown center 2 seats? Why?",
+  "Does any method break the quota rule here?",
+  "Explain Huntington-Hill in your own words to a student-council member.",
+  "Which method would you recommend, and by what standard?"
+ ],
+ "demo": {
+  "tool": "Apportionment Lab",
+  "presets": [
+   {
+    "id": "council-compare",
+    "title": "20 council seats for four campus groups: all five methods (made-up data)",
+    "inputs": {
+     "groups": [
+      {
+       "name": "North campus",
+       "population": 2360
+      },
+      {
+       "name": "South campus",
+       "population": 1940
+      },
+      {
+       "name": "Downtown center",
+       "population": 360
+      },
+      {
+       "name": "Online program",
+       "population": 240
+      }
+     ],
+     "seats": 20,
+     "methods": [
+      "Hamilton",
+      "Jefferson",
+      "Adams",
+      "Webster",
+      "Huntington-Hill"
+     ]
+    },
+    "explore": "Show all five methods side by side; read the \"Modified divisors that work\" table; type 250 as a trial divisor.",
+    "explain": "Huntington-Hill compares each modified quota with √(L(L + 1)); with d = 250 the quotas are about 9.44, 7.76, 1.44, 0.96.",
+    "interpret": "\"Which methods give the Downtown center a second seat?\" (Adams and Huntington-Hill: 9, 8, 2, 1; Webster gives 10, 8, 1, 1.)",
+    "evaluate": "Predict the Huntington-Hill result before revealing it, using √2 as the cutoff for the Downtown center."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: three rounding rules",
+    "instructor": "Ask how Jefferson, Adams, and Webster would round 1.47.",
+    "students": "Down to 1; up to 2; to 1 (below 1.5).",
+    "slide": "Round 1.47 the Jefferson way, the Adams way, the Webster way."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "A fourth rule: the geometric mean",
+    "instructor": "Introduce the Huntington-Hill cutoff √(L(L + 1)) with L = 1 (√2) and L = 9 (√90); note that L = 0 gives cutoff 0.",
+    "students": "√2 = 1.414; √90 = 9.487; so 1.47 rounds up under Huntington-Hill."
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Council seats",
+    "instructor": "Pairs compute standard quotas for the four campus groups and test d = 250 with Huntington-Hill, then check with the preset.",
+    "students": "s.d. = 245; quotas 9.63, 7.92, 1.47, 0.98. With d = 250: 9.44, 7.76, 1.44, 0.96 → 9, 8, 2, 1.",
+    "demo": "council-compare"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Comparing all five methods",
+    "instructor": "Display all five results; check the quota rule for each; discuss which groups each method favors.",
+    "students": "Hamilton 10, 8, 1, 1; Jefferson 10, 8, 1, 1; Adams 9, 8, 2, 1; Webster 10, 8, 1, 1; Huntington-Hill 9, 8, 2, 1. Within quota here: Hamilton, Jefferson, Adams, Webster, Huntington-Hill."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "In your own words",
+    "instructor": "Students write a one-paragraph description of Huntington-Hill and one comparison sentence (VA-A5, VA-A4); then va-014 items.",
+    "students": "Write and share."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: three rounding rules",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Down; up; nearest."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "A fourth rule: the geometric mean",
+    "instructor": "Introduce the cutoff and the \"every group gets one\" property.",
+    "students": "√2 = 1.414; √56 = 7.483; √90 = 9.487."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Council seats",
+    "instructor": "Pairs test d = 250 for Huntington-Hill and d = 245 for Webster.",
+    "students": "Huntington-Hill 9, 8, 2, 1; Webster with d = 250 totals only 19.",
+    "demo": "council-compare"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Comparing all five methods",
+    "instructor": "Side-by-side table; quota rule; who is favored.",
+    "students": "10, 8, 1, 1; 9, 8, 2, 1; 9, 8, 2, 1."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Method debate",
+    "instructor": "Groups are assigned a method and argue for it before a \"council\", using the table and the quota rule; the class votes on criteria, not winners.",
+    "students": "Prepare a 1-minute argument."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Which is fairest?",
+    "instructor": "Ask students to state a fairness standard and the method it favors.",
+    "students": "State a standard."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Under Huntington-Hill, does a modified quota of 1.44 round up or down?",
+   "answer": "Up: the cutoff between 1 and 2 is √2 = 1.414, and 1.44 is above it."
+  },
+  {
+   "prompt": "Why does every group get at least one item under Huntington-Hill?",
+   "answer": "For a quota below 1, L = 0 and the cutoff √(0 × 1) = 0, so any positive quota rounds up to 1."
+  },
+  {
+   "prompt": "In the council example, which methods favor the smaller groups?",
+   "answer": "Adams and Huntington-Hill (9, 8, 2, 1) give the Downtown center 2 seats; Hamilton, Jefferson, and Webster give it 1."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Under Huntington-Hill, does a modified quota of 2.47 round up or down? What about 3.46?",
+   "answer": "2.47: up (cutoff √6 = 2.449). 3.46: down (cutoff √12 = 3.464)."
+  },
+  {
+   "prompt": "Would Webster's method round 2.47 the same way?",
+   "answer": "No: Webster uses 2.5 as the cutoff, so 2.47 rounds down."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute √2, √6, √12, and √90 on a calculator."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: Huntington-Hill with d = 250 (9, 8, 2, 1). Students then decide how 2.47 and 3.46 round (up, down)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student uses 1.5 as the cutoff between 1 and 2 for Huntington-Hill. Students find the result it changes and correct it."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pt-004",
+   "note": "PreTeXt notes: Voting and Apportionment (Huntington-Hill)"
+  },
+  {
+   "resource": "va-014",
+   "note": "Apportionment Methods guided worksheet"
+  }
+ ],
+ "accessibility": [
+  "Apportionment Lab tables show every quota and the rounding rule in words.",
+  "Groups are named, and the table is the primary display (charts are secondary).",
+  "Students may use a calculator, a spreadsheet, or the tool; the divisor search is also shown step by step.",
+  "Geometric-mean cutoffs are listed in a table (L, L + 1, √(L(L + 1))) for students who prefer not to compute them mentally."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-A3e": "Huntington-Hill method.",
+  "VA-A2a": "Understand and explain the quota rule.",
+  "VA-A4": "Compare and contrast apportionment methods.",
+  "VA-A5": "Convey the apportionment method in their own words.",
+  "VA-A3b": "Jefferson’s method.",
+  "VA-A3c": "Adam’s method.",
+  "VA-A3d": "Webster’s method."
+ },
+ "resources": [
+  "pt-004",
+  "va-014",
+  "oer-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA06-SD",
+   "quantity": "Standard divisor: 4,900 ÷ 20",
+   "value": "245",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA06-Q0",
+   "quantity": "Standard quota, North campus",
+   "value": "9.63",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA06-Q1",
+   "quantity": "Standard quota, South campus",
+   "value": "7.92",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA06-Q2",
+   "quantity": "Standard quota, Downtown center",
+   "value": "1.47",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA06-Q3",
+   "quantity": "Standard quota, Online program",
+   "value": "0.98",
+   "computedBy": "exact",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "VA06-G1",
+   "quantity": "Geometric mean of 1 and 2",
+   "value": "1.414",
+   "computedBy": "√(1 × 2)",
+   "checkedBy": "math.sqrt",
+   "passed": true
+  },
+  {
+   "id": "VA06-G9",
+   "quantity": "Geometric mean of 9 and 10",
+   "value": "9.487",
+   "computedBy": "√90",
+   "checkedBy": "power",
+   "passed": true
+  },
+  {
+   "id": "VA06-G7",
+   "quantity": "Geometric mean of 7 and 8",
+   "value": "7.483",
+   "computedBy": "√56",
+   "checkedBy": "power",
+   "passed": true
+  },
+  {
+   "id": "VA06-Ham",
+   "quantity": "Hamilton",
+   "value": "10, 8, 1, 1",
+   "computedBy": "largest remainders",
+   "checkedBy": "one item at a time",
+   "passed": true
+  },
+  {
+   "id": "VA06-Jef",
+   "quantity": "Jefferson",
+   "value": "10, 8, 1, 1",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages",
+   "passed": true
+  },
+  {
+   "id": "VA06-Ada",
+   "quantity": "Adams",
+   "value": "9, 8, 2, 1",
+   "computedBy": "divisor search",
+   "checkedBy": "sequential",
+   "passed": true
+  },
+  {
+   "id": "VA06-Web",
+   "quantity": "Webster",
+   "value": "10, 8, 1, 1",
+   "computedBy": "divisor search",
+   "checkedBy": "highest averages",
+   "passed": true
+  },
+  {
+   "id": "VA06-HH",
+   "quantity": "Huntington-Hill",
+   "value": "9, 8, 2, 1",
+   "computedBy": "divisor search with q² ≥ L(L + 1)",
+   "checkedBy": "highest averages with squared priorities",
+   "passed": true
+  },
+  {
+   "id": "VA06-dH",
+   "quantity": "Huntington-Hill with d = 250",
+   "value": "9, 8, 2, 1",
+   "computedBy": "round with geometric means",
+   "checkedBy": "matches the method",
+   "passed": true
+  },
+  {
+   "id": "VA06-m0",
+   "quantity": "Modified quota with d = 250, North campus",
+   "value": "9.44",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA06-m1",
+   "quantity": "Modified quota with d = 250, South campus",
+   "value": "7.76",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA06-m2",
+   "quantity": "Modified quota with d = 250, Downtown center",
+   "value": "1.44",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA06-m3",
+   "quantity": "Modified quota with d = 250, Online program",
+   "value": "0.96",
+   "computedBy": "division",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "VA06-dW",
+   "quantity": "Webster with d = 250 (total)",
+   "value": "19",
+   "computedBy": "round normally",
+   "checkedBy": "hand: 9 + 8 + 1 + 1",
+   "passed": true
+  },
+  {
+   "id": "VA06-QR",
+   "quantity": "Methods that keep every group within its quotas here",
+   "value": "Hamilton, Jefferson, Adams, Webster, Huntington-Hill",
+   "computedBy": "quota check (Python)",
+   "checkedBy": "lower ≤ items ≤ upper by hand",
+   "passed": true
+  },
+  {
+   "id": "VA06-e1",
+   "quantity": "Exit: 2.47 under Huntington-Hill (L = 2)",
+   "value": "up",
+   "computedBy": "q² ≥ L(L + 1)",
+   "checkedBy": "q ≥ √(L(L + 1))",
+   "passed": true
+  },
+  {
+   "id": "VA06-e2",
+   "quantity": "Exit: 3.46 under Huntington-Hill (L = 3)",
+   "value": "down",
+   "computedBy": "q² ≥ L(L + 1)",
+   "checkedBy": "q ≥ √(L(L + 1))",
+   "passed": true
+  },
+  {
+   "id": "VA06-g6",
+   "quantity": "Exit: √6",
+   "value": "2.449",
+   "computedBy": "sqrt",
+   "checkedBy": "power",
+   "passed": true
+  },
+  {
+   "id": "VA06-g12",
+   "quantity": "Exit: √12",
+   "value": "3.464",
+   "computedBy": "sqrt",
+   "checkedBy": "power",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 24
+ }
+}

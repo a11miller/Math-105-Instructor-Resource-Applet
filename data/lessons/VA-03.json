@@ -1,0 +1,514 @@
+{
+ "id": "VA-03",
+ "title": "Fairness criteria and the limits of voting",
+ "unit": "VA",
+ "status": "Required",
+ "outcomes": [
+  "VA-V5",
+  "VA-V6",
+  "VA-V6a",
+  "VA-V6b",
+  "VA-V6c",
+  "VA-V6d",
+  "VA-V7"
+ ],
+ "reviewOutcomes": [
+  "VA-V2",
+  "VA-V3"
+ ],
+ "bigIdea": "A fairness criterion is a property we would like every election method to have: majority (a candidate with more than half of the first-place votes should win), head-to-head (a candidate who beats every other one-on-one should win), monotonicity (gaining support should never make a winner lose), and irrelevant alternatives (removing a losing candidate should not change the winner). Every method studied violates at least one, and Arrow's theorem says no ranked method can satisfy them all.",
+ "whyItMatters": "Choosing a voting method is a choice about which flaws to accept. Students who can test a method against the criteria can explain, with evidence, why reasonable people disagree about election rules (VA-V7).",
+ "prerequisites": [
+  "The four voting methods (VA-01, VA-02)",
+  "Head-to-head comparisons from a preference schedule",
+  "Majority means more than half (M-01)"
+ ],
+ "prereqLessons": [
+  "VA-01",
+  "VA-02"
+ ],
+ "materials": [
+  {
+   "resource": "va-008",
+   "use": "Flaws of voting methods group work"
+  },
+  {
+   "resource": "va-005",
+   "use": "Voting methods practice with fairness questions"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: fairness criteria"
+  }
+ ],
+ "technology": "Voting Lab presets \"majority-borda\", \"mascot-criteria\", and \"mono-pwe\" (the Fairness criteria table and the re-vote box).",
+ "terms": [
+  "fairness criterion",
+  "majority criterion",
+  "head-to-head (Condorcet) criterion",
+  "monotonicity criterion",
+  "irrelevant alternatives criterion",
+  "Arrow's impossibility theorem"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"One example where a method works proves it satisfies the criterion.\"",
+   "why": "Checking a single election feels like proof.",
+   "response": "A criterion is satisfied only if it can never be violated. One election can show a violation; it cannot show the opposite."
+  },
+  {
+   "error": "Confusing a majority winner with a head-to-head winner.",
+   "why": "Both sound like \"the strongest candidate\".",
+   "response": "In the majority example A has 6 of 11 first-place votes (a majority) and also wins every matchup (A vs B 6–5); in other elections a head-to-head winner may have no majority."
+  },
+  {
+   "error": "Thinking monotonicity is about moving a loser up.",
+   "why": "The re-vote rule is subtle.",
+   "response": "Only the original winner moves up, and nothing else changes. If that winner then loses, the method violates monotonicity."
+  },
+  {
+   "error": "Removing the winner when testing irrelevant alternatives.",
+   "why": "Any candidate seems removable.",
+   "response": "Remove a losing candidate only. In the mascot vote, removing Heron gives Fox 22 first-place votes and changes the plurality winner."
+  }
+ ],
+ "facilitation": [
+  "Which criterion would you most want your club's method to satisfy? Why?",
+  "How can a candidate with a majority lose a Borda count?",
+  "Why does moving C up on two ballots make C lose under plurality with elimination?",
+  "What does \"no perfect voting system\" mean in practice?",
+  "If every method has a flaw, how should a group choose one?"
+ ],
+ "demo": {
+  "tool": "Voting Lab",
+  "presets": [
+   {
+    "id": "majority-borda",
+    "title": "A majority candidate loses the Borda count (11 made-up voters)",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "ABC",
+       "count": 6
+      },
+      {
+       "rank": "BCA",
+       "count": 2
+      },
+      {
+       "rank": "CBA",
+       "count": 3
+      }
+     ]
+    },
+    "explore": "Show the fairness-criteria table.",
+    "explain": "A has 6 of 11 first-place votes but B has more Borda points.",
+    "interpret": "\"Which criteria does the Borda count violate here?\" (In this election: Borda count violates the majority criterion; Borda count violates the head-to-head (Condorcet) criterion; Borda count violates the irrelevant alternatives criterion.)",
+    "evaluate": "Predict whether plurality could ever violate the majority criterion."
+   },
+   {
+    "id": "mascot-criteria",
+    "title": "The mascot vote: criteria check",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "ABCD",
+       "count": 18
+      },
+      {
+       "rank": "BCDA",
+       "count": 12
+      },
+      {
+       "rank": "CBDA",
+       "count": 10
+      },
+      {
+       "rank": "DCBA",
+       "count": 4
+      }
+     ]
+    },
+    "explore": "Return to the VA-01 mascot vote and open the criteria table.",
+    "explain": "Fox wins every head-to-head matchup.",
+    "interpret": "\"Which methods ignore the head-to-head winner?\" (In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality violates the irrelevant alternatives criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion.)",
+    "evaluate": "Predict what happens to the plurality winner if Heron withdraws."
+   },
+   {
+    "id": "mono-pwe",
+    "title": "Monotonicity: C gains support and loses (35 made-up voters)",
+    "inputs": {
+     "ballots": [
+      {
+       "rank": "ABC",
+       "count": 12
+      },
+      {
+       "rank": "BCA",
+       "count": 11
+      },
+      {
+       "rank": "CBA",
+       "count": 12
+      }
+     ],
+     "revote": [
+      {
+       "rank": "BCA",
+       "count": 11
+      },
+      {
+       "rank": "CBA",
+       "count": 12
+      },
+      {
+       "rank": "ABC",
+       "count": 10
+      },
+      {
+       "rank": "CAB",
+       "count": 2
+      }
+     ]
+    },
+    "explore": "Show the original rounds, then the re-vote in which two ABC voters move C to first.",
+    "explain": "Round-by-round counts before and after the re-vote.",
+    "interpret": "\"Who wins before and after?\" (C, then B: C gained support and lost.) The Lab reports: In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion; Plurality with elimination violates the monotonicity criterion.",
+    "evaluate": "Predict the winner of the re-vote before revealing."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Is this fair?",
+    "instructor": "Show the 11-voter schedule: A has 6 first-place votes. Reveal that the Borda count elects B. Ask: is that fair?",
+    "students": "Vote and give a reason.",
+    "slide": "A has 6 of 11 first-place votes. The Borda count elects B. Fair?",
+    "demo": "majority-borda"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Four fairness criteria",
+    "instructor": "Define the majority, head-to-head, monotonicity, and irrelevant-alternatives criteria with one-line examples.",
+    "students": "Borda points: A 23, B 24, C 19; A beats B 6–5."
+   },
+   {
+    "min": 14,
+    "type": "Explore",
+    "title": "Criteria detectives",
+    "instructor": "Groups test the mascot election (from VA-01) against the criteria, then check with the \"mascot-criteria\" preset.",
+    "students": "In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality violates the irrelevant alternatives criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion.",
+    "demo": "mascot-criteria"
+   },
+   {
+    "min": 9,
+    "type": "Consolidate",
+    "title": "Monotonicity and Arrow's theorem",
+    "instructor": "Work the monotonicity example round by round; state that no ranked method satisfies every criterion (Arrow).",
+    "students": "Original round 1: A 12, B 11, C 12; winner C. Re-vote round 1: A 10, B 11, C 14; round 2: B 21, C 14; winner B.",
+    "demo": "mono-pwe"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign va-005 fairness items.",
+    "students": "Name the criterion and show the violation."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Is this fair?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Vote and give a reason.",
+    "demo": "majority-borda"
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Four fairness criteria",
+    "instructor": "Define the criteria; note that one example can show a violation but not prove a criterion holds.",
+    "students": "A 23, B 24, C 19."
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Criteria detectives",
+    "instructor": "Groups test the mascot election and va-008 group-work elections.",
+    "students": "In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality violates the irrelevant alternatives criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion.",
+    "demo": "mascot-criteria"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Monotonicity and Arrow's theorem",
+    "instructor": "Monotonicity example round by round; Arrow's theorem.",
+    "students": "C → B.",
+    "demo": "mono-pwe"
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Choose a method for a club",
+    "instructor": "Groups recommend a voting method for a made-up club, naming the criterion they value most and the flaw they accept.",
+    "students": "Write a recommendation."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "No perfect method",
+    "instructor": "Ask each group to state one reason there is no perfect voting system.",
+    "students": "State a reason."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "In the 11-voter example (6 ABC, 2 BCA, 3 CBA), which criterion does the Borda count violate, and why?",
+   "answer": "Majority: A has 6 of 11 first-place votes, but B wins with 24 Borda points (A has 23)."
+  },
+  {
+   "prompt": "What does the monotonicity criterion say?",
+   "answer": "If a winner gains support in a re-vote, and nothing else changes, that candidate should still win."
+  },
+  {
+   "prompt": "What does Arrow's theorem tell us?",
+   "answer": "No ranked voting method with three or more candidates satisfies every fairness criterion; there is no perfect voting system."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Schedule: 5 voters A > B > C and 4 voters B > C > A. Does A have a majority? Who wins the Borda count?",
+   "answer": "Yes, A has 5 of 9. The Borda count elects B (22 points; A 19, C 13)."
+  },
+  {
+   "prompt": "Which fairness criterion does this show the Borda count can violate?",
+   "answer": "The majority criterion."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "State each method in one sentence: plurality, Borda count, plurality with elimination, pairwise comparison."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the majority example and its Borda points (A 23, B 24). Students then do the exit-style schedule (A 19, B 22)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student \"proves\" that plurality with elimination satisfies monotonicity with one election. Students explain why one example cannot prove it and show the counterexample."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "va-005",
+   "note": "Voting Methods Practice Problems (with fairness questions)"
+  },
+  {
+   "resource": "va-008",
+   "note": "Flaws of Voting Methods Groupwork"
+  }
+ ],
+ "accessibility": [
+  "Preference schedules are tables with headers; ballots can be entered by typing, not only by dragging.",
+  "Candidates are named by letter and word, never only by color.",
+  "Results are announced as text: \"Plurality: B. Borda count: D.\"",
+  "The fairness-criteria table states each result in words (\"violated here, because …\")."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-V5": "Understand the limitations of voting methods.",
+  "VA-V6": "Justify criteria that constitutes a fair election, including but not limited to:",
+  "VA-V6a": "Majority criterion.",
+  "VA-V6b": "Head-to-Head criterion.",
+  "VA-V6c": "Monotonicity criterion.",
+  "VA-V6d": "Irrelevant Alternatives criterion.",
+  "VA-V7": "Understand and explain that there is no perfect voting system.",
+  "VA-V2": "Apply voting methods, including but not limited to:",
+  "VA-V3": "Compare and contrast voting methods."
+ },
+ "resources": [
+  "va-008",
+  "va-005",
+  "pt-004"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA03-MA",
+   "quantity": "Majority example: A's first-place votes (of 11)",
+   "value": "6",
+   "computedBy": "tally",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-MBA",
+   "quantity": "Majority example: Borda points for A",
+   "value": "23",
+   "computedBy": "points",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA03-MBB",
+   "quantity": "Majority example: Borda points for B",
+   "value": "24",
+   "computedBy": "points",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA03-MBC",
+   "quantity": "Majority example: Borda points for C",
+   "value": "19",
+   "computedBy": "points",
+   "checkedBy": "head-to-head support + voters",
+   "passed": true
+  },
+  {
+   "id": "VA03-HAB",
+   "quantity": "A vs B head to head",
+   "value": "6–5",
+   "computedBy": "count ballots",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-S1",
+   "quantity": "Criteria found in the majority example",
+   "value": "In this election: Borda count violates the majority criterion; Borda count violates the head-to-head (Condorcet) criterion; Borda count violates the irrelevant alternatives criterion.",
+   "computedBy": "criteria checker (Python)",
+   "checkedBy": "browser check of the Voting Lab summary",
+   "passed": true
+  },
+  {
+   "id": "VA03-S2",
+   "quantity": "Criteria found in the mascot election",
+   "value": "In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality violates the irrelevant alternatives criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion.",
+   "computedBy": "criteria checker (Python)",
+   "checkedBy": "browser check",
+   "passed": true
+  },
+  {
+   "id": "VA03-S3",
+   "quantity": "Criteria found with the re-vote",
+   "value": "In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion; Plurality with elimination violates the monotonicity criterion.",
+   "computedBy": "criteria checker (Python)",
+   "checkedBy": "browser check",
+   "passed": true
+  },
+  {
+   "id": "VA03-W1",
+   "quantity": "Monotonicity example: original PWE winner",
+   "value": "C",
+   "computedBy": "plurality with elimination",
+   "checkedBy": "round-by-round by hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-W2",
+   "quantity": "Monotonicity example: re-vote PWE winner",
+   "value": "B",
+   "computedBy": "plurality with elimination",
+   "checkedBy": "round-by-round by hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-R1",
+   "quantity": "Original round 1 counts",
+   "value": "A 12, B 11, C 12",
+   "computedBy": "tally",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-R2",
+   "quantity": "Re-vote round 1 counts",
+   "value": "A 10, B 11, C 14",
+   "computedBy": "tally",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-R2b",
+   "quantity": "Re-vote round 2 counts",
+   "value": "B 21, C 14",
+   "computedBy": "tally",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA03-IA",
+   "quantity": "Mascot plurality with Heron removed: Fox's first-place votes",
+   "value": "22",
+   "computedBy": "retally",
+   "checkedBy": "Heron's 10 move to Fox",
+   "passed": true
+  },
+  {
+   "id": "VA03-eW",
+   "quantity": "Exit: Borda winner for 5 ABC, 4 BCA",
+   "value": "B",
+   "computedBy": "Borda points",
+   "checkedBy": "hand: A 19, B 22, C 13",
+   "passed": true
+  },
+  {
+   "id": "VA03-ePA",
+   "quantity": "Exit: Borda points A",
+   "value": "19",
+   "computedBy": "points",
+   "checkedBy": "pairs + voters",
+   "passed": true
+  },
+  {
+   "id": "VA03-ePB",
+   "quantity": "Exit: Borda points B",
+   "value": "22",
+   "computedBy": "points",
+   "checkedBy": "pairs + voters",
+   "passed": true
+  },
+  {
+   "id": "VA03-ePC",
+   "quantity": "Exit: Borda points C",
+   "value": "13",
+   "computedBy": "points",
+   "checkedBy": "pairs + voters",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 18
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "id": "PR-06",
+ "title": "Counting in probability; expected value",
+ "unit": "PR",
+ "status": "Expected value Encouraged",
+ "outcomes": [
+  "PR-P7",
+  "PR-P8",
+  "PR-P8a"
+ ],
+ "reviewOutcomes": [
+  "PR-C2",
+  "PR-P3"
+ ],
+ "bigIdea": "When outcomes are groups chosen without regard to order, count them with combinations: P(E) = (number of groups in E)/(number of possible groups). Expected value (Encouraged) is the long-run average result: multiply each net value by its probability and add. A negative expected value means a player loses on average.",
+ "whyItMatters": "Committee selections, card hands, and random drawings are counting problems in disguise. Expected value explains why raffles raise money and why games of chance favor the organizer, without promoting gambling (course decision PD-07: neutral games only).",
+ "prerequisites": [
+  "Combinations C(n, r) (PR-02)",
+  "Probability as favorable/total (PR-03)",
+  "Multiplying fractions and working with negative numbers"
+ ],
+ "prereqLessons": [
+  "PR-02",
+  "PR-03"
+ ],
+ "materials": [
+  {
+   "resource": "pr-022",
+   "use": "Probability practice: combinations in probability"
+  },
+  {
+   "resource": "pr-013",
+   "use": "NOT, OR, AND, and conditional probabilities with counting"
+  },
+  {
+   "resource": "pr-006",
+   "use": "Probability with permutations and combinations notes"
+  },
+  {
+   "resource": "pr-007",
+   "use": "Expected value notes (Encouraged)"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: probability with counting"
+  }
+ ],
+ "technology": "Probability Workbench presets \"committee-exactly-3\", \"committee-all-seniors\" (Choosing a group), \"raffle-ev\", and \"dice-game-ev\" (Expected value).",
+ "terms": [
+  "probability with combinations",
+  "favorable groups",
+  "expected value",
+  "net value",
+  "long-run average"
+ ],
+ "misconceptions": [
+  {
+   "error": "Using permutations for a committee.",
+   "why": "Counting habits from PR-02.",
+   "response": "Committee members have no roles, so use C(n, r) for both the favorable groups and all groups."
+  },
+  {
+   "error": "Multiplying only C(8, 3) for \"exactly 3 seniors\".",
+   "why": "Forgetting the other members.",
+   "response": "The other 2 must be juniors: C(8, 3) × C(6, 2) = 56 × 15 favorable committees out of 2,002."
+  },
+  {
+   "error": "Using the prize instead of the net value in expected value.",
+   "why": "The ticket price is easy to forget.",
+   "response": "With gross prizes the raffle looks like +$0.80; with net values (prize − $2) the expected value is −$1.20 per ticket."
+  },
+  {
+   "error": "\"Expected value is what will happen on one play.\"",
+   "why": "The word \"expected\".",
+   "response": "No single raffle ticket loses exactly −$1.20; it is the average over many tickets."
+  }
+ ],
+ "facilitation": [
+  "How many groups are possible in total? How many are in the event?",
+  "Why does \"exactly 3 seniors\" need two combinations multiplied?",
+  "What is the net value of winning, after paying to play?",
+  "Why would an organizer want a negative expected value for players?",
+  "Is a game with expected value 0 \"fair\"? What does that mean?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench",
+  "presets": [
+   {
+    "id": "committee-exactly-3",
+    "title": "A 5-person committee from 8 seniors and 6 juniors: exactly 3 seniors",
+    "inputs": {
+     "total": 14,
+     "group": 8,
+     "picks": 5,
+     "exact": 3
+    },
+    "explore": "Show the counting table; change \"exactly\" from 0 to 5.",
+    "explain": "Favorable = C(8, 3) × C(6, 2); total = C(14, 5).",
+    "interpret": "\"What is P(exactly 3 seniors)?\" (60/143 = 41.96%)",
+    "evaluate": "Predict which \"exactly\" value is most likely before checking."
+   },
+   {
+    "id": "committee-all-seniors",
+    "title": "The same committee: all 5 are seniors",
+    "inputs": {
+     "total": 14,
+     "group": 8,
+     "picks": 5
+    },
+    "explore": "Compare the multiplication rule and the combination ratio.",
+    "explain": "C(8, 5)/C(14, 5) = 8/14 × 7/13 × 6/12 × 5/11 × 4/10.",
+    "interpret": "\"Is an all-senior committee likely by chance?\" (No: 4/143 = 2.80%.)",
+    "evaluate": "Predict P(all 5 are juniors)."
+   },
+   {
+    "id": "raffle-ev",
+    "title": "Club raffle: 500 tickets at $2; one $300 prize and two $50 prizes",
+    "inputs": {
+     "outcomes": [
+      [
+       298,
+       "1/500"
+      ],
+      [
+       48,
+       "2/500"
+      ],
+      [
+       -2,
+       "497/500"
+      ]
+     ]
+    },
+    "explore": "Enter the outcomes as net values.",
+    "explain": "EV = Σ value × probability.",
+    "interpret": "\"What does EV = −$1.20 mean?\" (On average a ticket loses $1.20; the club raises $600 from 500 tickets.)",
+    "evaluate": "Predict the EV if the top prize were $500."
+   },
+   {
+    "id": "dice-game-ev",
+    "title": "A neutral dice game: pay $2, win $10 on a 6",
+    "inputs": {
+     "outcomes": [
+      [
+       8,
+       "1/6"
+      ],
+      [
+       -2,
+       "5/6"
+      ]
+     ]
+    },
+    "explore": "Change the prize to make the game fair (EV = 0).",
+    "explain": "Net win $8 with probability 1/6; net loss $2 with probability 5/6.",
+    "interpret": "\"What happens over 300 plays?\" (About −$100.00 in total.)",
+    "evaluate": "Find the prize that makes the expected value 0."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: combinations",
+    "instructor": "Ask for C(14, 5) and C(8, 5) with a calculator.",
+    "students": "2,002 and 56.",
+    "slide": "C(14, 5) = ? C(8, 5) = ?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Probability with combinations",
+    "instructor": "A 5-person committee is chosen at random from 8 seniors and 6 juniors. Model P(all seniors) as favorable groups ÷ all groups.",
+    "students": "56/2,002 = 4/143 = 2.80%.",
+    "demo": "committee-all-seniors"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Exactly 3 seniors; card hands",
+    "instructor": "Pairs find P(exactly 3 seniors) and P(a 5-card hand is all hearts), then check with the preset.",
+    "students": "60/143 = 41.96%; all hearts 33/66640 = 0.05%.",
+    "demo": "committee-exactly-3"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Expected value (Encouraged)",
+    "instructor": "Introduce expected value with the club raffle, using net values; interpret the negative result.",
+    "students": "EV = −$1.20 per ticket; the club raises $600.",
+    "demo": "raffle-ev"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign pr-022 and pr-013 counting-probability items; one expected-value item.",
+    "students": "Dice game EV −$0.33."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: combinations",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "2,002; 56."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Probability with combinations",
+    "instructor": "Model P(all seniors).",
+    "students": "4/143.",
+    "demo": "committee-all-seniors"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Exactly 3 seniors; card hands; a drawing",
+    "instructor": "Pairs do exactly-3, all-hearts, and a 3-of-20 number drawing.",
+    "students": "60/143; 33/66640; 1/1140.",
+    "demo": "committee-exactly-3"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Expected value (Encouraged)",
+    "instructor": "Raffle and dice game; find the prize that makes the dice game fair.",
+    "students": "−$1.20; −$0.33; over 300 plays about −$100.00.",
+    "demo": "dice-game-ev"
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Design a fundraiser",
+    "instructor": "Groups design a raffle for a club that raises at least $300 and compute the expected value per ticket; then pr-022 items.",
+    "students": "Present the design with its EV."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Who benefits?",
+    "instructor": "Ask why every fundraiser raffle has a negative EV for ticket buyers and whether that is a problem.",
+    "students": "Discuss."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "A 5-person committee is chosen at random from 8 seniors and 6 juniors. Find P(exactly 3 seniors).",
+   "answer": "C(8, 3)·C(6, 2)/C(14, 5) = 56·15/2,002 = 60/143 = 41.96%."
+  },
+  {
+   "prompt": "Find P(a 5-card hand is all hearts).",
+   "answer": "C(13, 5)/C(52, 5) = 33/66640, about 0.05%."
+  },
+  {
+   "prompt": "A raffle sells 500 tickets at $2 with prizes $300, $50, $50. Find the expected value of one ticket.",
+   "answer": "Net values 298, 48, −2: EV = −$1.20."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Two of 10 students are chosen at random for a survey; 4 of the 10 commute. Find P(both chosen commute).",
+   "answer": "C(4, 2)/C(10, 2) = 2/15 = 13.33%."
+  },
+  {
+   "prompt": "(Encouraged) A game costs $1. You win $4 with probability 1/5. Find the expected value of one play.",
+   "answer": "Net +3 with probability 1/5, −1 with probability 4/5: EV = −$0.20."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute C(10, 2), C(4, 2), and 1/5 × 3 − 4/5 × 1."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: P(all seniors) = 4/143. Students then find P(both commute) = 2/15."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student computes the raffle EV with gross prizes ($0.80). Students redo it with net values (−$1.20)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-022",
+   "note": "Probability Practice 3 (combinations in probability)"
+  },
+  {
+   "resource": "pr-013",
+   "note": "NOT, OR, AND, and Conditional Probabilities (with counting)"
+  },
+  {
+   "resource": "pr-007",
+   "note": "Expected Value notes (Encouraged)"
+  }
+ ],
+ "accessibility": [
+  "Probability Workbench tables have row and column headers that screen readers announce.",
+  "Give probabilities as a fraction, a decimal, and a percent, so students can work in the form they read best.",
+  "Physical materials (coins, dice, cards) have a text or table alternative in the tool.",
+  "Expected-value tables list value, probability, and product in separate columns, with a total row."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content. Expected value is Encouraged: include it in the support hour only if it was taught in class.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-P7": "Apply counting methods to determine the number of outcomes in an event space or sample space.",
+  "PR-P8": "(Encouraged) Calculate expected value.",
+  "PR-P8a": "Understand expected value and its meaning when applied to a game (gambling).",
+  "PR-C2": "Understand, define, and evaluate a permutation and combination.",
+  "PR-P3": "Understand and apply the general probability formula."
+ },
+ "resources": [
+  "pr-022",
+  "pr-013",
+  "pr-006",
+  "pr-007",
+  "pt-003"
+ ],
+ "mathChecks": [
+  {
+   "id": "PR06-T",
+   "quantity": "Committees of 5 from 14 students",
+   "value": "2,002",
+   "computedBy": "C(14, 5)",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-A5",
+   "quantity": "P(all 5 are seniors), 8 seniors and 6 juniors",
+   "value": "4/143",
+   "computedBy": "C(8, 5)/C(14, 5)",
+   "checkedBy": "enumerate committees",
+   "passed": true
+  },
+  {
+   "id": "PR06-A5p",
+   "quantity": "as a percent",
+   "value": "2.80%",
+   "computedBy": "combinations",
+   "checkedBy": "multiplication rule without replacement",
+   "passed": true
+  },
+  {
+   "id": "PR06-E3",
+   "quantity": "P(exactly 3 seniors)",
+   "value": "60/143",
+   "computedBy": "C(8, 3)·C(6, 2)/C(14, 5)",
+   "checkedBy": "enumerate committees",
+   "passed": true
+  },
+  {
+   "id": "PR06-E3p",
+   "quantity": "as a percent",
+   "value": "41.96%",
+   "computedBy": "combinations",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-C83",
+   "quantity": "C(8, 3)",
+   "value": "56",
+   "computedBy": "formula",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-C62",
+   "quantity": "C(6, 2)",
+   "value": "15",
+   "computedBy": "formula",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-C85",
+   "quantity": "C(8, 5)",
+   "value": "56",
+   "computedBy": "formula",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-HH",
+   "quantity": "P(5-card hand is all hearts)",
+   "value": "33/66640",
+   "computedBy": "C(13, 5)/C(52, 5)",
+   "checkedBy": "multiplication rule",
+   "passed": true
+  },
+  {
+   "id": "PR06-HHp",
+   "quantity": "as a percent",
+   "value": "0.05%",
+   "computedBy": "decimal",
+   "checkedBy": "multiplication rule",
+   "passed": true
+  },
+  {
+   "id": "PR06-LT",
+   "quantity": "Pick 3 of 20 numbers: P(match all 3)",
+   "value": "1/1140",
+   "computedBy": "1/C(20, 3)",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-EVr",
+   "quantity": "Raffle expected value per ticket",
+   "value": "−$1.20",
+   "computedBy": "Σ value × probability",
+   "checkedBy": "exact long run of 500 tickets",
+   "passed": true
+  },
+  {
+   "id": "PR06-TOT",
+   "quantity": "Raffle: total collected minus prizes",
+   "value": "$600",
+   "computedBy": "1,000 − 400",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR06-EVd",
+   "quantity": "Dice game expected value per play",
+   "value": "−$0.33",
+   "computedBy": "Σ value × probability",
+   "checkedBy": "exact long run of 6 plays",
+   "passed": true
+  },
+  {
+   "id": "PR06-EV100",
+   "quantity": "Dice game: expected result of 300 plays",
+   "value": "−$100.00",
+   "computedBy": "300 × EV",
+   "checkedBy": "long run",
+   "passed": true
+  },
+  {
+   "id": "PR06-W1",
+   "quantity": "Error: prize used instead of net value (raffle)",
+   "value": "$0.80",
+   "computedBy": "gross prizes",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR06-eP",
+   "quantity": "Exit: both chosen commute (4 of 10, choose 2)",
+   "value": "2/15",
+   "computedBy": "C(4, 2)/C(10, 2)",
+   "checkedBy": "enumerate",
+   "passed": true
+  },
+  {
+   "id": "PR06-ePp",
+   "quantity": "as a percent",
+   "value": "13.33%",
+   "computedBy": "combinations",
+   "checkedBy": "multiplication rule",
+   "passed": true
+  },
+  {
+   "id": "PR06-eEV",
+   "quantity": "Exit: game EV",
+   "value": "−$0.20",
+   "computedBy": "Σ value × probability",
+   "checkedBy": "long run of 5 plays",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 19
+ }
+}

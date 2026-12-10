@@ -1,0 +1,540 @@
+{
+ "id": "ST-06",
+ "proto": 4,
+ "representative": "Normal-distribution problem solving",
+ "title": "z-scores, percentiles, and predictions",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-N2",
+  "ST-I4",
+  "ST-I5"
+ ],
+ "reviewOutcomes": [
+  "ST-N1"
+ ],
+ "bigIdea": "A z-score says how many standard deviations a value is from the mean. With a normal model, the standard normal table turns a z-score into a percentile, which answers \"what percent are below, above, or between?\" and supports predictions about future data.",
+ "whyItMatters": "Percentiles appear in growth charts, test scores, product warranties, and quality control. Students learn to compare values from different distributions and to make (and qualify) predictions from a model (OBJ-2, OBJ-3).",
+ "prerequisites": [
+  "Mean and standard deviation, and what they describe (ST-02, ST-04)",
+  "The Empirical Rule 68–95–99.7 (ST-05)",
+  "Reading a standard normal table: z to two decimals gives the area to the left",
+  "Subtracting decimals and converting a decimal area to a percent"
+ ],
+ "prereqLessons": [
+  "ST-04",
+  "ST-05"
+ ],
+ "materials": [
+  {
+   "resource": "st-020",
+   "use": "Working with the Normal Distribution (practice)"
+  },
+  {
+   "resource": "st-018",
+   "use": "Normal Distribution Practice (Empirical Rule review)"
+  },
+  {
+   "resource": "st-041",
+   "use": "Exam Review: Statistics (later review)"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: z-scores and the standard normal table"
+  }
+ ],
+ "technology": "Statistics Explorer normal-distribution presets \"battery-life\", \"compare-models\", and \"predict-shipment\", with table mode on (z rounded to two decimals, as in the course table). The app's area calculator replaces the scanned tables (AD-10).",
+ "terms": [
+  "z-score",
+  "standard normal distribution",
+  "area to the left",
+  "percentile",
+  "Empirical Rule",
+  "prediction"
+ ],
+ "misconceptions": [
+  {
+   "error": "Subtracting z-scores to find the percent between two values.",
+   "why": "\"Between\" feels like subtraction of the inputs.",
+   "response": "Subtracting gives z = 2.00 and an area of 0.9772, which is not the answer. Convert each z-score to an area first, then subtract: 0.9332 − 0.3085 = 62.47%. (The course notes give the same warning.)"
+  },
+  {
+   "error": "Reporting the table area as the percent \"more than\".",
+   "why": "The table gives the area to the left only.",
+   "response": "\"More than 46 hours\" is the area to the right: 1 − 0.9332 = 6.68%. Sketch and shade first."
+  },
+  {
+   "error": "Thinking a negative z-score means a negative value.",
+   "why": "The minus sign is read as a value, not a direction.",
+   "response": "z = −0.50 means half a standard deviation below the mean: 30 hours, a perfectly ordinary battery life."
+  },
+  {
+   "error": "Confusing a percentile with a percent score.",
+   "why": "Both use \"percent\".",
+   "response": "The 93rd percentile means lasting longer than about 93% of phones, not \"93% of a full charge\"."
+  },
+  {
+   "error": "Treating the Empirical Rule as exact.",
+   "why": "68–95–99.7 is easy to remember.",
+   "response": "The Empirical Rule says about 2.5% last more than 50 hours; the table gives 2.28%. (The exact area within 2 SD is 95.45%, not 95%.) Use the rule for quick estimates and the table for precise answers."
+  }
+ ],
+ "facilitation": [
+  "Before computing, will the answer be more or less than 50%? How do you know?",
+  "What does a z-score of 1.5 mean in hours?",
+  "Sketch the curve and shade the region. Is it left, right, or between?",
+  "Which battery is more unusual: 46 hours for model A or 33 hours for model B? Why can't we compare the hours directly?",
+  "How confident are you in the prediction for the next shipment? What would make it wrong?",
+  "Why does the Empirical Rule answer differ slightly from the table?"
+ ],
+ "demo": {
+  "tool": "Statistics Explorer (normal distribution)",
+  "presets": [
+   {
+    "id": "battery-life",
+    "title": "Model A battery life: mean 34 hours, SD 8 hours (made-up data)",
+    "inputs": {
+     "mu": 34,
+     "sigma": 8,
+     "tableMode": true
+    },
+    "explore": "Drag a value (or type it) and watch z, the shaded area, and the percentile update; switch between left, right, and between.",
+    "explain": "Shows z = (x − μ)/σ, the rounded z, the table area, and the final percent.",
+    "interpret": "\"46 hours is at about the 93rd percentile: it lasts longer than about 93.32% of phones.\"",
+    "evaluate": "Predict whether the percent between 30 and 46 hours is more or less than 68% before revealing."
+   },
+   {
+    "id": "compare-models",
+    "title": "Which battery is more unusual?",
+    "inputs": {
+     "A": {
+      "mu": 34,
+      "sigma": 8,
+      "x": 46
+     },
+     "B": {
+      "mu": 25,
+      "sigma": 5,
+      "x": 33
+     }
+    },
+    "explore": "Two curves on standardized axes.",
+    "explain": "Model A: z = 1.50; model B: z = 1.60.",
+    "interpret": "Model B's 33 hours is more unusual (percentile 94.52% vs 93.32%).",
+    "evaluate": "Predict before revealing."
+   },
+   {
+    "id": "predict-shipment",
+    "title": "Predicting a shipment of 1,200 phones",
+    "inputs": {
+     "mu": 34,
+     "sigma": 8,
+     "n": 1200,
+     "threshold": 50
+    },
+    "explore": "Change the shipment size and threshold.",
+    "explain": "Area above 50 hours = 2.28%; 1,200 × 2.28% ≈ 27.4 phones.",
+    "interpret": "About 27 phones, assuming the new phones follow the same model.",
+    "evaluate": "Compare with the Empirical Rule estimate (30 phones)."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Empirical Rule",
+    "instructor": "Battery life for phone model A is approximately normal, mean 34 hours, SD 8 hours (made-up data). Ask for the hours that bound the middle 68% and middle 95%.",
+    "students": "Answer 26 to 42 hours and 18 to 50 hours.",
+    "slide": "Mean 34 hours, SD 8 hours. Middle 68%? Middle 95%?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Beyond the Empirical Rule",
+    "instructor": "Ask: \"What percent last less than 46 hours?\" The Empirical Rule cannot answer exactly because 46 is not a whole number of SDs from the mean. Define z = (x − μ)/σ and compute z for 46.",
+    "students": "Compute z = 1.50 and explain it in words.",
+    "prompts": [
+     "Will the answer be more or less than 50%?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "From z-score to percentile",
+    "instructor": "Model reading the table for z = 1.50. Then open \"battery-life\" in table mode and try the \"more than\" and \"between\" cases together, sketching each.",
+    "students": "Record: area 0.9332, so 93.32% last less than 46 hours; 6.68% last more; between 30 and 46 hours: 62.47%.",
+    "demo": "battery-life"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Three question types and comparing distributions",
+    "instructor": "Post the three cases (left, right, between) with a sketch for each. Warn against subtracting z-scores (shows 0.9772). Then compare model A (46 hours) with model B (mean 25, SD 5, 33 hours).",
+    "students": "Compare z = 1.50 with z = 1.60; conclude that model B's 33 hours is more unusual.",
+    "demo": "compare-models"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn",
+    "instructor": "Assign the two checks for understanding; then st-020 if time allows.",
+    "students": "Less than 22 hours: 6.68%. Between 26 and 40 hours: 61.47%."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: Empirical Rule",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Answer 26 to 42 hours and 18 to 50 hours."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Beyond the Empirical Rule",
+    "instructor": "Pose the 46-hour question, define z, and compute z for 46 and for 30.",
+    "students": "Compute 1.50 and −0.50; describe each in words."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "From z-score to percentile",
+    "instructor": "Model the table; then pairs use \"battery-life\" for left, right, and between, sketching each before revealing.",
+    "students": "Record 93.32% (less than 46), 6.68% (more than 46), 62.47% (between 30 and 46).",
+    "demo": "battery-life"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Comparing and predicting",
+    "instructor": "Show the z-score subtraction error (0.9772). Compare models A and B. Then predict: \"A store receives 1,200 model A phones. About how many will last more than 50 hours?\" Compare the table and Empirical Rule answers and discuss assumptions.",
+    "students": "Model B is more unusual (z = 1.60). Prediction: about 27.4 phones by the table (about 30 by the Empirical Rule).",
+    "demo": "predict-shipment"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Stations",
+    "instructor": "Three stations: (1) left/right/between problems, (2) working backward: the battery life at the 90th percentile, (3) st-020. Circulate with the facilitation prompts.",
+    "students": "Station 2: the table z closest to 0.9000 is 1.28, so the 90th percentile is about 44.24 hours."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "How good is the prediction?",
+    "instructor": "Ask what could make the shipment prediction wrong (a different factory batch, a model that is not normal, very cold weather).",
+    "students": "Name one assumption behind the prediction."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "What percent of model A phones last less than 22 hours?",
+   "answer": "z = −1.50; area 6.68%."
+  },
+  {
+   "prompt": "What percent last between 26 and 40 hours?",
+   "answer": "Areas at z = −1.00 and z = 0.75 give 61.47%."
+  },
+  {
+   "prompt": "Which is more unusual: 46 hours for model A, or 33 hours for model B (mean 25, SD 5)?",
+   "answer": "Model B (z = 1.60 vs 1.50)."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "For model A (mean 34, SD 8), find the z-score of 38 hours.",
+   "answer": "z = 0.50."
+  },
+  {
+   "prompt": "What percent of phones last more than 38 hours?",
+   "answer": "30.85%."
+  },
+  {
+   "prompt": "What percent last between 18 and 38 hours? Show the areas you subtracted.",
+   "answer": "66.87% (0.6915 − 0.0228)."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Mean 70, SD 5: give the z-scores of 80, 65, and 72.5."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three solutions to \"between 30 and 46 hours\", each with one error: subtracting z-scores (0.9772); using the left area for \"more than\"; dividing by the variance (64) instead of the SD. Students fix each; the correct answer is 62.47%."
+   },
+   {
+    "type": "Course worksheet practice",
+    "minutes": 8,
+    "text": "Pairs complete selected st-020 problems, sketching and shading before every table lookup."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-020",
+   "note": "Working with the Normal Distribution"
+  },
+  {
+   "resource": "st-018",
+   "note": "Normal Distribution Practice"
+  }
+ ],
+ "accessibility": [
+  "Shaded regions are described in text (\"area to the left of 46 hours, shaded\") and listed in a table; shading uses a pattern as well as color.",
+  "The app's area calculator replaces the scanned normal tables, which are image-only.",
+  "Students sketching by hand can instead mark left, right, or between in a short text form in Student mode.",
+  "All values are announced with units (hours, percent)."
+ ],
+ "note105T": "Subtracting z-scores and using the left area for \"more than\" questions are the common errors; the T-hour extension targets both.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-N2": "Calculate and interpret a data item's z-score from the standard normal distribution and in the context of the data.",
+  "ST-I4": "Use statistical measures to make predictions about future data.",
+  "ST-I5": "Analyze normally distributed data by interpreting percentiles/probabilities, comparing, and contrasting similar data sets.",
+  "ST-N1": "Apply and interpret the Empirical Rule."
+ },
+ "resources": [
+  "st-020",
+  "st-018",
+  "st-041",
+  "pt-002"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 26
+ },
+ "mathChecks": [
+  {
+   "id": "ST06-Z46",
+   "quantity": "z-score of 46 hours",
+   "value": "1.50",
+   "computedBy": "(46 − 34)/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-A46",
+   "quantity": "Area to the left of z = 1.50",
+   "value": "0.9332",
+   "computedBy": "standard normal CDF (erf), 4 decimals",
+   "checkedBy": "Simpson integration of the normal curve",
+   "passed": true
+  },
+  {
+   "id": "ST06-P46",
+   "quantity": "Percentile of 46 hours",
+   "value": "93.32%",
+   "computedBy": "table area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-U46",
+   "quantity": "Percent lasting more than 46 hours",
+   "value": "6.68%",
+   "computedBy": "1 − area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-Z30",
+   "quantity": "z-score of 30 hours",
+   "value": "−0.50",
+   "computedBy": "(30 − 34)/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-A30",
+   "quantity": "Area to the left of z = −0.50",
+   "value": "0.3085",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-BTW",
+   "quantity": "Percent between 30 and 46 hours",
+   "value": "62.47%",
+   "computedBy": "difference of table areas",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-WRONG",
+   "quantity": "Wrong: subtracting z-scores first (z = 2.00)",
+   "value": "0.9772",
+   "computedBy": "area at z = 1.50 − (−0.50) = 2.00",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-Z50",
+   "quantity": "z-score of 50 hours",
+   "value": "2.00",
+   "computedBy": "(50 − 34)/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-U50",
+   "quantity": "Percent lasting more than 50 hours (table)",
+   "value": "2.28%",
+   "computedBy": "1 − area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-N50",
+   "quantity": "Expected number of 1,200 phones lasting more than 50 hours",
+   "value": "27.4",
+   "computedBy": "1,200 × area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-E50",
+   "quantity": "Same estimate using the Empirical Rule (2.5%)",
+   "value": "30",
+   "computedBy": "1,200 × 0.025",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-ZB",
+   "quantity": "Model B: z-score of 33 hours (mean 25, SD 5)",
+   "value": "1.60",
+   "computedBy": "(33 − 25)/5",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-AB",
+   "quantity": "Model B: percentile of 33 hours",
+   "value": "94.52%",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-Z90",
+   "quantity": "Table z closest to 0.9000",
+   "value": "1.28",
+   "computedBy": "scan table for area nearest 0.9000",
+   "checkedBy": "table: 1.28 → 0.8997, 1.29 → 0.9015",
+   "passed": true
+  },
+  {
+   "id": "ST06-X90",
+   "quantity": "90th percentile battery life",
+   "value": "44.24",
+   "computedBy": "x = μ + zσ",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-ER1",
+   "quantity": "Within 1 SD: 26 to 42 hours",
+   "value": "26",
+   "computedBy": "μ − σ",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-ER2",
+   "quantity": "Exact area within 2 SD",
+   "value": "95.45%",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-C1Z",
+   "quantity": "Check: z-score of 22 hours",
+   "value": "−1.50",
+   "computedBy": "(22 − 34)/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-C1A",
+   "quantity": "Check: percent lasting less than 22 hours",
+   "value": "6.68%",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-C2",
+   "quantity": "Check: percent between 26 and 40 hours",
+   "value": "61.47%",
+   "computedBy": "areas at z = 0.75 and −1.00",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-XZ",
+   "quantity": "Exit: z-score of 38 hours",
+   "value": "0.50",
+   "computedBy": "(38 − 34)/8",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST06-XA",
+   "quantity": "Exit: percent lasting more than 38 hours",
+   "value": "30.85%",
+   "computedBy": "1 − area",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-A38",
+   "quantity": "Exit: area left of z = 0.50",
+   "value": "0.6915",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-A18",
+   "quantity": "Exit: area left of z = −2.00",
+   "value": "0.0228",
+   "computedBy": "CDF",
+   "checkedBy": "Simpson",
+   "passed": true
+  },
+  {
+   "id": "ST06-XB",
+   "quantity": "Exit: percent between 18 and 38 hours",
+   "value": "66.87%",
+   "computedBy": "areas at z = 0.50 and −2.00",
+   "checkedBy": "Simpson",
+   "passed": true
+  }
+ ]
+}

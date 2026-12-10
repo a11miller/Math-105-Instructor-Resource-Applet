@@ -1,0 +1,502 @@
+{
+ "id": "ST-02",
+ "title": "Measures of center and range",
+ "unit": "ST",
+ "status": "Required",
+ "outcomes": [
+  "ST-M1",
+  "ST-M1a",
+  "ST-M1b",
+  "ST-M2",
+  "ST-M3"
+ ],
+ "reviewOutcomes": [
+  "ST-D2"
+ ],
+ "bigIdea": "The mean, median, and mode each describe a \"typical\" value in a different way; the range and midrange use only the two extremes. An unusual value pulls the mean and the midrange but barely moves the median, so the best measure depends on the data and the question.",
+ "whyItMatters": "News reports, salaries, rents, and grades are summarized with an \"average\". Knowing which average was used, and computing measures from a list or a frequency table, lets students judge whether a summary is fair.",
+ "prerequisites": [
+  "Ordering numbers",
+  "Adding a list and dividing",
+  "Reading a frequency table (ST-01)"
+ ],
+ "prereqLessons": [
+  "ST-01"
+ ],
+ "materials": [
+  {
+   "resource": "st-005",
+   "use": "Measures of central tendency worksheet"
+  },
+  {
+   "resource": "st-003",
+   "use": "Data representations and central tendency"
+  },
+  {
+   "resource": "pt-002",
+   "use": "Accessible course notes: measures of center"
+  }
+ ],
+ "technology": "Statistics Explorer presets \"game-points\" and \"siblings-table\" (Describe a data set).",
+ "terms": [
+  "mean",
+  "median",
+  "mode",
+  "range",
+  "midrange",
+  "measure of center",
+  "unusual value"
+ ],
+ "table": {
+  "caption": "Made-up data for class use: number of siblings for 20 students",
+  "header": [
+   "Siblings",
+   "Number of students"
+  ],
+  "rows": [
+   [
+    "0",
+    "4"
+   ],
+   [
+    "1",
+    "7"
+   ],
+   [
+    "2",
+    "5"
+   ],
+   [
+    "3",
+    "3"
+   ],
+   [
+    "4",
+    "1"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Finding the median without ordering the data.",
+   "why": "The \"middle\" of the list as written.",
+   "response": "Always sort first; say \"order, then count in from both ends\"."
+  },
+  {
+   "error": "Averaging the frequencies in a frequency table.",
+   "why": "The table has two columns of numbers.",
+   "response": "For the siblings table, multiply each value by its frequency: Σ = 30, so the mean is 30/20 = 1.50, not (4 + 7 + 5 + 3 + 1)/5."
+  },
+  {
+   "error": "Confusing midrange with median.",
+   "why": "Both sound like \"middle\".",
+   "response": "Game points: midrange (62 + 99)/2 = 80.5; median 74. The midrange uses only the extremes."
+  },
+  {
+   "error": "\"The mean is always the best average.\"",
+   "why": "It is the one taught first.",
+   "response": "One 99-point game lifts the mean to 76.33; with 79 instead, the mean is 74.11 and the median stays 74."
+  }
+ ],
+ "facilitation": [
+  "Which measure would a player quote to look good? Which would a coach quote?",
+  "What happens to each measure if the largest value doubles?",
+  "When could the mode be the most useful measure?",
+  "How do you find the median from a frequency table without listing every value?",
+  "In one sentence, what does the mean tell you about this team?"
+ ],
+ "demo": {
+  "tool": "Statistics Explorer",
+  "presets": [
+   {
+    "id": "game-points",
+    "title": "Points scored in 9 games (made-up data)",
+    "inputs": {
+     "data": [
+      62,
+      68,
+      71,
+      71,
+      74,
+      77,
+      80,
+      85,
+      99
+     ]
+    },
+    "explore": "Show the summary table; change 99 to 79 and watch which measures move.",
+    "explain": "Shows the sorted data, the sum ÷ n, the middle value, the tally for the mode, and range and midrange.",
+    "interpret": "\"Which measure best describes a typical game?\" (Median 74: the 99-point game pulls the mean to 76.33.)",
+    "evaluate": "Predict the new mean and median if 99 becomes 79 (74.11 and 74)."
+   },
+   {
+    "id": "siblings-table",
+    "title": "Siblings for 20 students, from a frequency table (made-up data)",
+    "inputs": {
+     "table": [
+      [
+       0,
+       4
+      ],
+      [
+       1,
+       7
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       3
+      ],
+      [
+       4,
+       1
+      ]
+     ]
+    },
+    "explore": "Enter the table as a list (four 0s, seven 1s, …) and compare with the frequency-table method.",
+    "explain": "Mean = Σ(value × frequency)/n; the median is the average of the 10th and 11th values.",
+    "interpret": "\"Describe the typical number of siblings.\" (Median and mode 1; mean 1.50.)",
+    "evaluate": "Predict how one student with 9 siblings would change each measure."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "What is \"average\"?",
+    "instructor": "Ask: \"The average student here has 1.5 siblings. What could that mean?\" Collect ideas.",
+    "students": "Discuss how an average can be a non-whole number.",
+    "slide": "\"The average student has 1.5 siblings.\" What does that mean?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Three centers",
+    "instructor": "Define mean, median, and mode with the 9 game scores; compute each together.",
+    "students": "Mean 76.33 (sum 687); median 74; mode 71.",
+    "demo": "game-points"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Range, midrange, and an unusual value",
+    "instructor": "Pairs compute range and midrange, then change 99 to 79 and recompute everything. Check with the preset.",
+    "students": "Range 37, midrange 80.5; with 79: mean 74.11, median 74."
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Measures from a frequency table",
+    "instructor": "Model the siblings table: mean as Σ(value × frequency)/n; median by counting to the 10th and 11th values; mode from the largest frequency.",
+    "students": "Mean 1.50; median 1; mode 1; range 4; midrange 2.",
+    "demo": "siblings-table"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Which measure?",
+    "instructor": "Assign st-005 items and one \"which measure would you report, and why?\" prompt.",
+    "students": "Compute and justify."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "What is \"average\"?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Discuss."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Three centers",
+    "instructor": "Compute the three centers for the game scores together.",
+    "students": "76.33, 74, 71.",
+    "demo": "game-points"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Range, midrange, and an unusual value",
+    "instructor": "Pairs compute range and midrange and test the effect of changing 99.",
+    "students": "37, 80.5; 74.11, 74."
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Measures from a frequency table",
+    "instructor": "Model the siblings table.",
+    "students": "1.50, 1, 4, 2.",
+    "demo": "siblings-table"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Report writer",
+    "instructor": "Groups get a made-up data set (rents, commute times, or quiz scores), compute all five measures, and write a two-sentence report choosing one center and explaining why. Then st-005 items.",
+    "students": "Write the report with numbers."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Spin it",
+    "instructor": "Ask which measure each side of an argument would choose.",
+    "students": "Name the measure and the reason."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the mean, median, and mode of 62, 68, 71, 71, 74, 77, 80, 85, 99.",
+   "answer": "Mean 76.33; median 74; mode 71."
+  },
+  {
+   "prompt": "Find the range and midrange of the same data.",
+   "answer": "Range 37; midrange 80.5."
+  },
+  {
+   "prompt": "Use the siblings frequency table to find the mean.",
+   "answer": "Σ(value × frequency) = 30; mean = 30/20 = 1.50."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Commute times in minutes: 12, 15, 15, 18, 20, 22, 45. Find the mean, median, mode, range, and midrange.",
+   "answer": "Mean 147/7 = 21; median 18; mode 15; range 33; midrange 28.5."
+  },
+  {
+   "prompt": "Which measure of center best describes a typical commute here? Why?",
+   "answer": "The median (18): the 45-minute commute pulls the mean and especially the midrange upward."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Order the list 74, 62, 99, 71, 85 and name its middle value."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the game scores (mean 76.33, median 74). Students then do the commute times (mean 21, median 18)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Two errors: a median from an unsorted list, and the siblings mean computed as the average of the frequencies. Students fix both (siblings mean 1.50)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "st-005",
+   "note": "Measures of Central Tendency"
+  },
+  {
+   "resource": "st-003",
+   "note": "Data Representations and Central Tendency"
+  }
+ ],
+ "accessibility": [
+  "Every Statistics Explorer chart has a table view and a text summary; histograms and box plots have SVG titles and descriptions.",
+  "Data sets are short enough to read aloud; provide them as a typed list as well as a display.",
+  "Groups in comparison charts are labeled by name, not only by color.",
+  "Measures are listed in a two-column table (measure, value), so students using screen readers get every value in order."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "ST-M1": "Calculate the following statistical measures given a data set:",
+  "ST-M1a": "Mean, median, and mode.",
+  "ST-M1b": "Range and mid-range.",
+  "ST-M2": "Calculate appropriate statistical measures given graphical displays of data sets.",
+  "ST-M3": "Describe what each statistical measure represents in context of its data set.",
+  "ST-D2": "Display and organize data using frequency distributions, histograms, and box and whisker plots."
+ },
+ "resources": [
+  "st-005",
+  "st-003",
+  "pt-002"
+ ],
+ "mathChecks": [
+  {
+   "id": "ST02-gM",
+   "quantity": "Game points: mean",
+   "value": "76.33",
+   "computedBy": "sum/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST02-gMd",
+   "quantity": "Game points: median",
+   "value": "74",
+   "computedBy": "middle value",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-gMo",
+   "quantity": "Game points: mode",
+   "value": "71",
+   "computedBy": "tally",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-gR",
+   "quantity": "Game points: range",
+   "value": "37",
+   "computedBy": "max − min",
+   "checkedBy": "sorted ends",
+   "passed": true
+  },
+  {
+   "id": "ST02-gMR",
+   "quantity": "Game points: midrange",
+   "value": "80.5",
+   "computedBy": "(max + min)/2",
+   "checkedBy": "sorted ends",
+   "passed": true
+  },
+  {
+   "id": "ST02-gM2",
+   "quantity": "Mean if 99 were 79",
+   "value": "74.11",
+   "computedBy": "sum/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST02-gMd2",
+   "quantity": "Median if 99 were 79",
+   "value": "74",
+   "computedBy": "middle value",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-gS",
+   "quantity": "Game points: sum",
+   "value": "687",
+   "computedBy": "sum",
+   "checkedBy": "sum sorted",
+   "passed": true
+  },
+  {
+   "id": "ST02-sM",
+   "quantity": "Siblings table: mean",
+   "value": "1.50",
+   "computedBy": "Σ value × frequency / n",
+   "checkedBy": "expanded list",
+   "passed": true
+  },
+  {
+   "id": "ST02-sSum",
+   "quantity": "Siblings table: Σ value × frequency",
+   "value": "30",
+   "computedBy": "products",
+   "checkedBy": "expanded list",
+   "passed": true
+  },
+  {
+   "id": "ST02-sMd",
+   "quantity": "Siblings table: median",
+   "value": "1",
+   "computedBy": "10th and 11th values",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-sR",
+   "quantity": "Siblings: range",
+   "value": "4",
+   "computedBy": "max − min",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST02-sMR",
+   "quantity": "Siblings: midrange",
+   "value": "2",
+   "computedBy": "(max + min)/2",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "ST02-eM",
+   "quantity": "Exit: commute mean",
+   "value": "21",
+   "computedBy": "sum/n",
+   "checkedBy": "exact fraction",
+   "passed": true
+  },
+  {
+   "id": "ST02-eMd",
+   "quantity": "Exit: commute median",
+   "value": "18",
+   "computedBy": "middle",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-eMo",
+   "quantity": "Exit: commute mode",
+   "value": "15",
+   "computedBy": "tally",
+   "checkedBy": "statistics module",
+   "passed": true
+  },
+  {
+   "id": "ST02-eR",
+   "quantity": "Exit: range",
+   "value": "33",
+   "computedBy": "max − min",
+   "checkedBy": "sorted",
+   "passed": true
+  },
+  {
+   "id": "ST02-eMR",
+   "quantity": "Exit: midrange",
+   "value": "28.5",
+   "computedBy": "(max + min)/2",
+   "checkedBy": "sorted",
+   "passed": true
+  },
+  {
+   "id": "ST02-eS",
+   "quantity": "Exit: sum of commute times",
+   "value": "147",
+   "computedBy": "sum",
+   "checkedBy": "sum sorted",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 19
+ }
+}

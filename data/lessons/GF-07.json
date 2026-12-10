@@ -1,0 +1,435 @@
+{
+ "id": "GF-07",
+ "title": "Solving the compound interest formula",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-E5c",
+  "GF-E5d",
+  "GF-L4c"
+ ],
+ "reviewOutcomes": [
+  "GF-E4",
+  "GF-E5"
+ ],
+ "bigIdea": "The compound interest formula P_t = P_0(1 + r/n)^(nt) is solved like any exponential model: divide for P_0, take a root for r, and take logarithms for t, remembering that the exponent counts periods (nt), not years. Solving the simple interest formula for the same unknowns shows how differently the two grow.",
+ "whyItMatters": "Planning questions are solving questions: how much to set aside today for a goal, how long a balance takes to grow, or what rate an account actually paid. Comparing with simple interest explains why time matters so much with compounding.",
+ "prerequisites": [
+  "Compound interest formula and r/n, nt (GF-06)",
+  "Solving exponential models with roots and logarithms (GF-05)",
+  "Solving simple interest for P_0, r, t (GF-03)"
+ ],
+ "prereqLessons": [
+  "GF-03",
+  "GF-05",
+  "GF-06"
+ ],
+ "materials": [
+  {
+   "resource": "gf-019",
+   "use": "Compound interest and solving: worked examples and practice"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: solving compound interest"
+  }
+ ],
+ "technology": "Finance Studio presets \"deposit-for-goal\", \"time-to-grow\", \"rate-quarterly\", and \"double-simple\" (Solve for); a scientific calculator.",
+ "terms": [
+  "present value (the deposit needed now)",
+  "solve for P_0, r, t",
+  "logarithm",
+  "root",
+  "doubling time"
+ ],
+ "misconceptions": [
+  {
+   "error": "Forgetting that logarithms give the number of periods, not years.",
+   "why": "The exponent is nt, and students stop after the log step.",
+   "response": "log(1.5)/log(1.003) = 135.36 is months. Divide by 12: t = 11.28 years."
+  },
+  {
+   "error": "Taking log(P_t)/log(P_0).",
+   "why": "Pattern-matching the shape of the formula.",
+   "response": "log(7,500)/log(5,000)/12 = 0.087 years is far too small. Divide first: P_t/P_0 = 1.5."
+  },
+  {
+   "error": "Stopping at the root and reporting the rate per period as the annual rate.",
+   "why": "The root gives 1 + r/n.",
+   "response": "(9,500/8,000)^(1/16) − 1 = 1.08% per quarter; multiply by 4: r = 4.32% per year."
+  },
+  {
+   "error": "Assuming simple and compound interest double in the same time.",
+   "why": "Both start at the same rate.",
+   "response": "At 6%: simple interest doubles in 16.67 years; monthly compounding in 11.58 years."
+  }
+ ],
+ "facilitation": [
+  "Which quantity is unknown, and what is \"wrapped around\" it?",
+  "After the log step, do you have years or periods?",
+  "How can you check a solved P_0, r, or t?",
+  "Why does compound interest need a smaller deposit than simple interest for the same goal?",
+  "Which is harder to solve for, r or t? Why?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "deposit-for-goal",
+    "title": "Deposit now for $10,000 in 6 years at 4.2% compounded monthly",
+    "inputs": {
+     "Pt": 10000,
+     "r": 0.042,
+     "n": 12,
+     "t": 6
+    },
+    "explore": "Solve for P_0, then switch to the Simple interest module and solve the same goal.",
+    "explain": "Shows P_0 = P_t/(1 + r/n)^(nt) with r/n = 0.0035 and nt = 72.",
+    "interpret": "\"How much must be deposited now?\" ($7,775.87) \"With simple interest?\" ($7,987.22)",
+    "evaluate": "Predict whether annual compounding needs more or less ($7,812.57)."
+   },
+   {
+    "id": "time-to-grow",
+    "title": "How long for $5,000 at 3.6% compounded monthly to reach $7,500?",
+    "inputs": {
+     "P0": 5000,
+     "r": 0.036,
+     "n": 12,
+     "Pt": 7500
+    },
+    "explore": "Solve for t with logarithms.",
+    "explain": "Shows (1.003)^(12t) = 1.5 and t = log(1.5)/(12·log 1.003).",
+    "interpret": "\"After how many whole years has the account passed $7,500?\" (12: after 11 years $7,424.94, after 12 years $7,696.70.)",
+    "evaluate": "Predict how long it takes to reach $10,000, then check."
+   },
+   {
+    "id": "rate-quarterly",
+    "title": "What rate turned $8,000 into $9,500 in 4 years (quarterly)?",
+    "inputs": {
+     "P0": 8000,
+     "Pt": 9500,
+     "n": 4,
+     "t": 4
+    },
+    "explore": "Solve for r with a root.",
+    "explain": "Shows (1 + r/4)^16 = 1.1875, the 16th root, and r = 4 × (root − 1).",
+    "interpret": "\"What annual rate did the account pay?\" (4.32%)",
+    "evaluate": "Predict whether monthly compounding would need a higher or lower stated rate."
+   },
+   {
+    "id": "double-simple",
+    "title": "Doubling $1,000 at 6% simple interest",
+    "inputs": {
+     "P0": 1000,
+     "r": 0.06,
+     "Pt": 2000
+    },
+    "explore": "Solve for t with simple interest, then switch to compound.",
+    "explain": "Shows t = (P_t/P_0 − 1)/r.",
+    "interpret": "\"How much sooner does monthly compounding double the money?\" (16.67 vs 11.58 years)",
+    "evaluate": "Predict the doubling times at 12%."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: three tools",
+    "instructor": "Ask: to solve an exponential model, what do you use for P_0? For r? For t?",
+    "students": "Divide; root; logarithm.",
+    "slide": "Unknown P_0? r? t? Which tool undoes each?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "How much should I set aside today?",
+    "instructor": "Pose: $10,000 needed in 6 years; an account pays 4.2% compounded monthly. Solve for P_0 together, then the same goal with simple interest.",
+    "students": "P_0 = $7,775.87; simple interest needs $7,987.22.",
+    "demo": "deposit-for-goal"
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "Solving for t and r",
+    "instructor": "Pairs solve the time problem ($5,000 to $7,500 at 3.6% monthly) and the rate problem ($8,000 to $9,500 in 4 years, quarterly), then check with the presets.",
+    "students": "t = 11.28 years; r = 4.32%.",
+    "demo": "time-to-grow"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Periods vs years; simple vs compound",
+    "instructor": "Highlight the \"periods vs years\" step and the \"multiply by n\" step. Compare doubling times at 6%.",
+    "students": "Doubling: simple 16.67 years; compound monthly 11.58 years.",
+    "demo": "double-simple"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Mixed solving",
+    "instructor": "Assign gf-019 solving items.",
+    "students": "Solve and check each by substituting."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: three tools",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Divide; root; logarithm."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "How much should I set aside today?",
+    "instructor": "Solve for P_0 with compound, then simple interest.",
+    "students": "$7,775.87; $7,987.22.",
+    "demo": "deposit-for-goal"
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Solving for t and r",
+    "instructor": "Pairs solve the time and rate problems and check them.",
+    "students": "t = 11.28; r = 4.32%.",
+    "demo": "rate-quarterly"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Periods vs years; simple vs compound",
+    "instructor": "Address the three common errors; compare doubling times.",
+    "students": "135.36 months = 11.28 years; doubling 16.67 vs 11.58 years.",
+    "demo": "double-simple"
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Goal planning",
+    "instructor": "Groups plan for a stated goal (a $6,000 emergency fund in 3 years at an example rate of 5% compounded quarterly): find the deposit now, then how long a smaller deposit takes.",
+    "students": "Deposit $5,169.05; $2,400 takes 18.44 years. Then gf-019 items."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Which lever matters?",
+    "instructor": "Ask which helps more for a 3-year goal: a higher rate or a larger deposit.",
+    "students": "Justify with numbers."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "How much must be deposited now at 4.2% compounded monthly to have $10,000 in 6 years?",
+   "answer": "P_0 = 10,000/(1.0035)^72 = $7,775.87."
+  },
+  {
+   "prompt": "How long does $5,000 at 3.6% compounded monthly take to reach $7,500?",
+   "answer": "t = log(1.5)/(12·log 1.003) = 11.28 years."
+  },
+  {
+   "prompt": "$8,000 grew to $9,500 in 4 years with quarterly compounding. What was the annual rate?",
+   "answer": "r = 4[(9,500/8,000)^(1/16) − 1] = 4.32%."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "How much must you deposit now at 5% compounded quarterly to have $6,000 in 3 years?",
+   "answer": "P_0 = 6,000/(1.0125)^12 = $5,169.05."
+  },
+  {
+   "prompt": "At the same rate, how long would $2,400 take to grow to $6,000?",
+   "answer": "t = log(2.5)/(4·log 1.0125) = 18.44 years."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "For 3.6% compounded monthly, give r/n. For 4 years quarterly, give nt. Evaluate log(1.5)."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: solve 5,000(1.003)^(12t) = 7,500 one line at a time (t = 11.28). Students then solve the $10,000 goal for P_0 ($7,775.87)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three errors: periods reported as years (135.36); log(P_t)/log(P_0) (0.087); rate per quarter reported as annual (1.08%). Students fix each."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-019",
+   "note": "Compound Interest and Solving"
+  },
+  {
+   "resource": "gf-009",
+   "note": "Simple Interest Practice (solving items, for contrast)"
+  }
+ ],
+ "accessibility": [
+  "Finance Studio results appear as a table and a text summary; charts have a table view.",
+  "Say each formula entry aloud with its parentheses (\"one plus r over n, all to the n t power\").",
+  "Allow a scientific calculator, the Finance Studio, or a spreadsheet; the method matters, not the device.",
+  "Explain steps state the unknown first (\"Solving for t\") so students hear the goal before the algebra."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-E5c": "Solve the compound interest formula for principal, rate, and time.",
+  "GF-E5d": "Understand the impacts of compounding periods, interest rates, and contrasts to simple interest models.",
+  "GF-L4c": "Solve the simple interest formula for principal, rate, and time.",
+  "GF-E4": "Apply algebraic techniques to solving exponential growth models for initial amount, growth rate, and growth period.",
+  "GF-E5": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:"
+ },
+ "resources": [
+  "gf-019",
+  "gf-029",
+  "pt-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF07-P0",
+   "quantity": "Deposit now for $10,000 in 6 years at 4.2% monthly",
+   "value": "$7,775.87",
+   "computedBy": "P_t/(1 + r/n)^(nt)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-P0s",
+   "quantity": "Same goal with simple interest",
+   "value": "$7,987.22",
+   "computedBy": "P_t/(1 + r·t)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-P0a",
+   "quantity": "Same goal compounded annually",
+   "value": "$7,812.57",
+   "computedBy": "P_t/(1.042)^6",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-tG",
+   "quantity": "Years for $5,000 at 3.6% monthly to reach $7,500",
+   "value": "11.28",
+   "computedBy": "log(1.5)/(12·log(1.003))",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-g11",
+   "quantity": "Balance after 11 years",
+   "value": "$7,424.94",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF07-g12",
+   "quantity": "Balance after 12 years",
+   "value": "$7,696.70",
+   "computedBy": "formula",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF07-rQ",
+   "quantity": "Rate: $8,000 to $9,500 in 4 years, quarterly",
+   "value": "4.32%",
+   "computedBy": "4[(9,500/8,000)^(1/16) − 1]",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-dS",
+   "quantity": "Doubling time at 6% simple interest",
+   "value": "16.67",
+   "computedBy": "(2 − 1)/0.06",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-dC",
+   "quantity": "Doubling time at 6% compounded monthly",
+   "value": "11.58",
+   "computedBy": "log 2/(12·log 1.005)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-W1",
+   "quantity": "Error: log(7,500)/log(5,000)/12",
+   "value": "0.087",
+   "computedBy": "base 10",
+   "checkedBy": "natural logs",
+   "passed": true
+  },
+  {
+   "id": "GF07-W2",
+   "quantity": "Error: forgot to divide by 12 (periods, not years)",
+   "value": "135.36",
+   "computedBy": "log(1.5)/log(1.003)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-W3",
+   "quantity": "Error: (9,500/8,000)^(1/16) − 1 not multiplied by 4",
+   "value": "1.08%",
+   "computedBy": "root",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-eP",
+   "quantity": "Exit: deposit for $6,000 in 3 years at 5% quarterly",
+   "value": "$5,169.05",
+   "computedBy": "P_t/(1.0125)^12",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF07-eT",
+   "quantity": "Exit: years for $2,400 to reach $6,000 at 5% quarterly",
+   "value": "18.44",
+   "computedBy": "log(2.5)/(4·log 1.0125)",
+   "checkedBy": "bisection",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 14
+ }
+}

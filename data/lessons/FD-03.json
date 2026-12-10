@@ -1,0 +1,612 @@
+{
+ "id": "FD-03",
+ "title": "Last Diminisher, Moving Knife, and when a method fails",
+ "unit": "FD",
+ "status": "Required",
+ "outcomes": [
+  "FD-C2c",
+  "FD-C2d",
+  "FD-C3",
+  "FD-C4"
+ ],
+ "reviewOutcomes": [
+  "FD-B1",
+  "FD-C2a",
+  "FD-C2b"
+ ],
+ "bigIdea": "Last Diminisher and Moving Knife guarantee every honest player a fair share for any number of players. In Last Diminisher, each player in turn may trim the current piece down to what they consider a fair share; the last to trim takes it. In Moving Knife, a knife moves slowly across the cake and the first player to call \"stop\" takes the piece. Not every reasonable-sounding method works: cutting equal pieces and letting people choose in order can leave someone with less than a fair share.",
+ "whyItMatters": "Real groups often have more than three people. These methods show how a fair procedure can work without anyone agreeing on values, and the failing method shows why the details of a procedure matter (FD-C4).",
+ "prerequisites": [
+  "Fair shares and piece values (FD-01)",
+  "Divider-Chooser and Lone Divider (FD-02)",
+  "Cutting a piece worth a given value"
+ ],
+ "prereqLessons": [
+  "FD-01",
+  "FD-02"
+ ],
+ "materials": [
+  {
+   "resource": "fd-003",
+   "use": "The Last Diminisher method"
+  },
+  {
+   "resource": "fd-008",
+   "use": "Fair division practice"
+  },
+  {
+   "resource": "pt-005",
+   "use": "Accessible course notes: fair division methods"
+  }
+ ],
+ "technology": "Fair Division Lab presets \"ld-four\", \"knife-three\", and \"equal-pieces-fail\".",
+ "terms": [
+  "Last Diminisher",
+  "diminish (trim)",
+  "Moving Knife",
+  "call \"stop\"",
+  "a method that fails"
+ ],
+ "pieceTable": {
+  "caption": "Players' values of each 4-inch section (points)",
+  "header": [
+   "Player",
+   "Chocolate (0–4)",
+   "Vanilla (4–8)",
+   "Strawberry (8–12)"
+  ],
+  "rows": [
+   [
+    "Ana",
+    "6",
+    "3",
+    "3"
+   ],
+   [
+    "Ben",
+    "2",
+    "2",
+    "8"
+   ],
+   [
+    "Cy",
+    "4",
+    "4",
+    "4"
+   ],
+   [
+    "Dee",
+    "9",
+    "0",
+    "3"
+   ],
+   [
+    "Dana",
+    "4",
+    "4",
+    "10"
+   ],
+   [
+    "Eli",
+    "9",
+    "3",
+    "3"
+   ],
+   [
+    "Fay",
+    "3",
+    "9",
+    "6"
+   ],
+   [
+    "Xia",
+    "2",
+    "2",
+    "8"
+   ],
+   [
+    "Yu",
+    "1",
+    "1",
+    "10"
+   ],
+   [
+    "Zed",
+    "3",
+    "3",
+    "6"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Trimming a piece that is already worth less than your fair share.",
+   "why": "Players feel they must act.",
+   "response": "Only trim if the piece is worth MORE than your fair share; otherwise pass."
+  },
+  {
+   "error": "Thinking the last diminisher gets a bigger piece.",
+   "why": "Trimming sounds like winning.",
+   "response": "The last trimmer gets exactly their fair share in their own eyes: Dee's piece is worth 3.00 to Dee, a fair share of 3."
+  },
+  {
+   "error": "In Moving Knife, waiting for a \"better\" piece.",
+   "why": "Strategic thinking.",
+   "response": "An honest player calls stop when the piece is worth a fair share; waiting risks someone else taking it, but the method still guarantees a fair share only to those who follow it."
+  },
+  {
+   "error": "Believing any orderly method is fair.",
+   "why": "Procedures feel fair.",
+   "response": "Equal thirds chosen in order: Xia gets 8, but Yu gets 1 and Zed 3, less than a fair share of 4."
+  }
+ ],
+ "facilitation": [
+  "Why should you trim only if the piece is worth more than your fair share?",
+  "Who ends up with the last piece in Last Diminisher, and why is it fair to them?",
+  "Why does Eli call stop first in the Moving Knife example?",
+  "What goes wrong when pieces are cut equally and chosen in order?",
+  "Explain Last Diminisher in your own words in three sentences."
+ ],
+ "demo": {
+  "tool": "Fair Division Lab",
+  "presets": [
+   {
+    "id": "ld-four",
+    "title": "Last Diminisher with four people (made-up values)",
+    "inputs": {
+     "values": {
+      "Ana": [
+       6,
+       3,
+       3
+      ],
+      "Ben": [
+       2,
+       2,
+       8
+      ],
+      "Cy": [
+       4,
+       4,
+       4
+      ],
+      "Dee": [
+       9,
+       0,
+       3
+      ]
+     }
+    },
+    "explore": "Step through each round: who cuts, who trims, who takes the piece.",
+    "explain": "Each round, players in turn trim the piece to their fair share if it is worth more to them.",
+    "interpret": "\"Does everyone get at least a fair share in their own eyes?\" (Yes: Ana 3.00, Ben 5.17, Cy 6.08, Dee 3.00; fair share 3 each.)",
+    "evaluate": "Predict who takes the first piece before revealing round 1."
+   },
+   {
+    "id": "knife-three",
+    "title": "Moving Knife with three people (the FD-02 players)",
+    "inputs": {
+     "values": {
+      "Dana": [
+       4,
+       4,
+       10
+      ],
+      "Eli": [
+       9,
+       3,
+       3
+      ],
+      "Fay": [
+       3,
+       9,
+       6
+      ]
+     }
+    },
+    "explore": "Read the stop points in the table version of the moving knife.",
+    "explain": "Each player's stop point is where the piece reaches their fair share; the earliest stop wins.",
+    "interpret": "\"Who calls stop first, and where?\" (Eli at 2.22 inches.)",
+    "evaluate": "Predict who gets the last piece."
+   },
+   {
+    "id": "equal-pieces-fail",
+    "title": "A method that fails: equal thirds, chosen in order",
+    "inputs": {
+     "values": {
+      "Xia": [
+       2,
+       2,
+       8
+      ],
+      "Yu": [
+       1,
+       1,
+       10
+      ],
+      "Zed": [
+       3,
+       3,
+       6
+      ]
+     }
+    },
+    "explore": "Show the shares and the \"LESS than a fair share\" warnings.",
+    "explain": "Equal thirds; Xia chooses first, then Yu; Zed gets the last piece.",
+    "interpret": "\"Who does not get a fair share?\" (Yu: 1; Zed: 3; fair share 4.)",
+    "evaluate": "Would a different order fix it? Try it."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "More than three people",
+    "instructor": "Ask: \"Lone Divider works for three people. What about a club of eight?\"",
+    "students": "Suggest ideas.",
+    "slide": "Lone Divider works for 3. How would 8 people share a cake fairly?"
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Last Diminisher",
+    "instructor": "Model round 1 with Ana, Ben, Cy, and Dee (fair share 3 each): Ana cuts, others decide whether to trim.",
+    "students": "Ana cuts at 2.00 in; Dee values that piece at 4.50, more than 3, so Dee trims to 1.33 in and, as the last trimmer, takes it.",
+    "demo": "ld-four"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Finish the division; Moving Knife",
+    "instructor": "Pairs finish Last Diminisher with the preset, then run the Moving Knife example.",
+    "students": "Last Diminisher: Ana 3.00, Ben 5.17, Cy 6.08, Dee 3.00. Moving Knife: Eli stops at 2.22; Dana 11.93, Eli 5.00, Fay 6.00.",
+    "demo": "knife-three"
+   },
+   {
+    "min": 9,
+    "type": "Consolidate",
+    "title": "When a method fails",
+    "instructor": "Show equal thirds chosen in order; ask who is shortchanged and why; students describe each method in their own words (FD-C3).",
+    "students": "Xia 8; Yu 1; Zed 3 (fair share 4).",
+    "demo": "equal-pieces-fail"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign fd-003 and fd-008 items.",
+    "students": "Apply Last Diminisher."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "More than three people",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Suggest ideas."
+   },
+   {
+    "min": 15,
+    "type": "Launch",
+    "title": "Last Diminisher",
+    "instructor": "Model round 1 and act it out with a paper strip.",
+    "students": "2.00; 4.50; 1.33.",
+    "demo": "ld-four"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Finish the division; Moving Knife",
+    "instructor": "Finish with the preset; run the Moving Knife table.",
+    "students": "5.17, 6.08; Eli stops at 2.22.",
+    "demo": "knife-three"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "When a method fails",
+    "instructor": "Equal pieces chosen in order; why it fails.",
+    "students": "1 and 3 < 4.",
+    "demo": "equal-pieces-fail"
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Act it out",
+    "instructor": "Groups of four run Last Diminisher on a paper \"cake\" with their own value cards, then compare with the Lab; fd-008 items.",
+    "students": "Record each round."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "In your own words",
+    "instructor": "Students write a three-sentence description of Moving Knife.",
+    "students": "Share descriptions."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "In Last Diminisher, when should a player trim the piece?",
+   "answer": "Only when the piece is worth more than a fair share to them; they trim it down to exactly a fair share."
+  },
+  {
+   "prompt": "In the Moving Knife example, why does Eli call stop first?",
+   "answer": "Eli values chocolate highly, so a piece reaches his fair share (5) soonest, at 2.22 inches."
+  },
+  {
+   "prompt": "Give an example of a division method that does not always give a fair share.",
+   "answer": "Cut equal pieces and let people choose in order: Yu and Zed get 1 and 3, less than 4."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Four people use Last Diminisher. Gus values the sections 6, 6, 12. Where does Gus cut the first piece if he is the first cutter?",
+   "answer": "His fair share is 6, and chocolate alone is worth 6 to him, so he cuts at 4 inches."
+  },
+  {
+   "prompt": "Hana values the sections 2, 2, 8. Should she trim Gus's piece [0, 4]?",
+   "answer": "No: she values it at 2, less than her fair share of 3, so she passes."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Find each fair share for four people: totals 12, 15, and 24."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: round 1 of Last Diminisher (Ana cuts at 2.00; Dee trims to 1.33). Students then decide whether Hana should trim Gus's piece."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student trims a piece worth less than their fair share \"to be safe\". Students explain what goes wrong for that player."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "fd-003",
+   "note": "The Last Diminisher Method"
+  },
+  {
+   "resource": "fd-008",
+   "note": "Fair Division Practice"
+  }
+ ],
+ "accessibility": [
+  "Fair Division Lab shows every player's values in a table; cake pieces are described by position (0 to 12), not only drawn.",
+  "Players are named and marked by letter, not only by color.",
+  "Every cut and choice can be made with buttons or typed values; nothing requires dragging.",
+  "The Moving Knife is shown as a table of stop points, so no animation is needed; nothing moves on its own."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "FD-C2c": "Last Diminisher.",
+  "FD-C2d": "Moving Knife.",
+  "FD-C3": "Convey fair division methods in their own words.",
+  "FD-C4": "Express or give examples of a method that does not result in a fair share.",
+  "FD-B1": "Describe and identify a fair share.",
+  "FD-C2a": "Divider-Chooser.",
+  "FD-C2b": "Lone Divider."
+ },
+ "resources": [
+  "fd-003",
+  "fd-008",
+  "pt-005"
+ ],
+ "mathChecks": [
+  {
+   "id": "FD03-LAna",
+   "quantity": "Last Diminisher: Ana's value of their piece",
+   "value": "3.00",
+   "computedBy": "exact piece values",
+   "checkedBy": "fine-grid sums",
+   "passed": true
+  },
+  {
+   "id": "FD03-LBen",
+   "quantity": "Last Diminisher: Ben's value of their piece",
+   "value": "5.17",
+   "computedBy": "exact piece values",
+   "checkedBy": "fine-grid sums",
+   "passed": true
+  },
+  {
+   "id": "FD03-LCy",
+   "quantity": "Last Diminisher: Cy's value of their piece",
+   "value": "6.08",
+   "computedBy": "exact piece values",
+   "checkedBy": "fine-grid sums",
+   "passed": true
+  },
+  {
+   "id": "FD03-LDee",
+   "quantity": "Last Diminisher: Dee's value of their piece",
+   "value": "3.00",
+   "computedBy": "exact piece values",
+   "checkedBy": "fine-grid sums",
+   "passed": true
+  },
+  {
+   "id": "FD03-LDf",
+   "quantity": "Last Diminisher: each fair share (12/4)",
+   "value": "3",
+   "computedBy": "total/4",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD03-C1",
+   "quantity": "Round 1: Ana cuts a piece worth 3 to her",
+   "value": "2.00",
+   "computedBy": "exact cut",
+   "checkedBy": "hand: chocolate is worth 1.5 per inch to Ana",
+   "passed": true
+  },
+  {
+   "id": "FD03-DeeV",
+   "quantity": "Round 1: Dee's value of Ana's piece [0, 2]",
+   "value": "4.50",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-C2",
+   "quantity": "Dee trims to a piece worth 3 to Dee",
+   "value": "1.33",
+   "computedBy": "exact cut",
+   "checkedBy": "3 ÷ 2.25 per inch",
+   "passed": true
+  },
+  {
+   "id": "FD03-KDana",
+   "quantity": "Moving Knife: Dana's value of their piece",
+   "value": "11.93",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-KEli",
+   "quantity": "Moving Knife: Eli's value of their piece",
+   "value": "5.00",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-KFay",
+   "quantity": "Moving Knife: Fay's value of their piece",
+   "value": "6.00",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-KfDana",
+   "quantity": "Moving Knife: Dana's fair share",
+   "value": "6",
+   "computedBy": "total/3",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD03-KfEli",
+   "quantity": "Moving Knife: Eli's fair share",
+   "value": "5",
+   "computedBy": "total/3",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD03-KfFay",
+   "quantity": "Moving Knife: Fay's fair share",
+   "value": "6",
+   "computedBy": "total/3",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD03-K1",
+   "quantity": "Knife: first stop (Eli calls stop)",
+   "value": "2.22",
+   "computedBy": "earliest stop among all",
+   "checkedBy": "Eli's own cut",
+   "passed": true
+  },
+  {
+   "id": "FD03-UXia",
+   "quantity": "Failing method: Xia's value",
+   "value": "8",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-UYu",
+   "quantity": "Failing method: Yu's value",
+   "value": "1",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-UZed",
+   "quantity": "Failing method: Zed's value",
+   "value": "3",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-UFf",
+   "quantity": "Failing method: each fair share (12/3)",
+   "value": "4",
+   "computedBy": "total/3",
+   "checkedBy": "exact",
+   "passed": true
+  },
+  {
+   "id": "FD03-eC",
+   "quantity": "Exit: Gus (sections 6, 6, 12) cuts a piece worth 6 (4 people)",
+   "value": "4",
+   "computedBy": "exact cut",
+   "checkedBy": "chocolate is worth 6",
+   "passed": true
+  },
+  {
+   "id": "FD03-eF",
+   "quantity": "Exit: Gus's fair share among 4",
+   "value": "6",
+   "computedBy": "total/4",
+   "checkedBy": "decimal",
+   "passed": true
+  },
+  {
+   "id": "FD03-eH",
+   "quantity": "Exit: Hana (sections 2, 2, 8) values [0, 4]",
+   "value": "2",
+   "computedBy": "exact",
+   "checkedBy": "grid",
+   "passed": true
+  },
+  {
+   "id": "FD03-eHf",
+   "quantity": "Exit: Hana's fair share among 4",
+   "value": "3",
+   "computedBy": "total/4",
+   "checkedBy": "decimal",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 23
+ }
+}

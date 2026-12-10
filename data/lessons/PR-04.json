@@ -1,0 +1,513 @@
+{
+ "id": "PR-04",
+ "title": "NOT and OR; contingency tables; mutually exclusive events",
+ "unit": "PR",
+ "status": "Required",
+ "outcomes": [
+  "PR-P4a",
+  "PR-P4b",
+  "PR-P4e",
+  "PR-P5"
+ ],
+ "reviewOutcomes": [
+  "PR-P3"
+ ],
+ "bigIdea": "The complement rule says P(NOT A) = 1 − P(A). The addition rule says P(A or B) = P(A) + P(B) − P(A and B): add, then remove the overlap counted twice. Events are mutually exclusive when they cannot happen together, so P(A and B) = 0 and the probabilities simply add. A contingency table shows all of this at once.",
+ "whyItMatters": "Survey results are usually reported in two-way tables. Reading NOT and OR probabilities from them, and noticing when two categories overlap, prevents double counting in news reports and in everyday reasoning.",
+ "prerequisites": [
+  "Probability as favorable/total (PR-03)",
+  "Reading a table with row and column totals",
+  "Adding and simplifying fractions"
+ ],
+ "prereqLessons": [
+  "PR-03"
+ ],
+ "materials": [
+  {
+   "resource": "pr-010",
+   "use": "Credit-card survey contingency table example"
+  },
+  {
+   "resource": "pr-016",
+   "use": "OR probabilities with an enrollment table"
+  },
+  {
+   "resource": "pr-014",
+   "use": "NOT, OR, AND, and conditional probabilities practice"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: NOT and OR"
+  }
+ ],
+ "technology": "Probability Workbench presets \"jobs-table\", \"heart-or-face\" (Contingency table), and \"not-sum7\" (Sample spaces with the complement).",
+ "terms": [
+  "complement (NOT)",
+  "union (OR)",
+  "intersection (AND)",
+  "addition rule",
+  "mutually exclusive",
+  "contingency table"
+ ],
+ "table": {
+  "caption": "Made-up survey of 300 students: class level and whether they work a job",
+  "header": [
+   "",
+   "Works a job",
+   "No job",
+   "Total"
+  ],
+  "rows": [
+   [
+    "First-year",
+    "60",
+    "90",
+    "150"
+   ],
+   [
+    "Upper-level",
+    "105",
+    "45",
+    "150"
+   ],
+   [
+    "Total",
+    "165",
+    "135",
+    "300"
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Adding P(A) and P(B) when the events overlap.",
+   "why": "\"Or\" sounds like \"add\".",
+   "response": "P(first-year) + P(works) = 21/20, more than 1. Subtract the 60 counted twice: P = 17/20."
+  },
+  {
+   "error": "Reading \"or\" as \"one but not both\".",
+   "why": "Everyday \"or\" is often exclusive.",
+   "response": "In probability, \"A or B\" includes students who are both: first-year students who work count once."
+  },
+  {
+   "error": "Confusing \"mutually exclusive\" with \"independent\".",
+   "why": "Both describe how two events relate.",
+   "response": "Mutually exclusive: cannot happen together. First-year and works can (60 students), so they are not mutually exclusive. Independence is next lesson."
+  },
+  {
+   "error": "Computing a complement by hand when 1 − P is faster.",
+   "why": "Habit of counting the event directly.",
+   "response": "P(at least one head in 3 flips) = 1 − P(TTT) = 7/8."
+  }
+ ],
+ "facilitation": [
+  "Which cells make up \"first-year or works\"? Which cell did you count twice?",
+  "When is P(A or B) exactly P(A) + P(B)?",
+  "What is the complement of \"at least one\"?",
+  "Name two events in the table that are mutually exclusive.",
+  "Can P(A or B) ever be less than P(A)?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench",
+  "presets": [
+   {
+    "id": "jobs-table",
+    "title": "Made-up survey of 300 students: class level and jobs",
+    "inputs": {
+     "columns": [
+      "Works a job",
+      "No job"
+     ],
+     "rows": [
+      [
+       "First-year",
+       60,
+       90
+      ],
+      [
+       "Upper-level",
+       105,
+       45
+      ]
+     ]
+    },
+    "explore": "Show the table with totals; choose different rows and columns.",
+    "explain": "Shows the addition rule with the overlap subtracted.",
+    "interpret": "\"What is P(first-year or works)?\" (17/20 = 85.00%) \"P(NOT works)?\" (9/20 = 45.00%)",
+    "evaluate": "Predict P(upper-level or no job) before choosing it."
+   },
+   {
+    "id": "heart-or-face",
+    "title": "One card: heart or face card (as a table)",
+    "inputs": {
+     "columns": [
+      "Face card",
+      "Not a face card"
+     ],
+     "rows": [
+      [
+       "Heart",
+       3,
+       10
+      ],
+      [
+       "Not a heart",
+       9,
+       30
+      ]
+     ]
+    },
+    "explore": "The deck as a 2 × 2 table.",
+    "explain": "13 + 12 − 3 = 22 cards.",
+    "interpret": "\"P(heart or face card)?\" (11/26 = 42.31%)",
+    "evaluate": "Predict P(king or queen) (2/13): why is no subtraction needed?"
+   },
+   {
+    "id": "not-sum7",
+    "title": "Two dice: NOT a sum of 7",
+    "inputs": {
+     "space": "dice2",
+     "event": "NOT sum 7"
+    },
+    "explore": "Turn on the complement.",
+    "explain": "P(NOT E) = 1 − P(E).",
+    "interpret": "\"P(not 7)?\" (5/6 = 83.33%)",
+    "evaluate": "Predict P(NOT doubles)."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval",
+    "instructor": "Ask for P(sum 7) with two dice, then \"the chance of NOT rolling 7\".",
+    "students": "1/6; then 5/6.",
+    "slide": "P(sum 7) = 1/6. P(NOT sum 7) = ?",
+    "demo": "not-sum7"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Reading a contingency table",
+    "instructor": "Project the jobs table (made-up data). Ask what P(works), P(first-year), and P(NOT works) are.",
+    "students": "P(NOT works) = 9/20 = 45.00%."
+   },
+   {
+    "min": 14,
+    "type": "Explore",
+    "title": "OR and the overlap",
+    "instructor": "Pairs compute P(first-year or works) two ways: by counting cells and with the addition rule; then check with \"jobs-table\".",
+    "students": "17/20 = 85.00%; the 60 students in both groups must be counted once.",
+    "demo": "jobs-table"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Mutually exclusive events",
+    "instructor": "Use the deck: heart or face (overlap 3) vs king or queen (no overlap). State when probabilities simply add.",
+    "students": "Heart or face: 11/26 = 42.31%; king or queen: 2/13.",
+    "demo": "heart-or-face"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign pr-014 NOT and OR items and the pr-016 enrollment table.",
+    "students": "Use the table and the rules."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "5/6.",
+    "demo": "not-sum7"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Reading a contingency table",
+    "instructor": "Read single and NOT probabilities from the jobs table.",
+    "students": "9/20; P(NOT first-year) = 1/2."
+   },
+   {
+    "min": 17,
+    "type": "Explore",
+    "title": "OR and the overlap",
+    "instructor": "Count cells and use the addition rule; check with the preset.",
+    "students": "17/20.",
+    "demo": "jobs-table"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Mutually exclusive events",
+    "instructor": "Deck examples; mutually exclusive cells in the table (first-year and upper-level).",
+    "students": "11/26; 2/13.",
+    "demo": "heart-or-face"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Table stations",
+    "instructor": "Stations with pr-010 (credit-card survey), pr-016 (enrollment), and a \"build your own table\" card.",
+    "students": "Find a NOT, an OR, and a mutually exclusive pair at each station."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Headline check",
+    "instructor": "Show a headline that adds overlapping percents to more than 100%. Ask what went wrong.",
+    "students": "Explain the double count."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "From the jobs table, find P(first-year or works).",
+   "answer": "(150 + 165 − 60)/300 = 17/20 = 85.00%."
+  },
+  {
+   "prompt": "Are \"first-year\" and \"works a job\" mutually exclusive?",
+   "answer": "No: 60 students are both."
+  },
+  {
+   "prompt": "Flip three coins. Use the complement to find P(at least one head).",
+   "answer": "1 − P(TTT) = 1 − 1/8 = 7/8."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "In a made-up class of 80 students, 30 are juniors, 44 commute, and 18 are juniors who commute. Find P(junior or commutes).",
+   "answer": "(30 + 44 − 18)/80 = 7/10 = 70.0%."
+  },
+  {
+   "prompt": "Find P(NOT commutes). Are \"junior\" and \"commutes\" mutually exclusive?",
+   "answer": "1 − 44/80 = 9/20. Not mutually exclusive: 18 students are both."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Simplify 255/300 and 22/52; write 1 − 1/8 as a fraction."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: P(first-year or works) = 17/20 with the overlap shaded. Students then find P(heart or face) = 11/26."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student reports P(first-year or works) = 315/300. Students explain why a probability above 1 signals double counting."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-014",
+   "note": "NOT, OR, AND, and Conditional Probabilities (no counting)"
+  },
+  {
+   "resource": "pr-016",
+   "note": "OR Probabilities (enrollment table)"
+  },
+  {
+   "resource": "pr-010",
+   "note": "Credit-card survey contingency table example"
+  }
+ ],
+ "accessibility": [
+  "Probability Workbench tables have row and column headers that screen readers announce.",
+  "Give probabilities as a fraction, a decimal, and a percent, so students can work in the form they read best.",
+  "Physical materials (coins, dice, cards) have a text or table alternative in the tool.",
+  "The contingency table marks the chosen row and column in words (\"given group A\", \"A and B\"), not only by highlighting."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-P4a": "Compliments.",
+  "PR-P4b": "Or probabilities.",
+  "PR-P4e": "Evaluate from a contingency table.",
+  "PR-P5": "Determine when events are mutually exclusive.",
+  "PR-P3": "Understand and apply the general probability formula."
+ },
+ "resources": [
+  "pr-010",
+  "pr-016",
+  "pr-014",
+  "pt-003"
+ ],
+ "mathChecks": [
+  {
+   "id": "PR04-TN",
+   "quantity": "Survey total",
+   "value": "300",
+   "computedBy": "row totals",
+   "checkedBy": "cell sum",
+   "passed": true
+  },
+  {
+   "id": "PR04-TW",
+   "quantity": "Total who work",
+   "value": "165",
+   "computedBy": "column total",
+   "checkedBy": "N − no job",
+   "passed": true
+  },
+  {
+   "id": "PR04-TF",
+   "quantity": "Total first-year",
+   "value": "150",
+   "computedBy": "row total",
+   "checkedBy": "N − upper-level",
+   "passed": true
+  },
+  {
+   "id": "PR04-PO",
+   "quantity": "P(first-year or works)",
+   "value": "17/20",
+   "computedBy": "addition rule",
+   "checkedBy": "complement of \"upper-level and no job\"",
+   "passed": true
+  },
+  {
+   "id": "PR04-POp",
+   "quantity": "as a percent",
+   "value": "85.00%",
+   "computedBy": "decimal",
+   "checkedBy": "complement",
+   "passed": true
+  },
+  {
+   "id": "PR04-PNW",
+   "quantity": "P(NOT works)",
+   "value": "9/20",
+   "computedBy": "1 − P(works)",
+   "checkedBy": "count the No job column",
+   "passed": true
+  },
+  {
+   "id": "PR04-PNWp",
+   "quantity": "as a percent",
+   "value": "45.00%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR04-PNF",
+   "quantity": "P(NOT first-year)",
+   "value": "1/2",
+   "computedBy": "1 − P(first-year)",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR04-WO",
+   "quantity": "Error: adding without subtracting the overlap",
+   "value": "21/20",
+   "computedBy": "P(A) + P(B)",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR04-P7n",
+   "quantity": "P(NOT sum 7)",
+   "value": "5/6",
+   "computedBy": "complement",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR04-P7np",
+   "quantity": "as a percent",
+   "value": "83.33%",
+   "computedBy": "decimal",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR04-AH",
+   "quantity": "P(at least one head in 3 flips)",
+   "value": "7/8",
+   "computedBy": "1 − P(TTT)",
+   "checkedBy": "list",
+   "passed": true
+  },
+  {
+   "id": "PR04-HF",
+   "quantity": "P(heart or face card)",
+   "value": "11/26",
+   "computedBy": "addition rule",
+   "checkedBy": "count the deck",
+   "passed": true
+  },
+  {
+   "id": "PR04-HFp",
+   "quantity": "as a percent",
+   "value": "42.31%",
+   "computedBy": "decimal",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR04-KQ",
+   "quantity": "P(king or queen)",
+   "value": "2/13",
+   "computedBy": "mutually exclusive: add",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR04-eO",
+   "quantity": "Exit: P(junior or commutes), table 80 total",
+   "value": "7/10",
+   "computedBy": "addition rule",
+   "checkedBy": "complement",
+   "passed": true
+  },
+  {
+   "id": "PR04-eOp",
+   "quantity": "as a percent",
+   "value": "70.0%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR04-eN",
+   "quantity": "Exit: P(NOT commutes)",
+   "value": "9/20",
+   "computedBy": "complement",
+   "checkedBy": "count",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 18
+ }
+}

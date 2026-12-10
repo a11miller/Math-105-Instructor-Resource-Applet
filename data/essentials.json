@@ -1,0 +1,200 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "purpose": "Math 105 is a terminal 100-level Core course for students in non-STEM majors. It is not a prerequisite for later mathematics courses.",
+ "requirements": [
+  "Teach at least three units: Growth Models and Personal Finance, plus Statistics or Probability, plus at least one more approved unit.",
+  "Four units fit well. Five units are permitted but discouraged: they exceed the time available.",
+  "Teach every outcome in each selected unit's outcome document, except items labeled optional or encouraged.",
+  "Within Voting and Apportionment, also teach the Huntington-Hill method.",
+  "Course objectives OBJ-1 to OBJ-4 apply to every section."
+ ],
+ "units": [
+  {
+   "code": "GF",
+   "name": "Growth Models and Personal Finance",
+   "status": "Required"
+  },
+  {
+   "code": "ST",
+   "name": "Statistics",
+   "status": "Statistics or Probability is required; both may be taught"
+  },
+  {
+   "code": "PR",
+   "name": "Probability",
+   "status": "Statistics or Probability is required; both may be taught"
+  },
+  {
+   "code": "VA",
+   "name": "Voting and Apportionment",
+   "status": "Approved option; districts and gerrymandering encouraged"
+  },
+  {
+   "code": "FD",
+   "name": "Fair Division",
+   "status": "Approved option"
+  }
+ ],
+ "encouraged": [
+  "Voting districts and gerrymandering (VA-G1 to VA-G4)",
+  "Expected value, including games (PR-P8, PR-P8a)"
+ ],
+ "optional": [
+  "Credit cards and the minimum-payment trap (GF-F4, GF-F4a)",
+  "Student loans as an example of loans: keep it simple, with interest accrued each semester and tallied across semesters"
+ ],
+ "notInScope": [
+  "Weighted voting and power indices",
+  "Graph theory",
+  "Investments (OpenStax 6.7)",
+  "Percent and sales tax as taught topics (prerequisite skills only)"
+ ],
+ "academicFreedom": "Textbooks, homework systems, assessments, unit order, projects, and grading are the instructor's choice. The department's common resources are OpenStax Contemporary Mathematics, Math in Society, MyOpenMath, and the shared worksheet collection. Math in Society is preferred for Voting and Apportionment and is the only common text for Fair Division.",
+ "practicesNotRules": "Sample syllabi show grade weights, quiz policies, a midterm and cumulative final, projects with a contract-grading rubric, attendance and AI-use policies, calculator guidance (Desmos or TI-84; no Photomath-type solvers), and MyOpenMath late passes. These are examples, not requirements. For scanned submissions, recommend scanning with the OneDrive app.",
+ "meetingPatterns": "Version 1 plans for 50-minute and 75-minute meetings. Once-weekly long blocks get short guidance; asynchronous online sections are out of scope for Version 1.",
+ "ET": [
+  "Math 105E covers exactly the Math 105 content and satisfies the same Core requirement. The paired Math 105T adds one credit hour of instruction each week.",
+  "The instructor teaches the T hour; there is no undergraduate PAL.",
+  "The grade earned in 105E is also the grade for 105T.",
+  "The T hour is for support: reviewing material students find hard, small-group homework time, practice in pairs, groups, or individually, and reviewing assessments and corrections. Students should not see more content than in a standard section.",
+  "Use the provided course worksheets as extra problem-solving work in the T hour.",
+  "Tell students early that they see the same content and earn the same grade as every Math 105 student; the extra hour is support."
+ ],
+ "startGuide": [
+  {
+   "step": "Read the course requirements and choose three or four units.",
+   "link": "#/essentials"
+  },
+  {
+   "step": "Plan your semester with the Pathway Builder.",
+   "link": "#/plan"
+  },
+  {
+   "step": "Set up MyOpenMath: sign up for an instructor account and copy the department's master course. The how-to guides (including the master-course details) are on the instructor-only Blackboard page.",
+   "link": null
+  },
+  {
+   "step": "Connect MyOpenMath to your Blackboard Ultra course using the current how-to guide on the instructor Blackboard page.",
+   "link": null
+  },
+  {
+   "step": "Choose your textbook resources: OpenStax Contemporary Mathematics and Math in Society are free; Math in Society is preferred for voting and is the text for fair division.",
+   "link": "#/resources"
+  },
+  {
+   "step": "Tell students how to submit scanned work; the department recommends scanning with the OneDrive app.",
+   "link": null
+  },
+  {
+   "step": "Open your first lesson in the Lesson Studio and review the 50- or 75-minute plan.",
+   "link": "#/lessons"
+  },
+  {
+   "step": "Teaching 105E/T? Read the 105E/T page and plan your first support hour with the T-Section Builder.",
+   "link": "#/tsection"
+  }
+ ],
+ "notation": [
+  [
+   "P_0",
+   "Initial amount or principal. In the savings-annuity formula on the course formula sheet, P_0 is the amount of each regular deposit."
+  ],
+  [
+   "P_t",
+   "Amount after t time periods (years for finance)."
+  ],
+  [
+   "d",
+   "Linear growth amount added each step."
+  ],
+  [
+   "r",
+   "Rate as a decimal (entered as a percent and converted)."
+  ],
+  [
+   "n",
+   "Compounding periods per year."
+  ],
+  [
+   "t",
+   "Time in years (or steps)."
+  ],
+  [
+   "PMT",
+   "Regular loan payment."
+  ],
+  [
+   "nt",
+   "Total number of compounding periods or payments."
+  ]
+ ],
+ "terms": [
+  [
+   "Plurality with elimination",
+   "Also called instant runoff voting."
+  ],
+  [
+   "Pairwise comparison",
+   "Copeland's method: 1 point per head-to-head win, ½ per tie."
+  ],
+  [
+   "Head-to-head criterion",
+   "Also called the Condorcet criterion."
+  ],
+  [
+   "Majority",
+   "More than half of the votes."
+  ],
+  [
+   "Fair share",
+   "1/N of the whole, by each person's own values."
+  ],
+  [
+   "Standard divisor (s.d.)",
+   "Total population ÷ number of items."
+  ],
+  [
+   "Quota rule",
+   "Each group receives its lower quota or its upper quota."
+  ],
+  [
+   "Empirical Rule",
+   "About 68%, 95%, and 99.7% of normal data lie within 1, 2, and 3 standard deviations of the mean."
+  ]
+ ],
+ "formulas": [
+  [
+   "Linear growth",
+   "P_t = P_(t−1) + d;  P_t = P_0 + d·t"
+  ],
+  [
+   "Exponential growth",
+   "P_t = (1 + r)·P_(t−1);  P_t = P_0(1 + r)^t"
+  ],
+  [
+   "Simple interest",
+   "I = P_0·r·t;  P_t = P_0(1 + r·t)"
+  ],
+  [
+   "Compound interest",
+   "P_t = P_0(1 + r/n)^(n·t)"
+  ],
+  [
+   "Savings annuity",
+   "P_t = P_0((1 + r/n)^(n·t) − 1)/(r/n), with P_0 = each deposit"
+  ],
+  [
+   "Loan payment",
+   "PMT = P_0(r/n)/(1 − (1 + r/n)^(−n·t))"
+  ],
+  [
+   "z-score",
+   "z = (x − μ)/σ"
+  ],
+  [
+   "Conditional probability",
+   "P(B given A) = P(A and B)/P(A)"
+  ]
+ ]
+}

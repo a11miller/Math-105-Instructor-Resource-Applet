@@ -1,0 +1,443 @@
+{
+ "id": "VA-08",
+ "title": "Voting districts and gerrymandering",
+ "unit": "VA",
+ "status": "Encouraged",
+ "outcomes": [
+  "VA-G1",
+  "VA-G2",
+  "VA-G3",
+  "VA-G4"
+ ],
+ "reviewOutcomes": [
+  "VA-V1"
+ ],
+ "bigIdea": "When voters elect one representative per district, where the lines are drawn can change how many seats each party wins, even with the same votes. Packing (crowding one group's voters into a few districts) and cracking (spreading them thin) can make seat shares very different from vote shares. Rules such as equal population and connected districts limit, but do not prevent, this.",
+ "whyItMatters": "Districts decide representation in legislatures, city councils, and school boards. Understanding the arithmetic of districting lets students evaluate claims about fairness without taking a partisan side. This lesson is Encouraged and uses only made-up parties A and B (decision AD-02).",
+ "prerequisites": [
+  "Majority within a group",
+  "Percents of a whole",
+  "Plurality voting (VA-01)"
+ ],
+ "prereqLessons": [
+  "VA-01"
+ ],
+ "materials": [
+  {
+   "resource": "oer-001",
+   "use": "Math in Society (optional reading on districting, where available)"
+  },
+  {
+   "resource": "pt-004",
+   "use": "Accessible course notes: voting"
+  }
+ ],
+ "technology": "District Grid presets \"proportional-map\", \"cracked-map\", \"packed-map\", and \"draw-your-own\" (a 5 × 5 grid of made-up voters).",
+ "terms": [
+  "district",
+  "redistricting",
+  "gerrymandering",
+  "packing",
+  "cracking",
+  "equal population",
+  "contiguous (connected)",
+  "vote share vs seat share"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"A party with 60% of the votes always wins about 60% of the seats.\"",
+   "why": "Proportional thinking.",
+   "response": "With the same 15 A and 10 B voters, three legal maps give Party A 3, 5, or 2 of 5 seats."
+  },
+  {
+   "error": "\"Gerrymandering requires breaking the rules.\"",
+   "why": "It sounds like cheating.",
+   "response": "All three maps here have equal sizes and connected districts (yes), yet they produce very different results."
+  },
+  {
+   "error": "\"Only one party gerrymanders.\"",
+   "why": "News coverage of a particular map.",
+   "response": "Districts have been drawn to favor different parties and groups at different times; this lesson uses made-up parties and no real maps."
+  },
+  {
+   "error": "Confusing packing with cracking.",
+   "why": "Both move voters around.",
+   "response": "Packing: a few districts won by a lot (wasting extra votes). Cracking: many districts lost narrowly."
+  }
+ ],
+ "facilitation": [
+  "With 60% of the votes, how many seats \"should\" Party A win? Why do you think so?",
+  "Which map packs Party A's voters? Which cracks Party B's?",
+  "What rules would you add to prevent unfair maps? What problems might they cause?",
+  "Who should draw district lines: legislators, a commission, a computer? Why?",
+  "Can a map be fair to both parties at once? What would \"fair\" mean?"
+ ],
+ "demo": {
+  "tool": "District Grid",
+  "presets": [
+   {
+    "id": "proportional-map",
+    "title": "Map 1: columns as districts (15 A voters, 10 B voters, made-up)",
+    "inputs": {
+     "rows": 5,
+     "cols": 5,
+     "k": 5,
+     "voters": "AAABBAAABBAAABBAAABBAAABB",
+     "districts": "1234512345123451234512345",
+     "paint": 1,
+     "sel": 0
+    },
+    "explore": "Show the grid and the district table.",
+    "explain": "Each column is one district; count each district's A and B voters.",
+    "interpret": "\"How do seats compare with votes?\" (Party A: 60.0% of votes and 3 of 5 seats.)",
+    "evaluate": "Predict the seats if districts were rows instead."
+   },
+   {
+    "id": "cracked-map",
+    "title": "Map 2: rows as districts (Party B's voters cracked)",
+    "inputs": {
+     "rows": 5,
+     "cols": 5,
+     "k": 5,
+     "voters": "AAABBAAABBAAABBAAABBAAABB",
+     "districts": "1111122222333334444455555",
+     "paint": 1,
+     "sel": 0
+    },
+    "explore": "Same voters, rows as districts.",
+    "explain": "Every row has 3 A and 2 B.",
+    "interpret": "\"Party B has 40% of the votes. How many seats?\" (0)",
+    "evaluate": "Is this map legal under the rules? Is it fair?"
+   },
+   {
+    "id": "packed-map",
+    "title": "Map 3: Party A's voters packed into two districts",
+    "inputs": {
+     "rows": 5,
+     "cols": 5,
+     "k": 5,
+     "voters": "AAABBAAABBAAABBAAABBAAABB",
+     "districts": "1233312334124441245512555",
+     "paint": 1,
+     "sel": 0
+    },
+    "explore": "Same voters; two all-A districts.",
+    "explain": "Districts 1 and 2 are all A; the other three each have a B majority.",
+    "interpret": "\"Party A has 60% of the votes. How many seats?\" (2; Party B wins 3.)",
+    "evaluate": "Find another legal map where Party B wins 3 seats."
+   },
+   {
+    "id": "draw-your-own",
+    "title": "Draw your own map (blank grid)",
+    "inputs": {
+     "rows": 5,
+     "cols": 5,
+     "k": 5,
+     "voters": "AAABBAAABBAAABBAAABBAAABB",
+     "districts": "0000000000000000000000000",
+     "paint": 1,
+     "sel": 0
+    },
+    "explore": "Assign squares with clicks or number keys; the rule check updates live.",
+    "explain": "The rule check lists districts that are the wrong size or not connected.",
+    "interpret": "\"Can you draw a legal map where Party A wins exactly 4 seats?\"",
+    "evaluate": "Swap maps with a partner and check each other's rules and results."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Same votes, different results?",
+    "instructor": "Ask: \"A town votes 60% Party A, 40% Party B for five council seats. How many seats should each party get?\"",
+    "students": "Predict and explain.",
+    "slide": "60% Party A, 40% Party B, 5 district seats. How many seats each?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Districts and the rules",
+    "instructor": "Show the 5 × 5 grid; state the rules (equal size, connected); show Map 1.",
+    "students": "Map 1: Party A 3, Party B 2.",
+    "demo": "proportional-map"
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "Pack and crack",
+    "instructor": "Pairs try to draw a legal map where Party A wins all 5 seats, then one where Party B wins 3, using \"draw-your-own\".",
+    "students": "Possible results: A 5–B 0 (rows) and A 2–B 3 (packed).",
+    "demo": "draw-your-own"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Packing, cracking, and impact",
+    "instructor": "Show Maps 2 and 3; name packing and cracking; discuss the impact on representation and on competitive elections (VA-G2).",
+    "students": "Same 15 A and 10 B voters: 3, 5, or 2 seats for Party A.",
+    "demo": "packed-map"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Rules for drawing lines",
+    "instructor": "Groups propose one rule for drawing districts and test whether it would stop the packed map (VA-G3).",
+    "students": "Write and test a rule."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Same votes, different results?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Predict."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Districts and the rules",
+    "instructor": "Grid, rules, Map 1.",
+    "students": "3–2.",
+    "demo": "proportional-map"
+   },
+   {
+    "min": 18,
+    "type": "Explore",
+    "title": "Pack and crack",
+    "instructor": "Pairs draw maps for both goals; each pair records seats and vote shares.",
+    "students": "5–0; 2–3.",
+    "demo": "draw-your-own"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Packing, cracking, and impact",
+    "instructor": "Maps 2 and 3; seat share vs vote share; who is affected.",
+    "students": "Compare all maps in a class table.",
+    "demo": "cracked-map"
+   },
+   {
+    "min": 18,
+    "type": "Practice",
+    "title": "Design a redistricting rule",
+    "instructor": "Groups design a rule set (who draws, what criteria) and present how it handles the three maps; neutral discussion only (no real maps or parties).",
+    "students": "Present a rule set."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Math and fairness",
+    "instructor": "Ask what mathematics can and cannot decide about a fair map (VA-G4).",
+    "students": "Discuss."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "In Map 2 (rows), Party B has 40% of the votes. How many seats does it win, and why?",
+   "answer": "0: every district has 3 A and 2 B, so Party B's voters are cracked."
+  },
+  {
+   "prompt": "What is packing?",
+   "answer": "Placing many of one group's voters into a few districts, which they win by large margins, so their extra votes help nowhere else."
+  },
+  {
+   "prompt": "Name two common rules for drawing districts.",
+   "answer": "Equal numbers of people, and connected (contiguous) districts; often also compactness and respecting existing boundaries."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Fifteen voters (8 Party A, 7 Party B) are split into 3 districts of 5. Show a split in which Party B wins 2 seats.",
+   "answer": "Two districts with 3 B and 2 A, and one with 1 B and 4 A."
+  },
+  {
+   "prompt": "Compare Party B's vote share and seat share in that split.",
+   "answer": "Vote share 46.7%; seat share 66.7%."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "What is a majority of 5 voters? Of 7? What percent is 15 of 25?"
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: count seats in Map 1 district by district (3 for Party A). Students then count Map 3 (2 for Party A)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student's map has a district of 6 voters and one split into two pieces. Students identify both rule violations with the grid's rule check and fix the map."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "oer-001",
+   "note": "Math in Society (optional reading)"
+  },
+  {
+   "resource": "pt-004",
+   "note": "PreTeXt notes: Voting and Apportionment"
+  }
+ ],
+ "accessibility": [
+  "Each square is a button with a full label (\"Row 2, column 3: Party A voter, district 3\"); parties differ by letter and shape (● A, ■ B) and border style, not only color.",
+  "Districts can be drawn entirely with the keyboard: arrow keys move, number keys assign, 0 clears.",
+  "The district table and summary give the same information as the grid in text."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content. This lesson is Encouraged; use the support hour only if it was taught.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "VA-G1": "Understand the impact and importance of voting districts.",
+  "VA-G2": "Understand and interpret Gerrymandering and its political impacts.",
+  "VA-G3": "Interpret rules for boundary drawing.",
+  "VA-G4": "Conceptualize the mathematics connections to voting districts and gerrymandering.",
+  "VA-V1": "Interpret and understand preference ballots and tables."
+ },
+ "resources": [
+  "oer-001",
+  "pt-004"
+ ],
+ "mathChecks": [
+  {
+   "id": "VA08-VA",
+   "quantity": "Party A voters",
+   "value": "15",
+   "computedBy": "count",
+   "checkedBy": "3 per row × 5 rows",
+   "passed": true
+  },
+  {
+   "id": "VA08-VB",
+   "quantity": "Party B voters",
+   "value": "10",
+   "computedBy": "count",
+   "checkedBy": "2 per row × 5 rows",
+   "passed": true
+  },
+  {
+   "id": "VA08-SA",
+   "quantity": "Party A vote share",
+   "value": "60.0%",
+   "computedBy": "count/25",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA08-proportionalA",
+   "quantity": "proportional map: Party A seats",
+   "value": "3",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-proportionalB",
+   "quantity": "proportional map: Party B seats",
+   "value": "2",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-proportionalOK",
+   "quantity": "proportional map follows the rules (equal size, connected)",
+   "value": "yes",
+   "computedBy": "union-find check",
+   "checkedBy": "drawn by hand",
+   "passed": true
+  },
+  {
+   "id": "VA08-crackedA",
+   "quantity": "cracked map: Party A seats",
+   "value": "5",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-crackedB",
+   "quantity": "cracked map: Party B seats",
+   "value": "0",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-crackedOK",
+   "quantity": "cracked map follows the rules (equal size, connected)",
+   "value": "yes",
+   "computedBy": "union-find check",
+   "checkedBy": "drawn by hand",
+   "passed": true
+  },
+  {
+   "id": "VA08-packedA",
+   "quantity": "packed map: Party A seats",
+   "value": "2",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-packedB",
+   "quantity": "packed map: Party B seats",
+   "value": "3",
+   "computedBy": "district tallies",
+   "checkedBy": "dictionary tallies",
+   "passed": true
+  },
+  {
+   "id": "VA08-packedOK",
+   "quantity": "packed map follows the rules (equal size, connected)",
+   "value": "yes",
+   "computedBy": "union-find check",
+   "checkedBy": "drawn by hand",
+   "passed": true
+  },
+  {
+   "id": "VA08-eBs",
+   "quantity": "Exit: Party B vote share, 7 of 15",
+   "value": "46.7%",
+   "computedBy": "count",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "VA08-eSs",
+   "quantity": "Exit: Party B seat share, 2 of 3",
+   "value": "66.7%",
+   "computedBy": "count",
+   "checkedBy": "hand",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 14
+ }
+}

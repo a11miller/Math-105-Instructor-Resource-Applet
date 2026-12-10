@@ -1,0 +1,459 @@
+{
+ "id": "GF-05",
+ "title": "Solving exponential models (including logarithms)",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-E4"
+ ],
+ "reviewOutcomes": [
+  "GF-E1",
+  "GF-E3"
+ ],
+ "bigIdea": "P_t = P_0(1 + r)^t can be solved for any one unknown. Divide to find P_0; divide and take a root to find r; divide and take the logarithm of both sides to find t: t = log(P_t/P_0)/log(1 + r).",
+ "whyItMatters": "\"When will the video reach 50,000 views?\" \"What yearly increase explains this tuition change?\" \"When will the car be worth less than $10,000?\" These are exponential questions, and the same steps solve the compound interest formula next.",
+ "prerequisites": [
+  "Exponential models P_t = P_0(1 + r)^t (GF-04)",
+  "Exponent rules: the t-th root undoes the t-th power",
+  "Using the log key on a calculator, with parentheses around each argument"
+ ],
+ "prereqLessons": [
+  "GF-04"
+ ],
+ "materials": [
+  {
+   "resource": "gf-013",
+   "use": "Exponential practice problems (solving items)"
+  },
+  {
+   "resource": "gf-019",
+   "use": "Solving with logarithms: worked examples"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: solving exponential models"
+  }
+ ],
+ "technology": "Growth Explorer presets \"views-target\", \"tuition-rate\", \"town-start\", and \"car-decay\" (One model mode, exponential); a scientific calculator with a log key.",
+ "terms": [
+  "logarithm (log)",
+  "root",
+  "doubling time",
+  "decay (r < 0)",
+  "first whole step (round up)"
+ ],
+ "misconceptions": [
+  {
+   "error": "Writing log(P_t)/log(P_0) instead of log(P_t/P_0).",
+   "why": "Both have a fraction and logs.",
+   "response": "log(50,000)/log(5,000) = 1.27, which is not the answer. Divide first: 50,000/5,000 = 10, then t = log(10)/log(1.12) = 20.32."
+  },
+  {
+   "error": "Using log(r) instead of log(1 + r).",
+   "why": "The rate is the number in the problem.",
+   "response": "log(10)/log(0.12) = −1.09, a negative time. The multiplier is 1.12."
+  },
+  {
+   "error": "Dividing by t instead of taking the t-th root when solving for r.",
+   "why": "Undoing \"times t\" is familiar; undoing \"to the t\" is new.",
+   "response": "(12,400/9,800)/6 = 0.2109 is not a growth factor. Take the 6th root: (12,400/9,800)^(1/6) = 1.04, so r is about 4.0%."
+  },
+  {
+   "error": "Forgetting to subtract 1 at the end.",
+   "why": "The root gives the multiplier, not the rate.",
+   "response": "Say \"multiplier minus one is the rate\" each time."
+  }
+ ],
+ "facilitation": [
+  "Which quantity is unknown? What undoes the operation applied to it?",
+  "Why do we divide by P_0 before taking a log or a root?",
+  "Does a negative t ever make sense here? What would it tell you?",
+  "Should you round t up, down, or not at all for this question?",
+  "How could you check your answer without solving again?"
+ ],
+ "demo": {
+  "tool": "Growth Explorer",
+  "presets": [
+   {
+    "id": "views-target",
+    "title": "Video views: 5,000 growing 12% per day",
+    "inputs": {
+     "P0": 5000,
+     "r": 0.12,
+     "target": 50000
+    },
+    "explore": "Read the table near day 20, then solve with logarithms.",
+    "explain": "Shows (1.12)^t = 10 and t = log(10)/log(1.12).",
+    "interpret": "\"On which day are there first 50,000 views?\" (Day 21: t = 20.32; day 20 has 48,231, day 21 has 54,019.)",
+    "evaluate": "Predict how many more days it takes to reach 500,000, then check (the same 20.32 days again)."
+   },
+   {
+    "id": "tuition-rate",
+    "title": "Tuition: $9,800 to $12,400 in 6 years",
+    "inputs": {
+     "P0": 9800,
+     "Pt": 12400,
+     "t": 6
+    },
+    "explore": "Solve for r with a root.",
+    "explain": "Shows (1 + r)^6 = 12,400/9,800 and the 6th root.",
+    "interpret": "\"What yearly percent increase explains the change?\" (About 4.0% per year.)",
+    "evaluate": "Predict tuition after 10 years at this rate, then read it from the table."
+   },
+   {
+    "id": "town-start",
+    "title": "A town of 30,000 after 8 years of 2.5% growth",
+    "inputs": {
+     "r": 0.025,
+     "Pt": 30000,
+     "t": 8
+    },
+    "explore": "Solve for P_0.",
+    "explain": "Shows P_0 = 30,000/(1.025)^8.",
+    "interpret": "\"About how many people lived there 8 years ago?\" (About 24,622.)",
+    "evaluate": "Predict whether P_0 is more or less than 30,000 × (1 − 0.025 × 8), then compare."
+   },
+   {
+    "id": "car-decay",
+    "title": "A $24,000 car losing 15% of its value each year",
+    "inputs": {
+     "P0": 24000,
+     "r": -0.15,
+     "target": 10000
+    },
+    "explore": "Solve a decay model for t.",
+    "explain": "Shows (0.85)^t = 10,000/24,000 and t = log(0.4167)/log(0.85).",
+    "interpret": "\"When is the car first worth less than $10,000?\" (t = 5.39: after 5 years it is $10,648.93; after 6 years, $9,051.59.)",
+    "evaluate": "Predict whether the car ever reaches $0 in this model."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: undoing operations",
+    "instructor": "Ask students to undo three operations: × 5, squared, and \"to the 6th power\".",
+    "students": "Divide by 5; take the square root; take the 6th root.",
+    "slide": "How do you undo × 5? Squaring? Raising to the 6th power?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "When will the video reach 50,000 views?",
+    "instructor": "Pose the question for 5,000 views growing 12% per day. Let students try a table; then introduce the logarithm as the tool that brings t down.",
+    "students": "Find that day 20 is not enough and day 21 is; follow the log steps to t = 20.32.",
+    "demo": "views-target",
+    "prompts": [
+     "Why divide by 5,000 first?",
+     "Why round up?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Solve for r and for P_0",
+    "instructor": "Pairs solve the tuition problem (rate) and the town problem (P_0), then check with \"tuition-rate\" and \"town-start\".",
+    "students": "r is about 4.0%; P_0 is about 24,622.",
+    "demo": "tuition-rate"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Three unknowns, three tools",
+    "instructor": "Post: divide for P_0; divide and take a root for r; divide and take a log for t. Work the car-decay example, where 1 + r = 0.85.",
+    "students": "Car: t = 5.39; the value drops below $10,000 during year 6 (after 5 years: $10,648.93).",
+    "demo": "car-decay"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Mixed solving",
+    "instructor": "Assign gf-013 and gf-019 solving items; include the doubling time at 3% per year.",
+    "students": "Doubling time at 3%: 23.45 years."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: undoing operations",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Undo each operation."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "When will the video reach 50,000 views?",
+    "instructor": "Table first, then logarithms.",
+    "students": "t = 20.32; day 21.",
+    "demo": "views-target"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Solve for r and for P_0",
+    "instructor": "Pairs solve tuition and town problems and check with the presets.",
+    "students": "r ≈ 4.0%; P_0 ≈ 24,622.",
+    "demo": "town-start"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Three unknowns, decay, doubling time",
+    "instructor": "Summarize the three tools; work the car-decay example; derive the doubling time at 3% and connect it to GF-04 Town B.",
+    "students": "Car: t = 5.39. Doubling time 23.45 years; Town B reaches 30,000 at t = 13.72.",
+    "demo": "car-decay"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Error hunt and practice",
+    "instructor": "Groups receive three worked solutions with the errors from the misconceptions table, fix them, then work gf-013 and gf-019 items.",
+    "students": "Fixes: t = 20.32 (not 1.27); r ≈ 4.0% (not 0.2109)."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Does the model still apply?",
+    "instructor": "Ask whether 12% daily growth can continue for months, and what would change.",
+    "students": "Discuss limits of the model."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "5,000 views grow 12% per day. On which day are there first 50,000 views?",
+   "answer": "t = log(10)/log(1.12) = 20.32, so day 21."
+  },
+  {
+   "prompt": "Tuition rose from $9,800 to $12,400 in 6 years. What yearly growth rate is this?",
+   "answer": "r = (12,400/9,800)^(1/6) − 1, about 4.0%."
+  },
+  {
+   "prompt": "A car worth $24,000 loses 15% of its value each year. When is it first worth less than $10,000?",
+   "answer": "t = 5.39, so during year 6 (after 6 years it is worth $9,051.59)."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A collection of 400 plants grows 8% per year. When will it first reach 1,000 plants?",
+   "answer": "t = log(2.5)/log(1.08) = 11.91, so in year 12."
+  },
+  {
+   "prompt": "What yearly rate would take the collection from 400 to 1,000 plants in 8 years?",
+   "answer": "r = 2.5^(1/8) − 1 = 12.14%."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Calculator practice: evaluate log(10)/log(1.12) and 1.265^(1/6) with parentheses; compare answers with a partner."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: solve 5,000(1.12)^t = 50,000 one line at a time (t = 20.32). Students then solve 20,000(1.03)^t = 30,000 (t = 13.72)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three errors: log(50,000)/log(5,000) = 1.27; log(10)/log(0.12) = −1.09; (12,400/9,800)/6 = 0.2109. Students explain and fix each."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-013",
+   "note": "Exponential Growth Practice Problems"
+  },
+  {
+   "resource": "gf-019",
+   "note": "Compound Interest and Solving (logarithm items)"
+  }
+ ],
+ "accessibility": [
+  "Growth Explorer graphs have a \"Show as table\" view and a one-sentence summary that is announced when values change.",
+  "Read formulas aloud in words, for example \"P sub t equals P sub zero plus d times t\".",
+  "Handouts print in black and white; table columns are labeled rather than color-coded.",
+  "Calculator keystrokes are written out in words for students who use a screen reader with a software calculator."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-E4": "Apply algebraic techniques to solving exponential growth models for initial amount, growth rate, and growth period.",
+  "GF-E1": "Understand exponential growth in recursive, explicit, and visual form.",
+  "GF-E3": "Model exponential growth applications using a recursive or explicit formula."
+ },
+ "resources": [
+  "gf-013",
+  "gf-019",
+  "gf-029",
+  "pt-001"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF05-tV",
+   "quantity": "Views: 5,000 growing 12% per day reach 50,000 (t)",
+   "value": "20.32",
+   "computedBy": "log(10)/log(1.12)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-dV",
+   "quantity": "Views: first whole day at 50,000 or more",
+   "value": "21",
+   "computedBy": "round t up",
+   "checkedBy": "scan days",
+   "passed": true
+  },
+  {
+   "id": "GF05-v20",
+   "quantity": "Views on day 20",
+   "value": "48,231",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF05-v21",
+   "quantity": "Views on day 21",
+   "value": "54,019",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF05-rT",
+   "quantity": "Tuition rate: $9,800 to $12,400 in 6 years",
+   "value": "4.0%",
+   "computedBy": "(P_t/P_0)^(1/t) − 1",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-P0T",
+   "quantity": "Town: P_0 if 30,000 after 8 years at 2.5%",
+   "value": "24,622",
+   "computedBy": "P_t/(1.025)^8",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-tC",
+   "quantity": "Car: $24,000 losing 15% per year falls to $10,000 (t)",
+   "value": "5.39",
+   "computedBy": "log(10,000/24,000)/log(0.85)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-c5",
+   "quantity": "Car value after 5 years",
+   "value": "$10,648.93",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF05-c6",
+   "quantity": "Car value after 6 years",
+   "value": "$9,051.59",
+   "computedBy": "explicit",
+   "checkedBy": "recursive",
+   "passed": true
+  },
+  {
+   "id": "GF05-dbl",
+   "quantity": "Doubling time at 3% per year",
+   "value": "23.45",
+   "computedBy": "log 2/log 1.03 (base 10)",
+   "checkedBy": "natural logs",
+   "passed": true
+  },
+  {
+   "id": "GF05-tB",
+   "quantity": "Town B (20,000 at 3%) reaches 30,000 (t)",
+   "value": "13.72",
+   "computedBy": "log(1.5)/log(1.03)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-W1",
+   "quantity": "Error: log(50,000)/log(5,000)",
+   "value": "1.27",
+   "computedBy": "base 10",
+   "checkedBy": "natural logs",
+   "passed": true
+  },
+  {
+   "id": "GF05-W2",
+   "quantity": "Error: log(10)/log(0.12)",
+   "value": "−1.09",
+   "computedBy": "base 10",
+   "checkedBy": "natural logs",
+   "passed": true
+  },
+  {
+   "id": "GF05-W3",
+   "quantity": "Error: (12,400/9,800)/6 used for the rate",
+   "value": "0.2109",
+   "computedBy": "hand",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF05-eT",
+   "quantity": "Exit: 400 plants at 8% reach 1,000 (t)",
+   "value": "11.91",
+   "computedBy": "log(2.5)/log(1.08)",
+   "checkedBy": "bisection",
+   "passed": true
+  },
+  {
+   "id": "GF05-eY",
+   "quantity": "Exit: first whole year",
+   "value": "12",
+   "computedBy": "round up",
+   "checkedBy": "scan",
+   "passed": true
+  },
+  {
+   "id": "GF05-eR",
+   "quantity": "Exit: rate to reach 1,000 in 8 years",
+   "value": "12.14%",
+   "computedBy": "2.5^(1/8) − 1",
+   "checkedBy": "bisection",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 17
+ }
+}

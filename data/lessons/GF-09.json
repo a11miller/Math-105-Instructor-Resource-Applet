@@ -1,0 +1,667 @@
+{
+ "id": "GF-09",
+ "proto": 3,
+ "representative": "Car-loan or mortgage comparison",
+ "title": "Loans: car loans and mortgages",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-F2",
+  "GF-F3"
+ ],
+ "reviewOutcomes": [
+  "GF-E5",
+  "GF-L4"
+ ],
+ "bigIdea": "A loan payment is set so that the payments repay the amount borrowed plus interest. Comparing loans means comparing both the monthly payment and the total cost: a lower payment over a longer term usually costs more in interest.",
+ "whyItMatters": "Car loans and mortgages are among the largest financial decisions students will make. The lesson builds the habit of asking \"what does this cost in total?\" and working backward from an affordable payment (OBJ-1, OBJ-3).",
+ "prerequisites": [
+  "Compound interest notation r/n and nt (GF-06)",
+  "Calculator entry of a negative exponent with parentheses, for example (1 + 0.064/12)^(−60)",
+  "Rounding money to the cent and subtracting to find a difference",
+  "Solving an equation by multiplying and dividing both sides (GF-07)"
+ ],
+ "prereqLessons": [
+  "GF-06",
+  "GF-07",
+  "GF-08"
+ ],
+ "materials": [
+  {
+   "resource": "gf-025",
+   "use": "Loans (Cars Only) Practice"
+  },
+  {
+   "resource": "gf-028",
+   "use": "Loans Problems and Solving (car and mortgage)"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet: PMT formula"
+  },
+  {
+   "resource": "pt-001",
+   "use": "Accessible course notes: Loans section"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Finance chapter, payout annuities and loans"
+  }
+ ],
+ "technology": "Finance Studio loan presets \"car-three-offers\", \"mortgage-15-vs-30\", \"max-loan-for-payment\", and the optional \"student-loan-semesters\"; scientific or graphing calculator. All rates are labeled example rates; no lenders are named (LK-07).",
+ "terms": [
+  "principal P_0",
+  "payment PMT",
+  "term (years)",
+  "annual percentage rate",
+  "total paid",
+  "total interest",
+  "down payment"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"The lowest monthly payment is the best deal.\"",
+   "why": "Monthly budgets are what students feel.",
+   "response": "Offer C has the lowest payment ($411.48) but costs $2,624.64 more in interest than Offer A."
+  },
+  {
+   "error": "Dropping the negative sign in the exponent.",
+   "why": "The −nt is easy to miss when typing.",
+   "response": "With +nt the \"payment\" for Offer B comes out −$340.46, a negative number. A negative payment is a signal to check the exponent."
+  },
+  {
+   "error": "Calling the total of all payments the interest.",
+   "why": "Total paid and total interest are both \"costs\".",
+   "response": "Total paid for Offer B is $28,107.60; interest is that minus the $24,000 borrowed, $4,107.60."
+  },
+  {
+   "error": "Using the number of months for t when n = 12.",
+   "why": "Loan terms are often quoted in months.",
+   "response": "t is in years: a 60-month loan has t = 5 and nt = 60. Write nt first, then check that it equals the number of payments."
+  },
+  {
+   "error": "Rounding r/n early (for example 0.064/12 ≈ 0.005).",
+   "why": "Long decimals look messy.",
+   "response": "Keep r/n unrounded in the calculator (store it or type the fraction). Early rounding can change the payment by dollars."
+  }
+ ],
+ "facilitation": [
+  "Which offer would you choose if you could afford any payment? If your budget is $450 a month?",
+  "Why does a longer loan have a smaller payment but more interest?",
+  "What does the bank earn on Offer A? On Offer C?",
+  "How many payments are in a 6-year loan? Where does that number appear in the formula?",
+  "If you can afford $450 a month, how much can you borrow? What does that mean for the car price?",
+  "For the mortgage, what else besides interest would you think about (job stability, flexibility)?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "car-three-offers",
+    "title": "$24,000 car loan: three offers",
+    "inputs": {
+     "P0": 24000,
+     "offers": [
+      {
+       "r": 0.059,
+       "t": 4
+      },
+      {
+       "r": 0.064,
+       "t": 5
+      },
+      {
+       "r": 0.072,
+       "t": 6
+      }
+     ],
+     "n": 12
+    },
+    "explore": "Show the three offers side by side; change the rate or term of one offer.",
+    "explain": "Substitutes each offer into PMT = P_0(r/n)/(1 − (1 + r/n)^(−nt)), then total paid = PMT·n·t and interest = total − P_0.",
+    "interpret": "Which offer has the lowest payment? The lowest total cost? Why are they different?",
+    "evaluate": "Predict the order of total interest before revealing."
+   },
+   {
+    "id": "mortgage-15-vs-30",
+    "title": "$280,000 mortgage: 15 years vs 30 years",
+    "inputs": {
+     "P0": 280000,
+     "offers": [
+      {
+       "r": 0.0625,
+       "t": 30
+      },
+      {
+       "r": 0.0565,
+       "t": 15
+      }
+     ],
+     "n": 12
+    },
+    "explore": "Compare payments, totals, and the interest bar.",
+    "explain": "Same formula; shows nt = 360 and nt = 180.",
+    "interpret": "The 15-year loan costs $586.17 more each month but saves $204,811.20 in interest.",
+    "evaluate": "Predict whether the 30-year loan costs about twice as much interest, then reveal."
+   },
+   {
+    "id": "max-loan-for-payment",
+    "title": "How much can I borrow?",
+    "inputs": {
+     "PMT": 450,
+     "r": 0.064,
+     "n": 12,
+     "t": 5
+    },
+    "explore": "Change the payment and term.",
+    "explain": "Solves the PMT formula for P_0 step by step.",
+    "interpret": "A $450 payment supports a loan of about $23,054.06.",
+    "evaluate": "Predict how the answer changes for a 6-year term."
+   },
+   {
+    "id": "student-loan-semesters",
+    "title": "Optional: student-loan interest semester by semester (CR-04)",
+    "inputs": {
+     "perSemester": 3000,
+     "r": 0.065,
+     "semesters": 8,
+     "semesterLengthYears": 0.5
+    },
+    "explore": "Add one semester at a time and watch the interest tally.",
+    "explain": "Each semester: interest = balance × 0.065 × 0.5 (simple interest; not added to the balance in this simplified example).",
+    "interpret": "After 8 semesters, $3,510.00 of interest has been charged on $24,000 borrowed, before the first payment.",
+    "evaluate": "Predict the interest in semester 4 before revealing."
+   }
+  ]
+ },
+ "studentLoanTable": [
+  {
+   "semester": 1,
+   "balance": "$3,000.00",
+   "interest": "$97.50",
+   "runningTotal": "$97.50"
+  },
+  {
+   "semester": 2,
+   "balance": "$6,000.00",
+   "interest": "$195.00",
+   "runningTotal": "$292.50"
+  },
+  {
+   "semester": 3,
+   "balance": "$9,000.00",
+   "interest": "$292.50",
+   "runningTotal": "$585.00"
+  },
+  {
+   "semester": 4,
+   "balance": "$12,000.00",
+   "interest": "$390.00",
+   "runningTotal": "$975.00"
+  },
+  {
+   "semester": 5,
+   "balance": "$15,000.00",
+   "interest": "$487.50",
+   "runningTotal": "$1,462.50"
+  },
+  {
+   "semester": 6,
+   "balance": "$18,000.00",
+   "interest": "$585.00",
+   "runningTotal": "$2,047.50"
+  },
+  {
+   "semester": 7,
+   "balance": "$21,000.00",
+   "interest": "$682.50",
+   "runningTotal": "$2,730.00"
+  },
+  {
+   "semester": 8,
+   "balance": "$24,000.00",
+   "interest": "$780.00",
+   "runningTotal": "$3,510.00"
+  }
+ ],
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: which is bigger?",
+    "instructor": "Ask: \"Would you rather pay $412 a month for 6 years or $563 a month for 4 years?\" Take a quick vote with reasons; do not resolve yet.",
+    "students": "Vote and give a reason.",
+    "slide": "$412 a month for 6 years, or $563 a month for 4 years? Vote and explain."
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Three offers on a $24,000 car",
+    "instructor": "Introduce the three offers (5.9% for 4 years, 6.4% for 5 years, 7.2% for 6 years; example rates). Write the course PMT formula and identify P_0, r, n, t for Offer A together.",
+    "students": "Identify the values and compute Offer A's payment ($562.54).",
+    "prompts": [
+     "How many payments are in Offer A?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Compare the offers",
+    "instructor": "Groups of three each compute one offer's payment, total paid, and interest, then share. Open \"car-three-offers\" to confirm.",
+    "students": "Offer A: $562.54, $27,001.92, $3,001.92. Offer B: $468.46, $28,107.60, $4,107.60. Offer C: $411.48, $29,626.56, $5,626.56.",
+    "demo": "car-three-offers"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "Payment vs total cost; working backward",
+    "instructor": "Return to the opener vote. Summarize: longer term, lower payment, more interest (Offer C costs $2,624.64 more than Offer A). Then solve for P_0: a $450 budget at 6.4% for 5 years supports about $23,054.06.",
+    "students": "Write a one-sentence rule for comparing loans; follow the solving steps.",
+    "demo": "max-loan-for-payment"
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn",
+    "instructor": "Assign the check-for-understanding loan and one item from gf-025.",
+    "students": "Find the payment for $18,000 at 6.9% for 5 years ($355.57) and the total interest ($3,334.20)."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: which is bigger?",
+    "instructor": "Same vote as the 50-minute opener.",
+    "students": "Vote and give a reason."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Three offers on a $24,000 car",
+    "instructor": "Introduce the offers and the PMT formula; compute Offer A together.",
+    "students": "Compute Offer A ($562.54)."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Compare the offers",
+    "instructor": "Groups of three each compute one offer, then share and confirm with \"car-three-offers\".",
+    "students": "Fill the comparison table; Offer C costs $2,624.64 more in interest than Offer A, while its payment is $151.06 lower.",
+    "demo": "car-three-offers"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Mortgages: 15 years vs 30 years",
+    "instructor": "Open \"mortgage-15-vs-30\" ($280,000; 6.25% for 30 years vs 5.65% for 15 years; example rates). Discuss the trade-off and other factors in a home decision.",
+    "students": "Record payments ($1,724.01 vs $2,310.18) and interest ($340,643.60 vs $135,832.40); the 15-year loan saves $204,811.20.",
+    "demo": "mortgage-15-vs-30"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Working backward, then worksheet practice",
+    "instructor": "First 8 minutes: solve for P_0 with a $450 budget (about $23,054.06) and discuss the down payment needed for a $28,000 car. Optional 5-minute example (CR-04): run \"student-loan-semesters\". Remaining time: gf-028 problems.",
+    "students": "Solve for P_0; if the optional example is used, record the semester-4 interest ($390.00) and the 8-semester total ($3,510.00).",
+    "demo": "max-loan-for-payment"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Spot the error",
+    "instructor": "Show a classmate's Offer B payment of −$340.46. Ask what went wrong.",
+    "students": "Identify the missing negative sign in the exponent."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find the monthly payment on $18,000 at 6.9% for 5 years, and the total interest.",
+   "answer": "$355.57 per month; total interest $3,334.20."
+  },
+  {
+   "prompt": "Offer C has the lowest monthly payment. Is it the cheapest loan? Explain with numbers.",
+   "answer": "No. Its interest is $5,626.56, compared with $3,001.92 for Offer A."
+  },
+  {
+   "prompt": "You can afford $450 a month for 5 years at 6.4%. About how much can you borrow?",
+   "answer": "About $23,054.06."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A $30,000 loan is offered at 6.0% for 5 years or at 6.6% for 6 years. Find each monthly payment.",
+   "answer": "5-year: $579.98. 6-year: $505.73."
+  },
+  {
+   "prompt": "Find the total interest for each offer.",
+   "answer": "5-year: $4,798.80. 6-year: $6,412.56."
+  },
+  {
+   "prompt": "Which would you choose, and why? (One sentence; either answer can be justified.)",
+   "answer": "Any answer that weighs the lower payment against the higher total interest."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "For a 72-month loan at 7.2%, write r/n and nt. For a 30-year mortgage, how many payments?"
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three Offer B solutions, each with one error: positive exponent (−$340.46); payment × 60 reported as interest ($28,107.60); t = 60 with n = 12. Students fix each one; the correct payment is $468.46."
+   },
+   {
+    "type": "Course worksheet practice",
+    "minutes": 8,
+    "text": "Pairs complete selected gf-025 items; one partner computes, the other checks with the \"amortizes to zero\" idea in Finance Studio."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-025",
+   "note": "Loans (Cars Only) Practice"
+  },
+  {
+   "resource": "gf-028",
+   "note": "Loans Problems and Solving"
+  }
+ ],
+ "accessibility": [
+  "The offer comparison is a data table with row headers (Offer A, B, C), not a color-coded chart.",
+  "Bar charts of interest use labels on each bar and a text summary.",
+  "Money values are read with units; negative values are announced as \"negative\".",
+  "Students who cannot see the projector get the same comparison table in Student mode on their own device."
+ ],
+ "note105T": "Negative exponents and confusing total paid with interest are the most common errors; see the error-analysis activity and the Gate 3 intervention (T-01).",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-F2": "Understand how loans (ex. cars, student loans, mortgages) are applied and how to rationalize financial options.",
+  "GF-F3": "Apply algebraic techniques to solve for unknown quantities, for example, regular payment and the future values of annuities or loans.",
+  "GF-E5": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:",
+  "GF-L4": "In particular, students will be able to apply linear growth models to simple interest finance problems, for example:"
+ },
+ "resources": [
+  "gf-025",
+  "gf-028",
+  "gf-029",
+  "pt-001",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 31
+ },
+ "mathChecks": [
+  {
+   "id": "GF09-OAP",
+   "quantity": "Offer A: monthly payment (5.9%, 4 years)",
+   "value": "$562.54",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes 48 payments to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-OAT",
+   "quantity": "Offer A: total paid with the rounded payment",
+   "value": "$27,001.92",
+   "computedBy": "PMT × n × t",
+   "checkedBy": "sum of 48 payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-OAI",
+   "quantity": "Offer A: total interest",
+   "value": "$3,001.92",
+   "computedBy": "total − 24,000",
+   "checkedBy": "sum − 24,000",
+   "passed": true
+  },
+  {
+   "id": "GF09-OBP",
+   "quantity": "Offer B: monthly payment (6.4%, 5 years)",
+   "value": "$468.46",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes 60 payments to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-OBT",
+   "quantity": "Offer B: total paid with the rounded payment",
+   "value": "$28,107.60",
+   "computedBy": "PMT × n × t",
+   "checkedBy": "sum of 60 payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-OBI",
+   "quantity": "Offer B: total interest",
+   "value": "$4,107.60",
+   "computedBy": "total − 24,000",
+   "checkedBy": "sum − 24,000",
+   "passed": true
+  },
+  {
+   "id": "GF09-OCP",
+   "quantity": "Offer C: monthly payment (7.2%, 6 years)",
+   "value": "$411.48",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes 72 payments to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-OCT",
+   "quantity": "Offer C: total paid with the rounded payment",
+   "value": "$29,626.56",
+   "computedBy": "PMT × n × t",
+   "checkedBy": "sum of 72 payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-OCI",
+   "quantity": "Offer C: total interest",
+   "value": "$5,626.56",
+   "computedBy": "total − 24,000",
+   "checkedBy": "sum − 24,000",
+   "passed": true
+  },
+  {
+   "id": "GF09-DIFF",
+   "quantity": "Interest: offer C minus offer A",
+   "value": "$2,624.64",
+   "computedBy": "difference of totals",
+   "checkedBy": "difference of sums",
+   "passed": true
+  },
+  {
+   "id": "GF09-PDIFF",
+   "quantity": "Monthly payment: offer A minus offer C",
+   "value": "$151.06",
+   "computedBy": "difference of rounded payments",
+   "checkedBy": "difference of unrounded payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-M30P",
+   "quantity": "Mortgage $280,000, 30 years at 6.25%: payment",
+   "value": "$1,724.01",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-M30T",
+   "quantity": "Mortgage 30 years: total paid",
+   "value": "$620,643.60",
+   "computedBy": "PMT × n × t",
+   "checkedBy": "sum of payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-M30I",
+   "quantity": "Mortgage 30 years: total interest",
+   "value": "$340,643.60",
+   "computedBy": "total − 280,000",
+   "checkedBy": "sum − 280,000",
+   "passed": true
+  },
+  {
+   "id": "GF09-M15P",
+   "quantity": "Mortgage $280,000, 15 years at 5.65%: payment",
+   "value": "$2,310.18",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-M15T",
+   "quantity": "Mortgage 15 years: total paid",
+   "value": "$415,832.40",
+   "computedBy": "PMT × n × t",
+   "checkedBy": "sum of payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-M15I",
+   "quantity": "Mortgage 15 years: total interest",
+   "value": "$135,832.40",
+   "computedBy": "total − 280,000",
+   "checkedBy": "sum − 280,000",
+   "passed": true
+  },
+  {
+   "id": "GF09-MD",
+   "quantity": "Mortgage: interest saved by the 15-year loan",
+   "value": "$204,811.20",
+   "computedBy": "difference of interest",
+   "checkedBy": "difference of payment sums",
+   "passed": true
+  },
+  {
+   "id": "GF09-MPD",
+   "quantity": "Mortgage: extra monthly payment for the 15-year loan",
+   "value": "$586.17",
+   "computedBy": "difference of rounded payments",
+   "checkedBy": "difference of unrounded payments",
+   "passed": true
+  },
+  {
+   "id": "GF09-AF",
+   "quantity": "Largest loan with a $450 payment, 6.4%, 5 years",
+   "value": "$23,054.06",
+   "computedBy": "solve the loan formula for P_0",
+   "checkedBy": "bisection on the payment formula",
+   "passed": true
+  },
+  {
+   "id": "GF09-SL1",
+   "quantity": "Student loan: interest in semester 1 ($3,000 at 6.5% for half a year)",
+   "value": "$97.50",
+   "computedBy": "I = P_0·r·t",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF09-SL4",
+   "quantity": "Student loan: interest in semester 4 (balance $12,000)",
+   "value": "$390.00",
+   "computedBy": "I = P_0·r·t",
+   "checkedBy": "4 × semester-1 interest",
+   "passed": true
+  },
+  {
+   "id": "GF09-SLT",
+   "quantity": "Student loan: total interest over 8 semesters",
+   "value": "$3,510.00",
+   "computedBy": "running total",
+   "checkedBy": "97.50 × (1 + 2 + … + 8)",
+   "passed": true
+  },
+  {
+   "id": "GF09-CP",
+   "quantity": "Check: $18,000 at 6.9% for 5 years, monthly payment",
+   "value": "$355.57",
+   "computedBy": "course loan formula",
+   "checkedBy": "payment that amortizes to zero (bisection)",
+   "passed": true
+  },
+  {
+   "id": "GF09-CT",
+   "quantity": "Check: total interest on that loan",
+   "value": "$3,334.20",
+   "computedBy": "PMT·n·t − P_0",
+   "checkedBy": "sum of payments − P_0",
+   "passed": true
+  },
+  {
+   "id": "GF09-XP1",
+   "quantity": "Exit: $30,000 at 6.0% for 5 years, payment",
+   "value": "$579.98",
+   "computedBy": "formula",
+   "checkedBy": "bisection on amortization",
+   "passed": true
+  },
+  {
+   "id": "GF09-XP2",
+   "quantity": "Exit: $30,000 at 6.6% for 6 years, payment",
+   "value": "$505.73",
+   "computedBy": "formula",
+   "checkedBy": "bisection on amortization",
+   "passed": true
+  },
+  {
+   "id": "GF09-XI1",
+   "quantity": "Exit: total interest, 5-year offer",
+   "value": "$4,798.80",
+   "computedBy": "PMT·60 − 30,000",
+   "checkedBy": "sum",
+   "passed": true
+  },
+  {
+   "id": "GF09-XI2",
+   "quantity": "Exit: total interest, 6-year offer",
+   "value": "$6,412.56",
+   "computedBy": "PMT·72 − 30,000",
+   "checkedBy": "sum",
+   "passed": true
+  },
+  {
+   "id": "GF09-W1",
+   "quantity": "Wrong: positive exponent in the loan formula (offer B)",
+   "value": "−$340.46",
+   "computedBy": "formula with +nt",
+   "checkedBy": "algebraic rearrangement",
+   "passed": true
+  },
+  {
+   "id": "GF09-W2",
+   "quantity": "Wrong: total interest = payment × months (offer B)",
+   "value": "$28,107.60",
+   "computedBy": "PMT × 60",
+   "checkedBy": "sum",
+   "passed": true
+  }
+ ]
+}

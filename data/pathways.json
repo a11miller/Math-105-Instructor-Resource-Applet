@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "rules": {
+  "required": [
+   "GF"
+  ],
+  "oneOf": [
+   "ST",
+   "PR"
+  ],
+  "minUnits": 3,
+  "recommendedMax": 4,
+  "fiveUnitWarning": true,
+  "lockedWhenSelected": {
+   "VA": [
+    "VA-06"
+   ]
+  }
+ },
+ "defaults": {
+  "meetings50": 42,
+  "meetings75": 28,
+  "introDays": 1,
+  "midterms": 1,
+  "reviewDays": 2,
+  "tHourMinutes": 50
+ },
+ "practiceEvery": 2,
+ "compactPairs": [
+  [
+   "GF-01",
+   "GF-02"
+  ],
+  [
+   "ST-02",
+   "ST-03"
+  ],
+  [
+   "PR-01",
+   "PR-02"
+  ],
+  [
+   "VA-05",
+   "VA-06"
+  ],
+  [
+   "FD-02",
+   "FD-03"
+  ]
+ ],
+ "switchable": {
+  "optional": [
+   "GF-10"
+  ],
+  "encouraged": [
+   "VA-08"
+  ]
+ },
+ "messages": {
+  "needStatsOrProb": "Add Statistics or Probability. Every section teaches at least one of them.",
+  "needThree": "Choose at least three units: Growth Models and Personal Finance, Statistics or Probability, and at least one more.",
+  "fiveUnits": "Five units are discouraged. They need about 28 seventy-five-minute meetings even in compact form (about 24 are available), or 53 fifty-minute meetings at standard pacing (about 38 are available).",
+  "vaLocked": "Huntington-Hill (VA-06) is taught whenever Voting and Apportionment is selected."
+ },
+ "orderSuggestions": [
+  "Within Growth Models and Personal Finance: linear, then exponential, then finance.",
+  "Within Voting and Apportionment: voting (VA-01 to VA-03), then apportionment (VA-04 to VA-07), then districts (VA-08).",
+  "Within Fair Division: FD-01 first; continuous methods (FD-02, FD-03) before discrete methods (FD-04, FD-05).",
+  "There are no mathematical prerequisites between units. If both Statistics and Probability are taught, either order works."
+ ],
+ "longBlockGuidance": "Version 1 does not build once-weekly calendars. For a meeting of about 155 minutes, run two 75-minute plans with a break, or one 75-minute plan, a practice day, and a 25-minute review."
+}

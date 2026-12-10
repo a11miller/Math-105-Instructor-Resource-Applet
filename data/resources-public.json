@@ -1,0 +1,2260 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "note": "Only Publicly usable and Publicly referenceable records. No file paths. Instructor-only items are kept on the instructor-only Blackboard page.",
+ "resources": [
+  {
+   "id": "gen-001",
+   "title": "Math 105 and Math 105E/105T Explained",
+   "unit": "GEN",
+   "subtopics": [
+    "Course formats",
+    "Math 105E/T support hour"
+   ],
+   "type": "Course information (official)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-002",
+   "title": "Report of the General Education Mathematics (GEM) Working Group, Fall 2023",
+   "unit": "GEN",
+   "subtopics": [
+    "Course purpose",
+    "Topic requirements",
+    "OER and MyOpenMath"
+   ],
+   "type": "Course information (official)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3",
+    "OBJ-4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-003",
+   "title": "General Education Mathematics Learning Objectives with Narrative (D2)",
+   "unit": "GEN",
+   "subtopics": [
+    "Course objectives"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "OBJ-1",
+    "OBJ-2",
+    "OBJ-3",
+    "OBJ-4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-004",
+   "title": "Summary of broad learning outcomes",
+   "unit": "GEN",
+   "subtopics": [
+    "Broad outcomes"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "BO-GF-1",
+    "BO-GF-2",
+    "BO-GF-3",
+    "BO-ST-1",
+    "BO-ST-2",
+    "BO-ST-3",
+    "BO-ST-4",
+    "BO-PR-1",
+    "BO-PR-2",
+    "BO-PR-3",
+    "BO-VA-1",
+    "BO-VA-2",
+    "BO-VA-3",
+    "BO-VA-4",
+    "BO-VA-5",
+    "BO-FD-1",
+    "BO-FD-2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-005",
+   "title": "Alignment of Math 105 outcomes to Core CMAR outcomes",
+   "unit": "GEN",
+   "subtopics": [
+    "Core curriculum alignment"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-006",
+   "title": "Learning Outcomes: Growth Models and Personal Finance",
+   "unit": "GF",
+   "subtopics": [
+    "All Growth/Finance subtopics"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-007",
+   "title": "Learning Outcomes: Introduction to Statistics",
+   "unit": "ST",
+   "subtopics": [
+    "All Statistics subtopics"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-008",
+   "title": "Learning Outcomes: Introduction to Probability",
+   "unit": "PR",
+   "subtopics": [
+    "All Probability subtopics"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-009",
+   "title": "Learning Outcomes: Voting and Apportionment",
+   "unit": "VA",
+   "subtopics": [
+    "All Voting/Apportionment subtopics",
+    "Gerrymandering"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-010",
+   "title": "Learning Outcomes: Fair Division Methods",
+   "unit": "FD",
+   "subtopics": [
+    "All Fair Division subtopics"
+   ],
+   "type": "Learning-outcome document",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-011",
+   "title": "Math 105 Common Course Content (textbook section map)",
+   "unit": "GEN",
+   "subtopics": [
+    "Textbook sections by unit"
+   ],
+   "type": "Course information (official)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gen-018",
+   "title": "Math in Society home page (link)",
+   "unit": "OER",
+   "subtopics": [
+    "Textbook"
+   ],
+   "type": "Technology instructions",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "public-link",
+   "url": "https://www.opentextbookstore.com/mathinsociety/",
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "gen-019",
+   "title": "OpenStax Contemporary Mathematics (link)",
+   "unit": "OER",
+   "subtopics": [
+    "Textbook"
+   ],
+   "type": "Technology instructions",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "public-link",
+   "url": "https://openstax.org/details/books/contemporary-mathematics",
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "gen-021",
+   "title": "[How To] Import MyOpenMath into Blackboard",
+   "unit": "GEN",
+   "subtopics": [
+    "MyOpenMath setup",
+    "Blackboard"
+   ],
+   "type": "Technology instructions",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "gen-022",
+   "title": "[How To] Sign up for MyOpenMath",
+   "unit": "GEN",
+   "subtopics": [
+    "MyOpenMath setup"
+   ],
+   "type": "Technology instructions",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "gen-023",
+   "title": "Contract grading rubric for projects",
+   "unit": "MULTI",
+   "subtopics": [
+    "Project assessment"
+   ],
+   "type": "Rubric",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "OBJ-1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "oer-001",
+   "title": "Math in Society (David Lippman), open textbook",
+   "unit": "OER",
+   "subtopics": [
+    "Voting",
+    "Apportionment",
+    "Fair Division",
+    "Growth Models",
+    "Finance",
+    "Statistics",
+    "Probability"
+   ],
+   "type": "Open textbook",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "VA-G1",
+    "VA-G2",
+    "VA-G3",
+    "VA-G4"
+   ],
+   "availability": "public-link",
+   "url": "https://www.opentextbookstore.com/mathinsociety/",
+   "imageOnly": false,
+   "lessons": [
+    "GF-01",
+    "GF-04",
+    "GF-08",
+    "GF-09",
+    "VA-01",
+    "VA-02",
+    "VA-04",
+    "VA-05",
+    "VA-06",
+    "VA-08",
+    "FD-01",
+    "FD-02",
+    "FD-04"
+   ],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "oer-002",
+   "title": "Contemporary Mathematics (OpenStax), free textbook",
+   "unit": "OER",
+   "subtopics": [
+    "Ch. 6 Money and Personal Finance",
+    "Ch. 7 Probability",
+    "Ch. 8 Statistics",
+    "Ch. 11 Voting and Apportionment"
+   ],
+   "type": "Open textbook",
+   "audience": "Instructor-facing",
+   "outcomeIds": [],
+   "availability": "public-link",
+   "url": "https://openstax.org/details/books/contemporary-mathematics",
+   "imageOnly": false,
+   "lessons": [
+    "ST-01"
+   ],
+   "status": "Publicly usable"
+  },
+  {
+   "id": "pt-001",
+   "title": "PreTeXt notes (SCORM): Growth Models and Personal Finance",
+   "unit": "GF",
+   "subtopics": [
+    "Linear growth",
+    "Simple interest",
+    "Exponential growth and decay",
+    "Compound interest",
+    "Solving with logarithms",
+    "Loans and home loans"
+   ],
+   "type": "Lecture notes (accessible, PreTeXt)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L1",
+    "GF-L2",
+    "GF-L3",
+    "GF-L4",
+    "GF-E1",
+    "GF-E2",
+    "GF-E3",
+    "GF-E4",
+    "GF-E5",
+    "GF-F2",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-01",
+    "GF-02",
+    "GF-04",
+    "GF-05",
+    "GF-06",
+    "GF-07",
+    "GF-09"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pt-002",
+   "title": "PreTeXt notes (SCORM): Statistics",
+   "unit": "ST",
+   "subtopics": [
+    "Describing data",
+    "Normal distribution",
+    "Empirical Rule",
+    "z-scores"
+   ],
+   "type": "Lecture notes (accessible, PreTeXt)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-D2",
+    "ST-M1",
+    "ST-M3",
+    "ST-N1",
+    "ST-N2",
+    "ST-I5"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-01",
+    "ST-02",
+    "ST-03",
+    "ST-04",
+    "ST-05",
+    "ST-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pt-003",
+   "title": "PreTeXt notes (SCORM): Probability",
+   "unit": "PR",
+   "subtopics": [
+    "Counting",
+    "Intro probability",
+    "Complements",
+    "OR",
+    "Conditional",
+    "AND",
+    "Permutations/combinations",
+    "Expected value"
+   ],
+   "type": "Lecture notes (accessible, PreTeXt)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-C1",
+    "PR-C2",
+    "PR-C3",
+    "PR-P1",
+    "PR-P2",
+    "PR-P3",
+    "PR-P4",
+    "PR-P5",
+    "PR-P6",
+    "PR-P7",
+    "PR-P8"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-01",
+    "PR-02",
+    "PR-03",
+    "PR-04",
+    "PR-05",
+    "PR-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pt-004",
+   "title": "PreTeXt notes (SCORM): Voting and Apportionment",
+   "unit": "VA",
+   "subtopics": [
+    "Voting methods",
+    "Flaws of voting",
+    "Apportionment methods",
+    "Flaws of apportionment"
+   ],
+   "type": "Lecture notes (accessible, PreTeXt)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V1",
+    "VA-V2",
+    "VA-V3",
+    "VA-V5",
+    "VA-V6",
+    "VA-V7",
+    "VA-A1",
+    "VA-A2",
+    "VA-A3",
+    "VA-A4",
+    "VA-A6",
+    "VA-A7",
+    "VA-A8"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-01",
+    "VA-02",
+    "VA-03",
+    "VA-04",
+    "VA-05",
+    "VA-06",
+    "VA-07",
+    "VA-08"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pt-005",
+   "title": "PreTeXt notes (SCORM): Fair Division",
+   "unit": "FD",
+   "subtopics": [
+    "Fair share",
+    "Divider-Chooser",
+    "Lone Divider",
+    "Adjusted Winner",
+    "Sealed Bids",
+    "Last Diminisher",
+    "Moving Knife"
+   ],
+   "type": "Lecture notes (accessible, PreTeXt)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-B1",
+    "FD-B2",
+    "FD-B3",
+    "FD-C1",
+    "FD-C2",
+    "FD-D1",
+    "FD-D2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-01",
+    "FD-02",
+    "FD-03",
+    "FD-04",
+    "FD-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-001",
+   "title": "Linear Growth Models (guided worksheet)",
+   "unit": "GF",
+   "subtopics": [
+    "Linear growth",
+    "Recursive and explicit forms",
+    "Graphing"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L1",
+    "GF-L2",
+    "GF-L3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-01",
+    "GF-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-004",
+   "title": "Linear Growth and Simple Interest Practice",
+   "unit": "GF",
+   "subtopics": [
+    "Linear growth",
+    "Simple interest"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L2",
+    "GF-L3",
+    "GF-L4",
+    "GF-L4a",
+    "GF-L4c",
+    "GF-L4d"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-01",
+    "GF-02",
+    "GF-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-006",
+   "title": "Simple Interest Growth (exploration)",
+   "unit": "GF",
+   "subtopics": [
+    "Simple interest",
+    "Impact of rate and time"
+   ],
+   "type": "Activity",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L4",
+    "GF-L4a",
+    "GF-L4d"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-009",
+   "title": "Simple Interest Practice (2025)",
+   "unit": "GF",
+   "subtopics": [
+    "Simple interest",
+    "Solving for P, r, t"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L4a",
+    "GF-L4c",
+    "GF-L4d"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-03",
+    "GF-07"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-010",
+   "title": "Exponential Growth Models (guided worksheet)",
+   "unit": "GF",
+   "subtopics": [
+    "Exponential growth",
+    "Recursive and explicit forms"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-E1",
+    "GF-E3",
+    "GF-E4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-04"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-013",
+   "title": "Exponential Growth Practice Problems",
+   "unit": "GF",
+   "subtopics": [
+    "Exponential growth",
+    "Model limitations"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-E2",
+    "GF-E3",
+    "GF-E4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-04",
+    "GF-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-016",
+   "title": "Compound Interest Problems and Examples (Fall 2024 rates)",
+   "unit": "GF",
+   "subtopics": [
+    "Compound interest",
+    "Compounding periods",
+    "Solving for rate"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-E5",
+    "GF-E5a",
+    "GF-E5c",
+    "GF-E5d"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-019",
+   "title": "Compound Interest and Solving",
+   "unit": "GF",
+   "subtopics": [
+    "Compound interest",
+    "Solving for P, r, t",
+    "Logarithms"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L4c",
+    "GF-E4",
+    "GF-E5c",
+    "GF-E5d"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-05",
+    "GF-06",
+    "GF-07",
+    "T-01"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-021",
+   "title": "Annuities and Saving",
+   "unit": "GF",
+   "subtopics": [
+    "Annuities",
+    "Retirement saving",
+    "Employer match"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-F1",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-08",
+    "T-01"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-024",
+   "title": "Annuities and Methods of Saving (handwritten notes)",
+   "unit": "GF",
+   "subtopics": [
+    "Annuities"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-F1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-025",
+   "title": "Loans (Cars Only) Practice",
+   "unit": "GF",
+   "subtopics": [
+    "Car loans",
+    "Down payments",
+    "Solving for amount financed"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-F2",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-09",
+    "T-01"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-028",
+   "title": "Loans Problems and Solving (car and mortgage)",
+   "unit": "GF",
+   "subtopics": [
+    "Car loans",
+    "Mortgages",
+    "Total interest",
+    "Affordability ranges"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-F2",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-09"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-029",
+   "title": "Growth Models and Personal Finance Formula Sheet",
+   "unit": "GF",
+   "subtopics": [
+    "All formulas"
+   ],
+   "type": "Reference sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L1",
+    "GF-E1",
+    "GF-L4",
+    "GF-E5",
+    "GF-F1",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-01",
+    "GF-02",
+    "GF-03",
+    "GF-04",
+    "GF-05",
+    "GF-06",
+    "GF-07",
+    "GF-08",
+    "GF-09",
+    "GF-10",
+    "T-01"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-030",
+   "title": "The Credit Card Trap (in-class spreadsheet lab)",
+   "unit": "GF",
+   "subtopics": [
+    "Credit cards",
+    "Minimum payments"
+   ],
+   "type": "Activity",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-F4",
+    "GF-F4a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "GF-10"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-031",
+   "title": "Credit Card Trap example spreadsheet",
+   "unit": "GF",
+   "subtopics": [
+    "Credit cards",
+    "Minimum payments"
+   ],
+   "type": "Demonstration",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-F4",
+    "GF-F4a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-032",
+   "title": "More Solving with interest formulas (handwritten, 2022)",
+   "unit": "GF",
+   "subtopics": [
+    "Solving",
+    "Logarithms"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-E5c"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-033",
+   "title": "Intro to Exponential Growth (handwritten, 2021)",
+   "unit": "GF",
+   "subtopics": [
+    "Linear vs exponential"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-E1",
+    "GF-E2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-034",
+   "title": "Solving for rate: overview example (handwritten)",
+   "unit": "GF",
+   "subtopics": [
+    "Solving for rate"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-L3",
+    "GF-E5c"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-035",
+   "title": "Solving for time with logarithms (handwritten)",
+   "unit": "GF",
+   "subtopics": [
+    "Solving for time",
+    "Logarithms"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-E4",
+    "GF-E5c"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-036",
+   "title": "More Solving (handwritten, Fall 2024, two versions)",
+   "unit": "GF",
+   "subtopics": [
+    "Solving for time",
+    "Logarithms"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "GF-E4",
+    "GF-E5c"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-048",
+   "title": "Personal Finance Project (saving, profession, car, house)",
+   "unit": "GF",
+   "subtopics": [
+    "Compound interest",
+    "Annuities",
+    "Car loans",
+    "Mortgages",
+    "Affordability"
+   ],
+   "type": "Project",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-E5",
+    "GF-E5d",
+    "GF-F1",
+    "GF-F2",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-049",
+   "title": "Personal Finance Project (instructor variant)",
+   "unit": "GF",
+   "subtopics": [
+    "Finance project"
+   ],
+   "type": "Project",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-E5",
+    "GF-F1",
+    "GF-F2",
+    "GF-F3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "gf-051",
+   "title": "Exam Review: Personal Finance",
+   "unit": "GF",
+   "subtopics": [
+    "Sales tax",
+    "Simple interest",
+    "Compound interest",
+    "Annuities",
+    "Loans"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "GF-L4",
+    "GF-E5",
+    "GF-F1",
+    "GF-F2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-003",
+   "title": "Data Representations and Central Tendency (2022)",
+   "unit": "ST",
+   "subtopics": [
+    "Histograms",
+    "Mean, median, mode"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-D2",
+    "ST-M1a",
+    "ST-M2",
+    "ST-I1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-01",
+    "ST-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-005",
+   "title": "Measures of Central Tendency (2007 Patriots points)",
+   "unit": "ST",
+   "subtopics": [
+    "Mean, median, mode",
+    "Population vs sample"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-D1",
+    "ST-M1a",
+    "ST-M3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-007",
+   "title": "Measures of Center with Five-Number Summary (Great Danes)",
+   "unit": "ST",
+   "subtopics": [
+    "Mean, median, mode",
+    "Range, mid-range",
+    "Five-number summary",
+    "Box plot"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-D1",
+    "ST-D2",
+    "ST-M1a",
+    "ST-M1b",
+    "ST-M1c",
+    "ST-M4",
+    "ST-I2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-009",
+   "title": "Standard Deviation Worksheet (2018 Patriots home vs road)",
+   "unit": "ST",
+   "subtopics": [
+    "Standard deviation",
+    "Comparing data sets"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-M1d",
+    "ST-M3",
+    "ST-I3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-04"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-011",
+   "title": "Standard Deviation Practice with Empirical Rule (box office 2012 vs 2022)",
+   "unit": "ST",
+   "subtopics": [
+    "Standard deviation",
+    "Empirical Rule",
+    "Comparing data sets"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-M1d",
+    "ST-N1",
+    "ST-I3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-04",
+    "ST-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-013",
+   "title": "The Shapes of Distributions (informational handout)",
+   "unit": "ST",
+   "subtopics": [
+    "Distribution shapes",
+    "Skew"
+   ],
+   "type": "Reference sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-I1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-01"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-018",
+   "title": "Normal Distribution Practice (minor-league attendance)",
+   "unit": "ST",
+   "subtopics": [
+    "Empirical Rule"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-N1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-05",
+    "ST-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-020",
+   "title": "Working with the Normal Distribution (Route 495 speeds, Instagram time)",
+   "unit": "ST",
+   "subtopics": [
+    "Empirical Rule",
+    "z-scores",
+    "Percentiles"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-N1",
+    "ST-N2",
+    "ST-I5"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-05",
+    "ST-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-025",
+   "title": "Box and Whisker Plot Worksheet",
+   "unit": "ST",
+   "subtopics": [
+    "Box plots",
+    "Comparing spread"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-M2",
+    "ST-I2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-026",
+   "title": "Intro to Statistics (handwritten lecture notes, 2023)",
+   "unit": "ST",
+   "subtopics": [
+    "Mean, median, mode"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "ST-M1a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-027",
+   "title": "Shapes of Distributions (handwritten lecture notes, 2023)",
+   "unit": "ST",
+   "subtopics": [
+    "Distribution shapes"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "ST-I1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-028",
+   "title": "Empirical Rule and z-scores (handwritten lecture notes, 2023)",
+   "unit": "ST",
+   "subtopics": [
+    "Empirical Rule",
+    "z-scores"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "ST-N1",
+    "ST-N2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-029",
+   "title": "Intro to Statistics (handwritten in-class notes, Fall 2024, two sections)",
+   "unit": "ST",
+   "subtopics": [
+    "Mean",
+    "Data sets"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "ST-D1",
+    "ST-M1a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-038",
+   "title": "Statistics Project with rubric (Fall 2025)",
+   "unit": "ST",
+   "subtopics": [
+    "Comparing two data sets",
+    "Full descriptive analysis"
+   ],
+   "type": "Project",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-D1",
+    "ST-D2",
+    "ST-M1",
+    "ST-M3",
+    "ST-M4",
+    "ST-I3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-041",
+   "title": "Exam Review: Statistics",
+   "unit": "ST",
+   "subtopics": [
+    "Center",
+    "Five-number summary",
+    "Frequency tables",
+    "Normal distribution"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "ST-M1",
+    "ST-M2",
+    "ST-D2",
+    "ST-N1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "ST-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "st-042",
+   "title": "Measures of center and quartiles with movie lengths (handwritten, Spring 2023)",
+   "unit": "ST",
+   "subtopics": [
+    "Mean, median, mode",
+    "Range, mid-range",
+    "Quartiles"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "ST-M1a",
+    "ST-M1b",
+    "ST-M1c"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-001",
+   "title": "Counting and Probability open notes (typed, March 2023)",
+   "unit": "PR",
+   "subtopics": [
+    "Counting",
+    "Probability",
+    "Complements",
+    "OR",
+    "Conditional",
+    "AND"
+   ],
+   "type": "Lecture notes",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-C1",
+    "PR-C2",
+    "PR-C3",
+    "PR-P2",
+    "PR-P3",
+    "PR-P4",
+    "PR-P5",
+    "PR-P6"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-01",
+    "PR-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-002",
+   "title": "Intro to Counting Methods (handwritten)",
+   "unit": "PR",
+   "subtopics": [
+    "Fundamental counting principle"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "PR-C1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [
+    "PR-01",
+    "PR-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-003",
+   "title": "Intro to Probability (handwritten)",
+   "unit": "PR",
+   "subtopics": [
+    "Sample space",
+    "Events"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "PR-P1",
+    "PR-P2",
+    "PR-P3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [
+    "PR-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-005",
+   "title": "Conditional and AND Probability (handwritten)",
+   "unit": "PR",
+   "subtopics": [
+    "Conditional",
+    "AND"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "PR-P4c",
+    "PR-P4d",
+    "PR-P6"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-006",
+   "title": "Probability with Permutations and Combinations (handwritten)",
+   "unit": "PR",
+   "subtopics": [
+    "Counting in probability"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "PR-P7"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [
+    "PR-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-007",
+   "title": "Expected Value (handwritten)",
+   "unit": "PR",
+   "subtopics": [
+    "Expected value"
+   ],
+   "type": "Lecture notes (handwritten)",
+   "audience": "Instructor-facing",
+   "outcomeIds": [
+    "PR-P8",
+    "PR-P8a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": true,
+   "lessons": [
+    "PR-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-008",
+   "title": "Counting Practice",
+   "unit": "PR",
+   "subtopics": [
+    "FCP",
+    "Permutations",
+    "Combinations"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-C1",
+    "PR-C2",
+    "PR-C3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-01",
+    "PR-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-010",
+   "title": "Credit-card survey contingency table example",
+   "unit": "PR",
+   "subtopics": [
+    "Contingency tables",
+    "Complements",
+    "OR",
+    "AND"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4a",
+    "PR-P4b",
+    "PR-P4c",
+    "PR-P4e"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-04",
+    "PR-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-011",
+   "title": "Intro to Probability Practice (special dice)",
+   "unit": "PR",
+   "subtopics": [
+    "Sample space",
+    "Theoretical probability"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P2",
+    "PR-P3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-013",
+   "title": "NOT, OR, AND, and Conditional Probabilities (with counting, 2024)",
+   "unit": "PR",
+   "subtopics": [
+    "Complements",
+    "OR",
+    "AND",
+    "Conditional",
+    "Contingency tables"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4",
+    "PR-P4e",
+    "PR-P5",
+    "PR-P6",
+    "PR-P7"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-05",
+    "PR-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-014",
+   "title": "NOT, OR, AND, and Conditional Probabilities (no counting, 2025)",
+   "unit": "PR",
+   "subtopics": [
+    "Complements",
+    "OR",
+    "AND",
+    "Conditional",
+    "Contingency tables"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4",
+    "PR-P4e",
+    "PR-P5",
+    "PR-P6"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-04",
+    "PR-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-016",
+   "title": "OR Probabilities (OpenStax enrollment table)",
+   "unit": "PR",
+   "subtopics": [
+    "OR",
+    "Mutually exclusive"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4b",
+    "PR-P4e",
+    "PR-P5"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-04"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-018",
+   "title": "Probability Practice 1",
+   "unit": "PR",
+   "subtopics": [
+    "Theoretical probability",
+    "Counting"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P3",
+    "PR-C2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-020",
+   "title": "Probability Practice 2",
+   "unit": "PR",
+   "subtopics": [
+    "AND",
+    "With/without replacement",
+    "Conditional"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4c",
+    "PR-P4d",
+    "PR-P6"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-022",
+   "title": "Probability Practice 3 (combinations in probability)",
+   "unit": "PR",
+   "subtopics": [
+    "Probability with combinations"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P7"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-023",
+   "title": "Probability Practice Review (tables and figure)",
+   "unit": "PR",
+   "subtopics": [
+    "Contingency tables",
+    "Mixed review"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P4",
+    "PR-P4e",
+    "PR-C2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-024",
+   "title": "Standard Deck of Cards reference",
+   "unit": "PR",
+   "subtopics": [
+    "Card sample space"
+   ],
+   "type": "Reference sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "PR-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-031",
+   "title": "Probability Project: expected value and gambling",
+   "unit": "PR",
+   "subtopics": [
+    "Expected value"
+   ],
+   "type": "Project",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P3",
+    "PR-P8",
+    "PR-P8a"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "pr-032",
+   "title": "Exam Review: Probability",
+   "unit": "PR",
+   "subtopics": [
+    "Sample spaces",
+    "Mixed probability"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "PR-P2",
+    "PR-P4",
+    "PR-C2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-001",
+   "title": "Voting Methods (guided worksheet)",
+   "unit": "VA",
+   "subtopics": [
+    "Preference tables",
+    "Plurality",
+    "Borda",
+    "Plurality with Elimination",
+    "Pairwise Comparison"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V1",
+    "VA-V2",
+    "VA-V3",
+    "VA-V4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-01",
+    "VA-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-003",
+   "title": "Voting Methods Groupwork (professors re-vote, 2021)",
+   "unit": "VA",
+   "subtopics": [
+    "Voting methods"
+   ],
+   "type": "Activity",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V1",
+    "VA-V2",
+    "VA-V3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-005",
+   "title": "Voting Methods Practice Problems (with fairness questions)",
+   "unit": "VA",
+   "subtopics": [
+    "Borda",
+    "Fairness criteria"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V2",
+    "VA-V6"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-02",
+    "VA-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-007",
+   "title": "Voting Practice (No Fairness), LaTeX 2025",
+   "unit": "VA",
+   "subtopics": [
+    "Plurality",
+    "Plurality with Elimination",
+    "Borda",
+    "Pairwise"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V1",
+    "VA-V2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-01",
+    "VA-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-008",
+   "title": "Flaws of Voting Methods Groupwork (2023)",
+   "unit": "VA",
+   "subtopics": [
+    "Fairness criteria"
+   ],
+   "type": "Activity",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V5",
+    "VA-V6",
+    "VA-V7"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-014",
+   "title": "Apportionment Methods (BSU laptops guided worksheet)",
+   "unit": "VA",
+   "subtopics": [
+    "Standard divisor",
+    "Quotas",
+    "Hamilton",
+    "Jefferson",
+    "Adams",
+    "Webster"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-A1",
+    "VA-A2",
+    "VA-A3",
+    "VA-A4"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-04",
+    "VA-05",
+    "VA-06"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-016",
+   "title": "Flaws of Apportionment Methods worksheet (2023, iPads)",
+   "unit": "VA",
+   "subtopics": [
+    "Quota rule",
+    "Alabama paradox",
+    "Population paradox",
+    "New-states paradox"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-A2a",
+    "VA-A6",
+    "VA-A7",
+    "VA-A8"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-04",
+    "VA-07"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-017",
+   "title": "Flaws of Apportionment Methods guided notes (2024)",
+   "unit": "VA",
+   "subtopics": [
+    "Quota rule",
+    "Paradoxes"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-A2a",
+    "VA-A7"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "VA-07"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "va-024",
+   "title": "Exam Review: Voting and Apportionment",
+   "unit": "VA",
+   "subtopics": [
+    "Voting methods",
+    "Apportionment"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "VA-V2",
+    "VA-V6",
+    "VA-A3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-001",
+   "title": "Intro to Fair Division guided notes (Divider-Chooser, Lone Divider)",
+   "unit": "FD",
+   "subtopics": [
+    "Fair share",
+    "Assumptions",
+    "Divider-Chooser",
+    "Lone Divider"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-B1",
+    "FD-B3",
+    "FD-C1",
+    "FD-C2a",
+    "FD-C2b",
+    "FD-D1"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-01",
+    "FD-02"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-003",
+   "title": "The Last Diminisher Method",
+   "unit": "FD",
+   "subtopics": [
+    "Last Diminisher"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-C2c",
+    "FD-C3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-03"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-004",
+   "title": "The Sealed Bids Method",
+   "unit": "FD",
+   "subtopics": [
+    "Sealed Bids"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-D1",
+    "FD-D2a",
+    "FD-D3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-04"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-006",
+   "title": "The Adjusted Winner Method",
+   "unit": "FD",
+   "subtopics": [
+    "Adjusted Winner",
+    "Fairness properties"
+   ],
+   "type": "Worksheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-B2",
+    "FD-D1",
+    "FD-D2b",
+    "FD-D3"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-008",
+   "title": "Fair Division Practice",
+   "unit": "FD",
+   "subtopics": [
+    "Fair share",
+    "Divider-Chooser",
+    "Lone Divider",
+    "Sealed Bids",
+    "Adjusted Winner"
+   ],
+   "type": "Worksheet (practice)",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-B1",
+    "FD-B3",
+    "FD-C2a",
+    "FD-C2b",
+    "FD-D2a",
+    "FD-D2b"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [
+    "FD-02",
+    "FD-03",
+    "FD-04",
+    "FD-05"
+   ],
+   "status": "Publicly referenceable"
+  },
+  {
+   "id": "fd-012",
+   "title": "Exam Review: Fair Division",
+   "unit": "FD",
+   "subtopics": [
+    "Fair share",
+    "Lone Divider",
+    "Sealed Bids",
+    "Adjusted Winner"
+   ],
+   "type": "Review sheet",
+   "audience": "Student-facing",
+   "outcomeIds": [
+    "FD-B1",
+    "FD-C2",
+    "FD-D2"
+   ],
+   "availability": "instructor-blackboard",
+   "url": null,
+   "imageOnly": false,
+   "lessons": [],
+   "status": "Publicly referenceable"
+  }
+ ]
+}

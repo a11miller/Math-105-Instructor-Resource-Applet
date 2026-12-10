@@ -1,0 +1,545 @@
+{
+ "id": "GF-08",
+ "proto": 2,
+ "representative": "Annuities or regular savings",
+ "title": "Annuities and saving plans",
+ "unit": "GF",
+ "status": "Required",
+ "outcomes": [
+  "GF-F1",
+  "GF-F3"
+ ],
+ "reviewOutcomes": [
+  "GF-E5",
+  "GF-E5a"
+ ],
+ "bigIdea": "A savings annuity is a series of equal deposits that each earn compound interest for a different length of time. Its future value grows far beyond the deposits when time is long, and the same formula can be solved for the deposit needed to reach a goal.",
+ "whyItMatters": "Retirement plans, college savings, and emergency funds are annuities. Students see why starting early matters more than depositing more later, and how to set a monthly amount for a goal (OBJ-1, OBJ-3).",
+ "prerequisites": [
+  "Compound interest P_t = P_0(1 + r/n)^(nt) from GF-06, including r/n and nt",
+  "Converting an annual percent rate to a decimal and dividing by n",
+  "Calculator entry with parentheses around the whole numerator and exponent",
+  "Solving a simple equation by dividing both sides (from GF-07)"
+ ],
+ "prereqLessons": [
+  "GF-06",
+  "GF-07"
+ ],
+ "materials": [
+  {
+   "resource": "gf-021",
+   "use": "Annuities and Saving worksheet for practice"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet (the annuity formula uses P_0 for each deposit)"
+  },
+  {
+   "resource": "oer-001",
+   "use": "Optional reading: Math in Society, Finance chapter, savings annuities"
+  }
+ ],
+ "technology": "Finance Studio savings-annuity presets \"steady-saver\", \"lump-vs-monthly\", \"early-vs-late\", and \"goal-deposit\"; scientific or graphing calculator.",
+ "terms": [
+  "annuity",
+  "deposit (payment into the account)",
+  "future value P_t",
+  "compounding period",
+  "lump sum (one-time deposit)"
+ ],
+ "misconceptions": [
+  {
+   "error": "Treating every deposit as if it earned interest for the whole term.",
+   "why": "Students reuse the compound formula on the total deposits.",
+   "response": "45,000(1.004)^300 = $149,048.07, but the last deposit earns no interest at all. The month-by-month table ($150.00, $300.60, $451.80) shows why the annuity formula is needed."
+  },
+  {
+   "error": "Leaving out the \"− 1\" in the numerator.",
+   "why": "The formula is copied from memory.",
+   "response": "Without it the answer is $124,206.72, which is $37,500.00 too high (that is 150 ÷ 0.004, money never deposited). Test the formula on 3 months: without the −1 it gives $37,951.80 instead of $451.80."
+  },
+  {
+   "error": "Dividing by r instead of r/n.",
+   "why": "The denominator looks like the familiar \"r\".",
+   "response": "That gives $7,225.56, exactly one-twelfth of the correct value and less than the $45,000.00 deposited. Circle every r/n in the formula before substituting."
+  },
+  {
+   "error": "Reporting the future value as the interest earned.",
+   "why": "\"How much did you earn\" is read as \"how much do you have\".",
+   "response": "Interest = future value − total deposits = $41,706.72."
+  },
+  {
+   "error": "Reading P_0 in the annuity formula as a one-time starting balance.",
+   "why": "P_0 means \"starting amount\" elsewhere on the formula sheet.",
+   "response": "On the course formula sheet, P_0 in the annuity formula is the amount of each regular deposit. Label it \"each deposit\" when substituting."
+  }
+ ],
+ "facilitation": [
+  "Which deposit earns the most interest? Which earns none?",
+  "Before calculating, what range must the answer fall in? (More than the deposits, less than the lump sum.)",
+  "Why is the one-time deposit worth more than the same total paid in monthly?",
+  "What would you rather have: start at 22, or start at 32 and deposit more? What would \"more\" need to be?",
+  "Where in the formula do r/n and nt appear, and what does each mean in words?",
+  "Saving for a goal: which variable is unknown, and how do we isolate it?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "steady-saver",
+    "title": "$150 a month at 4.8% for 25 years",
+    "inputs": {
+     "deposit": 150,
+     "r": 0.048,
+     "n": 12,
+     "t": 25
+    },
+    "explore": "Change the years from 5 to 40 and watch deposits vs interest in the stacked bar and table.",
+    "explain": "Shows the first three months step by step, then the formula with every substitution.",
+    "interpret": "\"How much of the $86,706.72 is interest?\" ($41,706.72)",
+    "evaluate": "Predict whether doubling the years doubles the balance, then reveal (it more than doubles)."
+   },
+   {
+    "id": "lump-vs-monthly",
+    "title": "One-time deposit vs monthly deposits",
+    "inputs": {
+     "lump": 45000,
+     "deposit": 150,
+     "r": 0.048,
+     "n": 12,
+     "t": 25
+    },
+    "explore": "Show both balances on one graph.",
+    "explain": "One-time: 45,000(1.004)^300 = $149,048.07. Monthly: $86,706.72.",
+    "interpret": "Why is the lump sum worth more?",
+    "evaluate": "Predict which is larger before revealing."
+   },
+   {
+    "id": "early-vs-late",
+    "title": "Start at 22 or at 32",
+    "inputs": {
+     "deposit": 150,
+     "r": 0.048,
+     "n": 12,
+     "t": [
+      43,
+      33
+     ]
+    },
+    "explore": "Compare 43 years and 33 years of deposits.",
+    "explain": "43 years: $256,689.44 from $77,400.00 deposited; 33 years: $144,713.92 from $59,400.00 deposited.",
+    "interpret": "Starting 10 years earlier adds $111,975.52.",
+    "evaluate": "Predict the difference before revealing."
+   },
+   {
+    "id": "goal-deposit",
+    "title": "Monthly deposit for a goal",
+    "inputs": {
+     "goal": 250000,
+     "r": 0.048,
+     "n": 12,
+     "t": 30
+    },
+    "explore": "Change the goal and years.",
+    "explain": "Solves the annuity formula for the deposit, one step at a time.",
+    "interpret": "\"About $311.66 a month reaches $250,000 in 30 years at 4.8%.\"",
+    "evaluate": "Predict whether a 40-year plan needs about half as much each month, then reveal."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: compound interest",
+    "instructor": "Ask: $45,000 is deposited once at 4.8% compounded monthly. Write the formula with values substituted (do not compute yet). Identify r/n and nt.",
+    "students": "Write 45,000(1 + 0.048/12)^(12·25); identify r/n = 0.004 and nt = 300.",
+    "slide": "One deposit of $45,000 at 4.8% compounded monthly for 25 years. Substitute into P_t = P_0(1 + r/n)^(nt)."
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "Saving a little every month",
+    "instructor": "Pose: \"You save $150 at the end of every month instead.\" Build the first three months on the board: $150.00, $300.60, $451.80. Ask which deposit earns the most interest.",
+    "students": "Follow the table; answer: the first deposit earns the most; the last earns none.",
+    "prompts": [
+     "Why does month 2 end with a little more than $300?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Watch the balance grow",
+    "instructor": "Open Finance Studio \"steady-saver\". Move t from 5 to 40 years with the deposits-vs-interest view. Ask pairs to estimate the 25-year balance before revealing.",
+    "students": "Estimate, then record the 25-year balance ($86,706.72), total deposits ($45,000.00), and interest ($41,706.72).",
+    "demo": "steady-saver"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "The annuity formula",
+    "instructor": "Write the course formula P_t = P_0((1 + r/n)^(nt) − 1)/(r/n), with P_0 labeled \"each deposit\". Substitute for the 25-year plan and model calculator entry. Then solve for the deposit: \"How much each month to reach $250,000 in 30 years?\"",
+    "students": "Substitute and compute $86,706.72; follow the solving steps to get about $311.66 per month.",
+    "prompts": [
+     "What range must the answer be in before we compute?"
+    ]
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn",
+    "instructor": "Assign the check-for-understanding problem and one item from gf-021.",
+    "students": "Compute $100 a month for 10 years at 6% compounded monthly ($16,387.93) and the interest earned ($4,387.93)."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: compound interest",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Substitute; identify r/n and nt."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Saving a little every month",
+    "instructor": "Build months 1–3 ($150.00, $300.60, $451.80). Ask which deposit earns the most and the least interest.",
+    "students": "Follow the table and answer."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Deposits vs interest; one-time vs monthly",
+    "instructor": "Run \"steady-saver\", then \"lump-vs-monthly\". Ask pairs to predict which ends higher before revealing.",
+    "students": "Record $86,706.72 (monthly) and $149,048.07 (one-time); explain the difference in one sentence.",
+    "demo": "lump-vs-monthly"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "The formula and solving for the deposit",
+    "instructor": "Write the course formula with P_0 labeled \"each deposit\"; substitute; model calculator entry. Solve for the deposit for a $250,000 goal in 30 years and check by substituting back.",
+    "students": "Compute $86,706.72; solve for the deposit (about $311.66); check that it gives about $249,997.28."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Early vs late, and worksheet practice",
+    "instructor": "First 8 minutes: \"early-vs-late\" preset as a class discussion. Then pairs work gf-021 problems, with the facilitation prompts while circulating.",
+    "students": "Compare starting at 22 ($256,689.44) and at 32 ($144,713.92); the earlier start adds $111,975.52 while adding only $18,000 in deposits. Then work gf-021.",
+    "demo": "early-vs-late"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Is it reasonable?",
+    "instructor": "Show the answer $7,225.56 (r used instead of r/n). Ask students to judge it without computing, using the reasonableness range.",
+    "students": "Explain why it cannot be right: it is less than the $45,000.00 deposited."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "$100 is deposited at the end of every month for 10 years at 6% compounded monthly. Find the future value and the interest earned.",
+   "answer": "$16,387.93; interest = $4,387.93 (deposits total $12,000)."
+  },
+  {
+   "prompt": "Which earns more interest: $150 deposited monthly for 25 years, or $45,000 deposited once for 25 years? Why?",
+   "answer": "The one-time deposit ($149,048.07), because all of the money earns interest for the full 25 years."
+  },
+  {
+   "prompt": "In P_t = P_0((1 + r/n)^(nt) − 1)/(r/n), what does P_0 stand for in this lesson?",
+   "answer": "The amount of each regular deposit."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "You save $200 at the end of every month for 20 years at 4.2% compounded monthly. Find the future value.",
+   "answer": "$75,026.99"
+  },
+  {
+   "prompt": "How much did you deposit, and how much interest did you earn?",
+   "answer": "Deposits $48,000.00; interest $27,026.99."
+  },
+  {
+   "prompt": "One sentence: why does starting to save earlier matter so much?",
+   "answer": "Early deposits have more months to earn compound interest, and interest earns interest."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Find r/n and nt for: 6% compounded monthly for 10 years; 3.6% compounded quarterly for 5 years."
+   },
+   {
+    "type": "Reasonableness check",
+    "minutes": 6,
+    "text": "Students bound the answer first: more than total deposits ($45,000.00), less than the lump-sum value ($149,048.07). The bound rules out $7,225.56 (dividing by r). It does not rule out $124,206.72 (missing −1), so students also test each formula on 3 months, where the right answer is $451.80 and the no-(−1) version gives $37,951.80."
+   },
+   {
+    "type": "Course worksheet practice",
+    "minutes": 10,
+    "text": "Pairs complete selected gf-021 items, each partner explaining one substitution step aloud."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-021",
+   "note": "Annuities and Saving"
+  }
+ ],
+ "accessibility": [
+  "The deposits-vs-interest chart has a data table and uses pattern fills with labels, not color alone.",
+  "The month-by-month table is a real table with column headers (Month, Interest, Deposit, Balance).",
+  "Formulas are shown in MathML with a spoken description; the formula sheet (gf-029) is a text PDF.",
+  "Handwritten annuity notes (gf-024) are image-only; this lesson and the app notes are the accessible version (AD-06)."
+ ],
+ "note105T": "Watch for r instead of r/n in the denominator and for the missing \"− 1\"; the T-hour extension and the Gate 3 intervention (T-01) target these.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-F1": "Understand annuities and their differences from one-time deposits (aka CDs).",
+  "GF-F3": "Apply algebraic techniques to solve for unknown quantities, for example, regular payment and the future values of annuities or loans.",
+  "GF-E5": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:",
+  "GF-E5a": "Model compound interest bank accounts and loans."
+ },
+ "resources": [
+  "gf-021",
+  "gf-029",
+  "oer-001"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 26
+ },
+ "mathChecks": [
+  {
+   "id": "GF08-M1",
+   "quantity": "Balance after month 1",
+   "value": "$150.00",
+   "computedBy": "month-by-month",
+   "checkedBy": "formula with nt = 1",
+   "passed": true
+  },
+  {
+   "id": "GF08-M2",
+   "quantity": "Balance after month 2",
+   "value": "$300.60",
+   "computedBy": "month-by-month",
+   "checkedBy": "formula with nt = 2",
+   "passed": true
+  },
+  {
+   "id": "GF08-M3",
+   "quantity": "Balance after month 3",
+   "value": "$451.80",
+   "computedBy": "month-by-month",
+   "checkedBy": "formula with nt = 3",
+   "passed": true
+  },
+  {
+   "id": "GF08-I",
+   "quantity": "Monthly rate r/n",
+   "value": "0.004",
+   "computedBy": "0.048 ÷ 12",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF08-FV",
+   "quantity": "$150 a month for 25 years at 4.8% compounded monthly",
+   "value": "$86,706.72",
+   "computedBy": "course annuity formula",
+   "checkedBy": "300-month simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-DEP",
+   "quantity": "Total deposited in 25 years",
+   "value": "$45,000.00",
+   "computedBy": "150 × 12 × 25",
+   "checkedBy": "sum of 300 deposits",
+   "passed": true
+  },
+  {
+   "id": "GF08-INT",
+   "quantity": "Interest earned in 25 years",
+   "value": "$41,706.72",
+   "computedBy": "formula − deposits",
+   "checkedBy": "simulation − deposits",
+   "passed": true
+  },
+  {
+   "id": "GF08-LUMP",
+   "quantity": "$45,000 deposited once for 25 years at 4.8% compounded monthly",
+   "value": "$149,048.07",
+   "computedBy": "compound formula",
+   "checkedBy": "direct power",
+   "passed": true
+  },
+  {
+   "id": "GF08-LUMPI",
+   "quantity": "Interest on the one-time deposit",
+   "value": "$104,048.07",
+   "computedBy": "formula",
+   "checkedBy": "direct power",
+   "passed": true
+  },
+  {
+   "id": "GF08-E22",
+   "quantity": "Start at 22, save to 65 (43 years)",
+   "value": "$256,689.44",
+   "computedBy": "formula",
+   "checkedBy": "simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-E32",
+   "quantity": "Start at 32, save to 65 (33 years)",
+   "value": "$144,713.92",
+   "computedBy": "formula",
+   "checkedBy": "simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-D22",
+   "quantity": "Deposits from 22 to 65",
+   "value": "$77,400.00",
+   "computedBy": "150 × 12 × 43",
+   "checkedBy": "150 × 516",
+   "passed": true
+  },
+  {
+   "id": "GF08-D32",
+   "quantity": "Deposits from 32 to 65",
+   "value": "$59,400.00",
+   "computedBy": "150 × 12 × 33",
+   "checkedBy": "150 × 396",
+   "passed": true
+  },
+  {
+   "id": "GF08-GAP",
+   "quantity": "Extra balance from starting 10 years earlier",
+   "value": "$111,975.52",
+   "computedBy": "formula difference",
+   "checkedBy": "simulation difference",
+   "passed": true
+  },
+  {
+   "id": "GF08-GOAL",
+   "quantity": "Monthly deposit to reach $250,000 in 30 years (4.8%, monthly)",
+   "value": "$311.66",
+   "computedBy": "solve the course formula for the deposit",
+   "checkedBy": "bisection on the 360-month simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-GOALCHK",
+   "quantity": "Balance after 30 years with the rounded deposit",
+   "value": "$249,997.28",
+   "computedBy": "simulation",
+   "checkedBy": "formula",
+   "passed": true
+  },
+  {
+   "id": "GF08-XF",
+   "quantity": "Exit: $200 a month for 20 years at 4.2% compounded monthly",
+   "value": "$75,026.99",
+   "computedBy": "formula",
+   "checkedBy": "simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-XD",
+   "quantity": "Exit: total deposited",
+   "value": "$48,000.00",
+   "computedBy": "200 × 12 × 20",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "GF08-XI",
+   "quantity": "Exit: interest earned",
+   "value": "$27,026.99",
+   "computedBy": "formula − deposits",
+   "checkedBy": "simulation − deposits",
+   "passed": true
+  },
+  {
+   "id": "GF08-W1",
+   "quantity": "Wrong: forgetting the −1 in the annuity formula",
+   "value": "$124,206.72",
+   "computedBy": "150(1.004)^300 ÷ 0.004",
+   "checkedBy": "direct",
+   "passed": true
+  },
+  {
+   "id": "GF08-W1D",
+   "quantity": "Gap caused by the missing −1 (equals deposit ÷ (r/n))",
+   "value": "$37,500.00",
+   "computedBy": "wrong − correct",
+   "checkedBy": "150 ÷ 0.004",
+   "passed": true
+  },
+  {
+   "id": "GF08-W1M3",
+   "quantity": "Wrong formula (no −1) applied to 3 months",
+   "value": "$37,951.80",
+   "computedBy": "150(1.004)^3 ÷ 0.004",
+   "checkedBy": "direct",
+   "passed": true
+  },
+  {
+   "id": "GF08-W2",
+   "quantity": "Wrong: every deposit earns interest for the full 25 years",
+   "value": "$149,048.07",
+   "computedBy": "45,000(1.004)^300",
+   "checkedBy": "compound formula",
+   "passed": true
+  },
+  {
+   "id": "GF08-W3",
+   "quantity": "Wrong: dividing by r instead of r/n",
+   "value": "$7,225.56",
+   "computedBy": "150((1.004)^300 − 1) ÷ 0.048",
+   "checkedBy": "correct value ÷ 12",
+   "passed": true
+  },
+  {
+   "id": "GF08-C1",
+   "quantity": "Check: $100 a month for 10 years at 6% compounded monthly",
+   "value": "$16,387.93",
+   "computedBy": "formula",
+   "checkedBy": "simulation",
+   "passed": true
+  },
+  {
+   "id": "GF08-C1I",
+   "quantity": "Check: interest earned",
+   "value": "$4,387.93",
+   "computedBy": "formula − 12,000",
+   "checkedBy": "simulation − 12,000",
+   "passed": true
+  }
+ ]
+}

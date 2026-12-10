@@ -1,0 +1,641 @@
+{
+ "id": "PR-05",
+ "proto": 5,
+ "representative": "Conditional probability from a contingency table",
+ "title": "AND and conditional probability; independence",
+ "unit": "PR",
+ "status": "Required",
+ "outcomes": [
+  "PR-P4c",
+  "PR-P4d",
+  "PR-P4e",
+  "PR-P6"
+ ],
+ "reviewOutcomes": [
+  "PR-P3",
+  "PR-P4b"
+ ],
+ "bigIdea": "A conditional probability restricts the sample space to the group named after \"given\". In a contingency table that means using a row or column total as the denominator. Comparing P(A | B) with P(A) shows whether two events are independent.",
+ "whyItMatters": "News stories and medical results often confuse P(A | B) with P(B | A). Reading conditional probabilities correctly from a table is a core quantitative-literacy skill (OBJ-2, OBJ-3).",
+ "prerequisites": [
+  "Probability as favorable outcomes ÷ total outcomes, as a fraction, decimal, and percent (PR-03)",
+  "Reading row, column, and grand totals in a contingency table, and OR probabilities (PR-04)",
+  "Simplifying fractions and multiplying fractions"
+ ],
+ "prereqLessons": [
+  "PR-03",
+  "PR-04"
+ ],
+ "materials": [
+  {
+   "resource": "pr-014",
+   "use": "NOT, OR, AND, and Conditional Probabilities (no counting) — practice"
+  },
+  {
+   "resource": "pr-020",
+   "use": "Probability Practice 2 — AND, given, and independence"
+  },
+  {
+   "resource": "pr-010",
+   "use": "Credit-card survey contingency table example (alternate context)"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: AND probability and conditional probability"
+  }
+ ],
+ "technology": "Probability Workbench contingency-table presets \"commute-survey\", \"both-late\", and \"coffee-exam\"; calculators optional.",
+ "terms": [
+  "contingency table",
+  "conditional probability P(B | A), read \"the probability of B given A\"",
+  "AND probability",
+  "multiplication rule",
+  "independent events",
+  "dependent events"
+ ],
+ "table": {
+  "caption": "Made-up survey of 400 students: how they usually get to campus, and whether they were late to an 8 a.m. class at least once this month",
+  "columns": [
+   "Late at least once",
+   "Not late",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Drive",
+    90,
+    150,
+    240
+   ],
+   [
+    "Public transit",
+    45,
+    55,
+    100
+   ],
+   [
+    "Walk or bike",
+    15,
+    45,
+    60
+   ],
+   [
+    "Total",
+    150,
+    250,
+    400
+   ]
+  ]
+ },
+ "exitTable": {
+  "caption": "Made-up data: 200 students, coffee before the exam, and whether they passed",
+  "columns": [
+   "Passed",
+   "Did not pass",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Coffee",
+    52,
+    28,
+    80
+   ],
+   [
+    "No coffee",
+    78,
+    42,
+    120
+   ],
+   [
+    "Total",
+    130,
+    70,
+    200
+   ]
+  ]
+ },
+ "misconceptions": [
+  {
+   "error": "Treating P(late | transit) and P(transit | late) as the same.",
+   "why": "Both mention the same two events.",
+   "response": "P(late | transit) = 9/20 = 45.0%, but P(transit | late) = 3/10 = 30.0%. Say the \"given\" group aloud first; it names the denominator."
+  },
+  {
+   "error": "Using the grand total (400) as the denominator for a conditional probability.",
+   "why": "Every earlier probability used 400.",
+   "response": "\"Given transit\" shrinks the sample space to the 100 transit riders. Have students circle the given row or column before writing a fraction."
+  },
+  {
+   "error": "Multiplying P(A)·P(B) for every AND probability.",
+   "why": "The independent-events shortcut is remembered without its condition.",
+   "response": "P(transit) × P(late) = 1/4 × 3/8 = 3/32, but the table gives 9/80. Use P(A)·P(B | A), which always works."
+  },
+  {
+   "error": "Thinking \"independent\" means \"mutually exclusive\".",
+   "why": "Both sound like \"unrelated\".",
+   "response": "Driving and being late are independent (P(late | drive) = 3/8 = P(late)), yet 90 students both drive and were late, so the events are not mutually exclusive."
+  },
+  {
+   "error": "Using the same denominator twice when choosing two people without replacement.",
+   "why": "The first choice is forgotten.",
+   "response": "After one late student is chosen, 149 late students remain out of 399: P(both late) = 150/400 × 149/399 ≈ 0.1400, slightly less than 0.1406."
+  }
+ ],
+ "facilitation": [
+  "Who is the \"given\" group? How many people are in it?",
+  "Read P(late | transit) aloud in a full sentence about students.",
+  "Why is P(transit | late) a different number? Which group are we looking at now?",
+  "Is being late related to how students get to campus? Which comparison shows it?",
+  "Could two events be independent and still happen together? Find an example in the table.",
+  "If a headline said \"30% of late students take transit,\" what might readers wrongly conclude?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench (contingency table)",
+  "presets": [
+   {
+    "id": "commute-survey",
+    "title": "Commute and lateness survey (made-up data, 400 students)",
+    "inputs": {
+     "caption": "Made-up survey of 400 students: how they usually get to campus, and whether they were late to an 8 a.m. class at least once this month",
+     "columns": [
+      "Late at least once",
+      "Not late",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Drive",
+       90,
+       150,
+       240
+      ],
+      [
+       "Public transit",
+       45,
+       55,
+       100
+      ],
+      [
+       "Walk or bike",
+       15,
+       45,
+       60
+      ],
+      [
+       "Total",
+       150,
+       250,
+       400
+      ]
+     ]
+    },
+    "explore": "Click a row, a column, or a cell; the event is highlighted and the probability appears as a fraction, decimal, and percent.",
+    "explain": "For \"given\" questions, the tool dims every row or column outside the given group and shows the new denominator.",
+    "interpret": "\"Among transit riders, 45.0% were late; among late students, 30.0% ride transit.\"",
+    "evaluate": "Predict whether driving and lateness are independent before the tool compares P(late | drive) with P(late)."
+   },
+   {
+    "id": "both-late",
+    "title": "Choosing two students without replacement",
+    "inputs": {
+     "total": 400,
+     "late": 150,
+     "picks": 2
+    },
+    "explore": "Toggle \"with replacement\" on and off.",
+    "explain": "Without replacement: 150/400 × 149/399 ≈ 0.1400. With replacement: 0.1406.",
+    "interpret": "Why is the difference so small here? When would it be large?",
+    "evaluate": "Predict which is larger before revealing."
+   },
+   {
+    "id": "coffee-exam",
+    "title": "Exit-ticket table (made-up data)",
+    "inputs": {
+     "caption": "Made-up data: 200 students, coffee before the exam, and whether they passed",
+     "columns": [
+      "Passed",
+      "Did not pass",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Coffee",
+       52,
+       28,
+       80
+      ],
+      [
+       "No coffee",
+       78,
+       42,
+       120
+      ],
+      [
+       "Total",
+       130,
+       70,
+       200
+      ]
+     ]
+    },
+    "explore": "Used after the exit ticket for self-checking.",
+    "explain": "Same steps as \"commute-survey\".",
+    "interpret": "Is coffee related to passing in this table?",
+    "evaluate": "Predict before revealing."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: OR from a table",
+    "instructor": "Project the commute table. Ask for P(transit or late).",
+    "students": "Compute 100/400 + 150/400 − 45/400 = 41/80.",
+    "slide": "Using the table: P(transit or late)?"
+   },
+   {
+    "min": 8,
+    "type": "Launch",
+    "title": "What does \"given\" do?",
+    "instructor": "Ask: \"Of the students who take public transit, what fraction were late?\" Cover all rows except transit. Name it P(late | transit) and read it aloud.",
+    "students": "Find 9/20 = 45.0%.",
+    "prompts": [
+     "Who is the given group?",
+     "Why is the denominator 100, not 400?"
+    ]
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Flip the condition",
+    "instructor": "Pairs compute P(late | transit), P(transit | late), P(late | drive), and P(late | walk or bike), circling the given group each time. Confirm with \"commute-survey\".",
+    "students": "Record 9/20, 3/10, 3/8, 1/4; explain why the first two differ.",
+    "demo": "commute-survey"
+   },
+   {
+    "min": 12,
+    "type": "Consolidate",
+    "title": "The formula, the AND rule, and independence",
+    "instructor": "Connect the table to the formula P(B | A) = P(A and B)/P(A). Rearrange to P(A and B) = P(A)·P(B | A) and check it: 1/4 × 9/20 = 9/80, matching the table (9/80). Define independence: P(B | A) = P(B).",
+    "students": "Decide: driving and lateness are independent (3/8 = 3/8); transit and lateness are dependent (9/20 ≠ 3/8)."
+   },
+   {
+    "min": 8,
+    "type": "Practice",
+    "title": "Your turn",
+    "instructor": "Assign the checks for understanding, then pr-014 items.",
+    "students": "P(walk or bike | not late) = 9/50; P(not late | drive) = 5/8."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket with the coffee table.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Retrieval: OR from a table",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Compute 41/80."
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "What does \"given\" do?",
+    "instructor": "Cover all rows except transit; name P(late | transit); read it aloud. Add a headline: \"30% of late students take transit.\" Ask what it does and does not say.",
+    "students": "Find 9/20; discuss the headline."
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Flip the condition",
+    "instructor": "Pairs compute four conditional probabilities and confirm with \"commute-survey\".",
+    "students": "Record 9/20, 3/10, 3/8, 1/4.",
+    "demo": "commute-survey"
+   },
+   {
+    "min": 15,
+    "type": "Consolidate",
+    "title": "Formula, AND rule, independence",
+    "instructor": "Formula and multiplication rule (1/4 × 9/20 = 9/80); define independence; contrast independent with mutually exclusive using the drive row.",
+    "students": "Classify each commute type as independent of or dependent on lateness."
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Without replacement, then worksheet practice",
+    "instructor": "First 8 minutes: \"both-late\" preset (without replacement 0.1400; with replacement 0.1406). Then pairs work pr-014 and pr-020.",
+    "students": "Compute both probabilities and explain the difference; then worksheet practice.",
+    "demo": "both-late"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Fix the headline",
+    "instructor": "Ask students to rewrite the headline so it states P(late | transit) correctly.",
+    "students": "Example: \"45.0% of students who take transit were late at least once.\""
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Find P(walk or bike | not late).",
+   "answer": "9/50 (45 of the 250 students who were not late)."
+  },
+  {
+   "prompt": "Find P(not late | drive).",
+   "answer": "5/8 = 150/240."
+  },
+  {
+   "prompt": "Are taking transit and being late independent? Justify with numbers.",
+   "answer": "No: P(late | transit) = 9/20 but P(late) = 3/8."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Use the coffee table. Find P(passed | coffee).",
+   "answer": "13/20 = 52/80."
+  },
+  {
+   "prompt": "Find P(coffee | passed). Is it the same as the first answer?",
+   "answer": "2/5 = 52/130. No; the given group is different."
+  },
+  {
+   "prompt": "Are drinking coffee and passing independent in this table? Show the comparison.",
+   "answer": "Yes: P(passed | coffee) = 13/20 and P(passed) = 13/20, so the events are independent."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "From the commute table: P(drive), P(late), P(drive and late)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "Three answers to \"P(late | transit)\": 45/400 (grand total used), 45/150 (condition flipped), and 100/400 × 150/400 (independence assumed). Students name each error; the correct answer is 9/20."
+   },
+   {
+    "type": "Explain it",
+    "minutes": 8,
+    "text": "Partners write each conditional probability from the checks as a sentence about students, then swap and check that the sentence names the right group."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-014",
+   "note": "NOT, OR, AND, and Conditional Probabilities"
+  },
+  {
+   "resource": "pr-020",
+   "note": "Probability Practice 2"
+  }
+ ],
+ "accessibility": [
+  "The contingency table is an HTML table with row and column headers, so screen readers announce \"Public transit, Late at least once, 45\".",
+  "Highlighting a \"given\" group is shown by an outline and a text label (\"Given: Public transit, 100 students\"), not color alone.",
+  "Conditional notation is read aloud as \"the probability of late given transit\".",
+  "Printed handouts include the table in large print."
+ ],
+ "note105T": "Flipping the condition is the most common error; see the T-hour error analysis.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-P4c": "And probabilities.",
+  "PR-P4d": "Given probability.",
+  "PR-P4e": "Evaluate from a contingency table.",
+  "PR-P6": "Determine when events are independent or dependent.",
+  "PR-P3": "Understand and apply the general probability formula.",
+  "PR-P4b": "Or probabilities."
+ },
+ "resources": [
+  "pr-014",
+  "pr-020",
+  "pr-010",
+  "pt-003"
+ ],
+ "review": {
+  "status": "Approved (Gate 3, 2026-12-10)",
+  "mathChecked": true,
+  "checks": 25
+ },
+ "mathChecks": [
+  {
+   "id": "PR05-PL",
+   "quantity": "P(late)",
+   "value": "3/8",
+   "computedBy": "column total ÷ grand total",
+   "checkedBy": "count in the list of 400 respondents",
+   "passed": true
+  },
+  {
+   "id": "PR05-PLd",
+   "quantity": "P(late) as a decimal",
+   "value": "0.375",
+   "computedBy": "division",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-PT",
+   "quantity": "P(transit)",
+   "value": "1/4",
+   "computedBy": "row total ÷ grand total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-LgT",
+   "quantity": "P(late | transit)",
+   "value": "9/20",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "count within transit riders",
+   "passed": true
+  },
+  {
+   "id": "PR05-LgTd",
+   "quantity": "P(late | transit) as a percent",
+   "value": "45.0%",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "formula P(A and B) ÷ P(B)",
+   "passed": true
+  },
+  {
+   "id": "PR05-TgL",
+   "quantity": "P(transit | late)",
+   "value": "3/10",
+   "computedBy": "cell ÷ column total",
+   "checkedBy": "count within late students",
+   "passed": true
+  },
+  {
+   "id": "PR05-TgLd",
+   "quantity": "P(transit | late) as a percent",
+   "value": "30.0%",
+   "computedBy": "cell ÷ column total",
+   "checkedBy": "formula",
+   "passed": true
+  },
+  {
+   "id": "PR05-LgD",
+   "quantity": "P(late | drive)",
+   "value": "3/8",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-LgW",
+   "quantity": "P(late | walk or bike)",
+   "value": "1/4",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-ANDt",
+   "quantity": "P(transit and late) from the table",
+   "value": "9/80",
+   "computedBy": "cell ÷ grand total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-ANDm",
+   "quantity": "P(transit and late) by the multiplication rule",
+   "value": "9/80",
+   "computedBy": "P(transit) × P(late | transit)",
+   "checkedBy": "table cell",
+   "passed": true
+  },
+  {
+   "id": "PR05-ANDd",
+   "quantity": "P(transit and late) as a decimal",
+   "value": "0.1125",
+   "computedBy": "45 ÷ 400",
+   "checkedBy": "0.25 × 0.45",
+   "passed": true
+  },
+  {
+   "id": "PR05-WI",
+   "quantity": "Wrong: P(transit)·P(late) assuming independence",
+   "value": "3/32",
+   "computedBy": "1/4 × 3/8",
+   "checkedBy": "(100·150)/(400·400)",
+   "passed": true
+  },
+  {
+   "id": "PR05-IND",
+   "quantity": "Driving and being late are independent (P(late | drive) = P(late))",
+   "value": "True",
+   "computedBy": "compare fractions exactly",
+   "checkedBy": "compare 90/240 with 150/400 by cross-multiplying: 90·400 = 36,000 = 150·240",
+   "passed": true
+  },
+  {
+   "id": "PR05-DEP",
+   "quantity": "Transit and being late are dependent",
+   "value": "True",
+   "computedBy": "compare fractions",
+   "checkedBy": "cross-multiply 45·400 ≠ 150·100",
+   "passed": true
+  },
+  {
+   "id": "PR05-B2",
+   "quantity": "Two students chosen without replacement: P(both late)",
+   "value": "0.1400",
+   "computedBy": "150/400 × 149/399",
+   "checkedBy": "combinations: C(150,2)/C(400,2)",
+   "passed": true
+  },
+  {
+   "id": "PR05-B2b",
+   "quantity": "Same probability by combinations",
+   "value": "0.1400",
+   "computedBy": "C(150,2)/C(400,2)",
+   "checkedBy": "multiplication rule",
+   "passed": true
+  },
+  {
+   "id": "PR05-B2r",
+   "quantity": "With replacement: P(both late)",
+   "value": "0.1406",
+   "computedBy": "(150/400)^2",
+   "checkedBy": "9/64",
+   "passed": true
+  },
+  {
+   "id": "PR05-OR",
+   "quantity": "Opener: P(transit or late)",
+   "value": "41/80",
+   "computedBy": "P(T) + P(L) − P(T and L)",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-C1",
+   "quantity": "Check: P(walk or bike | not late)",
+   "value": "9/50",
+   "computedBy": "cell ÷ column total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-C2",
+   "quantity": "Check: P(not late | drive)",
+   "value": "5/8",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-X1",
+   "quantity": "Exit: P(passed | coffee)",
+   "value": "13/20",
+   "computedBy": "cell ÷ row total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-X2",
+   "quantity": "Exit: P(coffee | passed)",
+   "value": "2/5",
+   "computedBy": "cell ÷ column total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-X3",
+   "quantity": "Exit: P(passed)",
+   "value": "13/20",
+   "computedBy": "column total ÷ grand total",
+   "checkedBy": "count",
+   "passed": true
+  },
+  {
+   "id": "PR05-X4",
+   "quantity": "Exit: coffee and passing are independent",
+   "value": "True",
+   "computedBy": "compare fractions",
+   "checkedBy": "52·200 = 10,400 = 130·80",
+   "passed": true
+  }
+ ]
+}

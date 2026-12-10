@@ -1,0 +1,11 @@
+{
+  "name": "math105-instructor-course-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MATH 105 Instructor Course Studio: a static planning and teaching aid for Math 105, 105E, and 105T instructors at Bridgewater State University.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "license": "MIT"
+}

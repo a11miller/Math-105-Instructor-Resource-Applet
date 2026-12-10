@@ -1,0 +1,492 @@
+{
+ "id": "GF-10",
+ "title": "Credit cards and minimum payments",
+ "unit": "GF",
+ "status": "Optional",
+ "outcomes": [
+  "GF-F4",
+  "GF-F4a"
+ ],
+ "reviewOutcomes": [
+  "GF-E5"
+ ],
+ "bigIdea": "A credit card compounds monthly: each month, interest of APR/12 is charged on the balance, including last month's interest. Minimum payments shrink as the balance shrinks, so most of each payment goes to interest and the debt can last for decades.",
+ "whyItMatters": "Many students carry a card balance. Seeing month by month why \"just pay the minimum\" costs thousands of dollars, and how much a fixed larger payment saves, is one of the most practical results of the unit. This lesson is Optional (GF-F4).",
+ "prerequisites": [
+  "Compound interest and r/n (GF-06)",
+  "Reading a month-by-month table",
+  "Percent of a number"
+ ],
+ "prereqLessons": [
+  "GF-06"
+ ],
+ "materials": [
+  {
+   "resource": "gf-030",
+   "use": "The Credit Card Trap: in-class spreadsheet lab"
+  },
+  {
+   "resource": "gf-029",
+   "use": "Formula sheet"
+  }
+ ],
+ "technology": "Finance Studio presets \"card-trap\" and \"card-exit\" (Credit card module); a spreadsheet for the gf-030 lab.",
+ "table": {
+  "caption": "The $3,000 card at 22% APR (example rate): first three months with minimum payments of 2% (at least $25)",
+  "header": [
+   "Month",
+   "Interest",
+   "Owed before payment",
+   "Minimum payment",
+   "Balance after payment"
+  ],
+  "rows": [
+   [
+    "1",
+    "$55.00",
+    "$3,055.00",
+    "$61.10",
+    "$2,993.90"
+   ],
+   [
+    "2",
+    "$54.89",
+    "$3,048.79",
+    "$60.98",
+    "$2,987.81"
+   ],
+   [
+    "3",
+    "$54.78",
+    "$3,042.59",
+    "$60.85",
+    "$2,981.74"
+   ]
+  ]
+ },
+ "terms": [
+  "APR (annual percentage rate)",
+  "monthly rate APR/12",
+  "balance",
+  "minimum payment",
+  "fixed payment"
+ ],
+ "misconceptions": [
+  {
+   "error": "\"Paying the minimum pays the card off in a reasonable time.\"",
+   "why": "The minimum is presented as the normal payment.",
+   "response": "With a $3,000 balance at 22% and a minimum of 2% (at least $25), payoff takes 566 months (about 47.2 years) and $17,924.47 in interest."
+  },
+  {
+   "error": "\"22% APR means I pay 22% of the balance in interest each year, once.\"",
+   "why": "APR sounds like a yearly charge.",
+   "response": "Interest is charged monthly on a balance that includes earlier interest: over a year, 22% APR compounds to about 24.36%."
+  },
+  {
+   "error": "\"A payment of $61 cuts the balance by $61.\"",
+   "why": "Payments feel like they reduce the debt one for one.",
+   "response": "In month 1, $55.00 of the $61.10 payment is interest; the balance falls only to $2,993.90."
+  },
+  {
+   "error": "\"Doubling the payment halves the time.\"",
+   "why": "Linear thinking about a compounding debt.",
+   "response": "Paying a fixed $150 takes 26 months, not half of 566: it saves $17,153.03 in interest."
+  }
+ ],
+ "facilitation": [
+  "How much of the first payment goes to interest? To the balance?",
+  "Why does the minimum payment get smaller each month?",
+  "What would happen if the minimum payment were less than the monthly interest?",
+  "What is the most useful single change a cardholder could make?",
+  "Where else does \"small regular payment, long time\" show up?"
+ ],
+ "demo": {
+  "tool": "Finance Studio",
+  "presets": [
+   {
+    "id": "card-trap",
+    "title": "$3,000 at 22% APR: minimum payments vs $150 a month (example rate and rule)",
+    "inputs": {
+     "balance": 3000,
+     "apr": 0.22,
+     "minPct": 0.02,
+     "minFixed": 25,
+     "fixedPay": 150
+    },
+    "explore": "Show the payoff table; change the fixed payment to $100 and $200.",
+    "explain": "Interest = balance × 0.22/12 each month; the minimum is the greater of $25 or 2% of the balance.",
+    "interpret": "\"How long do minimum payments take, and what do they cost?\" (566 months; $17,924.47 in interest.) \"And $150 a month?\" (26 months; $771.44.)",
+    "evaluate": "Predict the payoff time for a fixed $100 payment before revealing."
+   },
+   {
+    "id": "card-exit",
+    "title": "Exit-ticket self-check: $1,200 at 24% APR",
+    "inputs": {
+     "balance": 1200,
+     "apr": 0.24,
+     "minPct": 0.02,
+     "minFixed": 25,
+     "fixedPay": 100
+    },
+    "explore": "Use after the exit ticket to check answers.",
+    "explain": "Same rule with a 24% example APR.",
+    "interpret": "Minimum payments: 163 months and $2,863.94; fixed $100: 14 months and $185.98.",
+    "evaluate": "Explain the difference in one sentence."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "A survey of guesses",
+    "instructor": "Ask: \"If you owe $3,000 on a card and pay only the minimum, how long until it is paid off?\" Record guesses.",
+    "students": "Write a guess and a reason.",
+    "slide": "$3,000 balance. Pay only the minimum. How long until it is gone?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Month 1 by hand",
+    "instructor": "Work month 1 together: interest = 3,000 × 0.22/12; owed before payment; minimum = the greater of $25 or 2% of that; new balance. Repeat for month 2.",
+    "students": "Month 1: interest $55.00, owed $3,055.00, payment $61.10, balance $2,993.90. Month 2: interest $54.89, balance $2,987.81."
+   },
+   {
+    "min": 13,
+    "type": "Explore",
+    "title": "The card-trap lab",
+    "instructor": "Pairs open gf-030 or the \"card-trap\" preset and find the payoff time and total interest for minimum payments.",
+    "students": "566 months (about 47.2 years); $17,924.47 in interest.",
+    "demo": "card-trap"
+   },
+   {
+    "min": 10,
+    "type": "Consolidate",
+    "title": "Why the minimum is a trap",
+    "instructor": "Connect to compounding: interest each month on a balance that includes past interest (about 22% APR compounds to 24.36% a year). Compare a fixed $150 payment.",
+    "students": "Fixed $150: 26 months and $771.44 in interest; savings $17,153.03."
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "What would you advise?",
+    "instructor": "Pairs write two sentences of advice for a friend with a $3,000 balance, using numbers from the lab.",
+    "students": "Write advice with at least two numbers."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "A survey of guesses",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Write a guess."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Months 1 to 3 by hand",
+    "instructor": "Work three months together and record them in a table.",
+    "students": "Month 3 balance: $2,981.74 (payment $60.85)."
+   },
+   {
+    "min": 20,
+    "type": "Explore",
+    "title": "The card-trap spreadsheet lab",
+    "instructor": "Pairs build or complete the gf-030 spreadsheet; check with the \"card-trap\" preset.",
+    "students": "566 months; $17,924.47 in interest.",
+    "demo": "card-trap"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Compounding on a card",
+    "instructor": "Show the monthly compounding effect and the fixed-payment comparison.",
+    "students": "24.36% a year; $150 a month: 26 months, $771.44."
+   },
+   {
+    "min": 15,
+    "type": "Practice",
+    "title": "Change one thing",
+    "instructor": "Groups test one change each: a higher fixed payment, a lower example APR, or a 3% minimum rule. Groups report the months and interest.",
+    "students": "Report results in a class table."
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Advice",
+    "instructor": "Pairs write two sentences of advice with numbers.",
+    "students": "Share advice."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket; then use \"card-exit\" to self-check.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "A $3,000 balance has a 22% APR. What interest is charged in the first month?",
+   "answer": "3,000 × 0.22/12 = $55.00."
+  },
+  {
+   "prompt": "With minimum payments of 2% (at least $25), why does the balance fall so slowly?",
+   "answer": "Most of each payment is interest: in month 1, $55.00 of $61.10. The balance falls only to $2,993.90."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "A $1,200 balance has a 24% APR (example rate). With minimum payments of 2% (at least $25), how long does payoff take, and what is the interest? Use the tool.",
+   "answer": "163 months; $2,863.94 in interest."
+  },
+  {
+   "prompt": "With a fixed $100 payment instead?",
+   "answer": "14 months; $185.98 in interest."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Compute 2% of $3,055 and 0.22/12 as a decimal. Which is bigger?"
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: month 1 of the $3,000 card ($55.00 interest, $2,993.90 balance). Students then complete month 2 ($54.89 interest, $2,987.81 balance)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student subtracts the whole payment from the balance and forgets interest. Students compare their table with the correct one and explain the gap after 3 months."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "gf-030",
+   "note": "The Credit Card Trap (in-class spreadsheet lab)"
+  }
+ ],
+ "accessibility": [
+  "Finance Studio results appear as a table and a text summary; charts have a table view.",
+  "Say each formula entry aloud with its parentheses (\"one plus r over n, all to the n t power\").",
+  "Allow a scientific calculator, the Finance Studio, or a spreadsheet; the method matters, not the device.",
+  "The payoff result is a short table (plan, months, total interest), which reads well aloud."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "GF-F4": "(Optional) Understand how compounding applies to credit cards.",
+  "GF-F4a": "Explain the difficulties and fallacies of minimum payments.",
+  "GF-E5": "In particular, students will be able to apply exponential growth models to compound interest finance problems, for example:"
+ },
+ "resources": [
+  "gf-030",
+  "gf-029"
+ ],
+ "mathChecks": [
+  {
+   "id": "GF10-M",
+   "quantity": "Minimum payments: months to pay off $3,000 at 22% APR",
+   "value": "566",
+   "computedBy": "month-by-month simulation (floats, cents)",
+   "checkedBy": "integer-cents simulation",
+   "passed": true
+  },
+  {
+   "id": "GF10-MI",
+   "quantity": "Minimum payments: total interest",
+   "value": "$17,924.47",
+   "computedBy": "simulation",
+   "checkedBy": "integer-cents simulation",
+   "passed": true
+  },
+  {
+   "id": "GF10-MY",
+   "quantity": "Minimum payments: years",
+   "value": "47.2",
+   "computedBy": "months/12",
+   "checkedBy": "months/12",
+   "passed": true
+  },
+  {
+   "id": "GF10-Fm",
+   "quantity": "Fixed $150: months",
+   "value": "26",
+   "computedBy": "simulation",
+   "checkedBy": "integer-cents simulation",
+   "passed": true
+  },
+  {
+   "id": "GF10-FI",
+   "quantity": "Fixed $150: total interest",
+   "value": "$771.44",
+   "computedBy": "simulation",
+   "checkedBy": "integer-cents simulation",
+   "passed": true
+  },
+  {
+   "id": "GF10-SV",
+   "quantity": "Interest saved by paying $150",
+   "value": "$17,153.03",
+   "computedBy": "difference",
+   "checkedBy": "difference",
+   "passed": true
+  },
+  {
+   "id": "GF10-r00",
+   "quantity": "Month 1: interest",
+   "value": "$55.00",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r01",
+   "quantity": "Month 1: owed before payment",
+   "value": "$3,055.00",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r02",
+   "quantity": "Month 1: minimum payment",
+   "value": "$61.10",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r03",
+   "quantity": "Month 1: balance after payment",
+   "value": "$2,993.90",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r10",
+   "quantity": "Month 2: interest",
+   "value": "$54.89",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r11",
+   "quantity": "Month 2: owed before payment",
+   "value": "$3,048.79",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r12",
+   "quantity": "Month 2: minimum payment",
+   "value": "$60.98",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r13",
+   "quantity": "Month 2: balance after payment",
+   "value": "$2,987.81",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r20",
+   "quantity": "Month 3: interest",
+   "value": "$54.78",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r21",
+   "quantity": "Month 3: owed before payment",
+   "value": "$3,042.59",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r22",
+   "quantity": "Month 3: minimum payment",
+   "value": "$60.85",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-r23",
+   "quantity": "Month 3: balance after payment",
+   "value": "$2,981.74",
+   "computedBy": "float cents",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-EAR",
+   "quantity": "Effect of monthly compounding at 22% APR over a year",
+   "value": "24.36%",
+   "computedBy": "(1 + 0.22/12)^12 − 1",
+   "checkedBy": "multiply 12 times",
+   "passed": true
+  },
+  {
+   "id": "GF10-eM",
+   "quantity": "Exit: $1,200 at 24%, minimum payments: months",
+   "value": "163",
+   "computedBy": "simulation",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-eI",
+   "quantity": "Exit: minimum payments: interest",
+   "value": "$2,863.94",
+   "computedBy": "simulation",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-eF",
+   "quantity": "Exit: fixed $100: months",
+   "value": "14",
+   "computedBy": "simulation",
+   "checkedBy": "integer cents",
+   "passed": true
+  },
+  {
+   "id": "GF10-eFI",
+   "quantity": "Exit: fixed $100: interest",
+   "value": "$185.98",
+   "computedBy": "simulation",
+   "checkedBy": "integer cents",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 23
+ }
+}

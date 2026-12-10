@@ -1,0 +1,522 @@
+{
+ "id": "PR-03",
+ "title": "Sample spaces, events, and probability as a percent",
+ "unit": "PR",
+ "status": "Required",
+ "outcomes": [
+  "PR-P1",
+  "PR-P2",
+  "PR-P3",
+  "PR-P4"
+ ],
+ "reviewOutcomes": [
+  "PR-C1"
+ ],
+ "bigIdea": "A sample space lists every equally likely outcome of an experiment; an event is the set of outcomes we care about. Theoretical probability is P(E) = (outcomes in E)/(outcomes in the sample space), a number from 0 to 1, or 0% to 100%. Empirical probability comes from what actually happened in trials, and it tends to get closer to the theoretical value as trials increase.",
+ "whyItMatters": "Weather forecasts, medical test results, and game rules all speak in probabilities and percents. Building sample spaces carefully is how students avoid the most common probability mistakes, and simulation shows why short runs can mislead.",
+ "prerequisites": [
+  "Counting outcomes (PR-01)",
+  "Fractions, decimals, and percents",
+  "A standard deck of cards (see the pr-024 reference)"
+ ],
+ "prereqLessons": [
+  "PR-01"
+ ],
+ "materials": [
+  {
+   "resource": "pr-011",
+   "use": "Intro to probability practice (special dice)"
+  },
+  {
+   "resource": "pr-024",
+   "use": "Standard deck of cards reference"
+  },
+  {
+   "resource": "pr-003",
+   "use": "Intro to probability notes"
+  },
+  {
+   "resource": "pt-003",
+   "use": "Accessible course notes: probability"
+  }
+ ],
+ "technology": "Probability Workbench presets \"two-dice-sum7\", \"three-coins\", \"face-card\" (Sample spaces), and \"sim-sum7\", \"sim-coin\" (Simulation).",
+ "terms": [
+  "experiment",
+  "outcome",
+  "sample space",
+  "event",
+  "theoretical probability",
+  "empirical probability",
+  "equally likely"
+ ],
+ "misconceptions": [
+  {
+   "error": "Treating sums of two dice as equally likely.",
+   "why": "There are 11 possible sums.",
+   "response": "P(sum 7) = 1/6 but P(sum 12) = 1/36: list the 36 ordered pairs, not the 11 sums."
+  },
+  {
+   "error": "Counting (1, 6) and (6, 1) as the same outcome.",
+   "why": "The dice look identical.",
+   "response": "Color the dice red and blue: (red 1, blue 6) differs from (red 6, blue 1)."
+  },
+  {
+   "error": "Expecting a short run to match the theory.",
+   "why": "\"It should be 1 in 6.\"",
+   "response": "Ten simulated rolls gave 1 sevens (0.1000); 1,000 rolls gave 170 (0.1700), close to 0.1667."
+  },
+  {
+   "error": "Probabilities above 1 or percents above 100%.",
+   "why": "Adding instead of counting outcomes.",
+   "response": "Check that every probability is between 0 and 1. An impossible event (sum 13) has probability 0."
+  }
+ ],
+ "facilitation": [
+  "What is the sample space? Are its outcomes equally likely?",
+  "Which outcomes are in the event?",
+  "Why is 7 the most likely sum of two dice?",
+  "Why might a simulation of 10 rolls be far from 1/6?",
+  "How would you turn 3/13 into a percent?"
+ ],
+ "demo": {
+  "tool": "Probability Workbench",
+  "presets": [
+   {
+    "id": "two-dice-sum7",
+    "title": "Two dice: the sum is 7",
+    "inputs": {
+     "space": "dice2",
+     "event": "sum = 7"
+    },
+    "explore": "Show the 36 outcomes with the event marked; change k from 2 to 12.",
+    "explain": "Lists the sample space and counts the event.",
+    "interpret": "\"What is P(sum 7) as a percent?\" (16.67%) \"Which sum is least likely?\"",
+    "evaluate": "Predict P(doubles) before revealing (1/6)."
+   },
+   {
+    "id": "three-coins",
+    "title": "Three coins: at least two heads",
+    "inputs": {
+     "space": "coins3",
+     "event": "at least 2 heads"
+    },
+    "explore": "List the 8 outcomes.",
+    "explain": "HHH, HHT, HTH, THH are in the event.",
+    "interpret": "\"P(at least 2 heads)?\" (1/2, or 50.0%)",
+    "evaluate": "Predict P(exactly 3 heads)."
+   },
+   {
+    "id": "face-card",
+    "title": "One card: a face card",
+    "inputs": {
+     "space": "deck",
+     "event": "face card"
+    },
+    "explore": "Show the deck with face cards marked.",
+    "explain": "3 face cards in each of 4 suits.",
+    "interpret": "\"P(face card)?\" (3/13 = 23.08%)",
+    "evaluate": "Predict P(red card)."
+   },
+   {
+    "id": "sim-sum7",
+    "title": "Simulate rolling two dice 1,000 times (sum 7)",
+    "inputs": {
+     "space": "dice2",
+     "event": "sum = 7",
+     "trials": 1000,
+     "seed": 105
+    },
+    "explore": "Show the checkpoint table (10, 100, 1,000 trials) and the graph; press \"Run new trials\".",
+    "explain": "Empirical = hits/trials; theoretical = 6/36.",
+    "interpret": "\"How close is the simulation after 10, 100, and 1,000 trials?\" (0.1000, 0.1100, 0.1700 vs 0.1667)",
+    "evaluate": "Predict whether a new seed gives exactly the same result."
+   },
+   {
+    "id": "sim-coin",
+    "title": "Simulate 10 coin flips",
+    "inputs": {
+     "space": "coins1",
+     "event": "heads",
+     "trials": 10,
+     "seed": 105
+    },
+    "explore": "Run 10 flips, then change to 1,000.",
+    "explain": "Ten flips is a short run.",
+    "interpret": "\"Is the coin unfair?\" (No: 4 heads in 10 flips is common; 1,000 flips gave 497.)",
+    "evaluate": "Predict the spread of results if everyone in class runs 10 flips."
+   }
+  ]
+ },
+ "plans": {
+  "50": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Which sum is most likely?",
+    "instructor": "Ask: \"Roll two dice. Which sum is most likely?\" Take a class vote.",
+    "students": "Vote and give a reason.",
+    "slide": "Two dice. Which sum is most likely? Why?"
+   },
+   {
+    "min": 10,
+    "type": "Launch",
+    "title": "Sample spaces and events",
+    "instructor": "Define experiment, outcome, sample space, event, and P(E). Build the 36-outcome grid for two dice.",
+    "students": "Find P(sum 7) = 1/6 = 16.67%; P(sum 12) = 1/36.",
+    "demo": "two-dice-sum7"
+   },
+   {
+    "min": 12,
+    "type": "Explore",
+    "title": "Coins and cards",
+    "instructor": "Pairs find P(at least 2 heads in 3 flips) and P(face card), as fractions and percents, then check with the presets.",
+    "students": "1/2 = 50.0%; 3/13 = 23.08%.",
+    "demo": "three-coins"
+   },
+   {
+    "min": 11,
+    "type": "Consolidate",
+    "title": "Theoretical vs empirical",
+    "instructor": "Run \"sim-sum7\" and read the checkpoints; discuss why short runs vary.",
+    "students": "10 trials: 1 sevens; 100: 11; 1,000: 170 (0.1700 vs 0.1667).",
+    "demo": "sim-sum7"
+   },
+   {
+    "min": 7,
+    "type": "Practice",
+    "title": "Worksheet",
+    "instructor": "Assign pr-011 items (special dice).",
+    "students": "Build each sample space first."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ],
+  "75": [
+   {
+    "min": 5,
+    "type": "Opener",
+    "title": "Which sum is most likely?",
+    "instructor": "Same as the 50-minute opener.",
+    "students": "Vote."
+   },
+   {
+    "min": 12,
+    "type": "Launch",
+    "title": "Sample spaces and events",
+    "instructor": "Build the 36-outcome grid; compute several events.",
+    "students": "1/6; 1/36; doubles 1/6.",
+    "demo": "two-dice-sum7"
+   },
+   {
+    "min": 15,
+    "type": "Explore",
+    "title": "Coins and cards",
+    "instructor": "Coins and cards events with pr-024.",
+    "students": "1/2; 3/13.",
+    "demo": "face-card"
+   },
+   {
+    "min": 13,
+    "type": "Consolidate",
+    "title": "Theoretical vs empirical",
+    "instructor": "Each pair rolls real dice 20 times and records sevens; combine class results; compare with the simulation.",
+    "students": "Simulation: 0.1000, 0.1100, 0.1700.",
+    "demo": "sim-sum7"
+   },
+   {
+    "min": 20,
+    "type": "Practice",
+    "title": "Special dice",
+    "instructor": "Groups work pr-011 special-dice problems, building each sample space as a grid; the coin simulation checks one prediction.",
+    "students": "Coin: 4 heads in 10 flips, 497 in 1,000.",
+    "demo": "sim-coin"
+   },
+   {
+    "min": 5,
+    "type": "Interpret and evaluate",
+    "title": "Probability as a percent",
+    "instructor": "Ask students to translate three probabilities into everyday sentences with percents.",
+    "students": "Write the sentences."
+   },
+   {
+    "min": 5,
+    "type": "Exit",
+    "title": "Exit ticket",
+    "instructor": "Give the exit ticket.",
+    "students": "Complete the exit ticket individually."
+   }
+  ]
+ },
+ "checks": [
+  {
+   "prompt": "Roll two dice. What is P(sum 7) as a fraction and a percent?",
+   "answer": "6 of 36 outcomes: 1/6 = 16.67%."
+  },
+  {
+   "prompt": "Flip three coins. What is P(at least two heads)?",
+   "answer": "4 of 8 outcomes: 1/2 = 50.0%."
+  },
+  {
+   "prompt": "A simulation of 10 rolls gives 1 seven. Is the theory wrong?",
+   "answer": "No: 0.1000 after 10 trials is normal variation; after 1,000 trials the simulation gave 0.1700, close to 0.1667."
+  }
+ ],
+ "exit": [
+  {
+   "prompt": "Roll two dice. What is P(the sum is at least 10)? Give a fraction and a percent.",
+   "answer": "6 of 36 outcomes: 1/6 = 16.67%."
+  },
+  {
+   "prompt": "Draw one card from a standard deck. What is P(red card)?",
+   "answer": "26 of 52: 1/2 = 50%."
+  }
+ ],
+ "tExtension": {
+  "minutes": 20,
+  "activities": [
+   {
+    "type": "Retrieval warm-up",
+    "minutes": 4,
+    "text": "Convert 1/6, 3/13, and 1/2 to percents."
+   },
+   {
+    "type": "Worked-example pair",
+    "minutes": 8,
+    "text": "Worked: the 36-outcome grid and P(sum 7) = 1/6. Students then find P(sum at least 10) (1/6)."
+   },
+   {
+    "type": "Error analysis",
+    "minutes": 8,
+    "text": "A student says P(sum 12) = 1/11 because there are 11 sums. Students explain the error with the grid (1/36)."
+   }
+  ]
+ },
+ "practice": [
+  {
+   "resource": "pr-011",
+   "note": "Intro to Probability Practice (special dice)"
+  },
+  {
+   "resource": "pr-024",
+   "note": "Standard Deck of Cards reference"
+  }
+ ],
+ "accessibility": [
+  "Probability Workbench tables have row and column headers that screen readers announce.",
+  "Give probabilities as a fraction, a decimal, and a percent, so students can work in the form they read best.",
+  "Physical materials (coins, dice, cards) have a text or table alternative in the tool.",
+  "Simulation results appear as a checkpoint table (trials, hits, empirical, theoretical) as well as a graph; nothing animates on its own."
+ ],
+ "note105T": "Math 105E/T covers the same outcomes. Use the 105T extension in the support hour to rehearse this lesson's skills with worked examples and error analysis; it adds no new content.",
+ "schemaVersion": "1.0",
+ "outcomeWording": {
+  "PR-P1": "Understand the connections between probability and percentages.",
+  "PR-P2": "Determine the event space and sample space for a given experiment.",
+  "PR-P3": "Understand and apply the general probability formula.",
+  "PR-P4": "Evaluate probability, theoretical and empirical, these include;",
+  "PR-C1": "Evaluate counting problems using the fundamental counting principle."
+ },
+ "resources": [
+  "pr-011",
+  "pr-024",
+  "pr-003",
+  "pt-003"
+ ],
+ "mathChecks": [
+  {
+   "id": "PR03-S2",
+   "quantity": "Two dice: sample space size",
+   "value": "36",
+   "computedBy": "list",
+   "checkedBy": "counting principle",
+   "passed": true
+  },
+  {
+   "id": "PR03-S3",
+   "quantity": "Three coins: sample space size",
+   "value": "8",
+   "computedBy": "list",
+   "checkedBy": "counting principle",
+   "passed": true
+  },
+  {
+   "id": "PR03-P7",
+   "quantity": "P(sum 7)",
+   "value": "1/6",
+   "computedBy": "favorable/total",
+   "checkedBy": "six pairs (1,6) … (6,1)",
+   "passed": true
+  },
+  {
+   "id": "PR03-P7p",
+   "quantity": "P(sum 7) as a percent",
+   "value": "16.67%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR03-PH",
+   "quantity": "P(at least 2 heads in 3 flips)",
+   "value": "1/2",
+   "computedBy": "list",
+   "checkedBy": "combinations",
+   "passed": true
+  },
+  {
+   "id": "PR03-PHp",
+   "quantity": "as a percent",
+   "value": "50.0%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR03-PF",
+   "quantity": "P(face card)",
+   "value": "3/13",
+   "computedBy": "count the deck",
+   "checkedBy": "3 faces × 4 suits",
+   "passed": true
+  },
+  {
+   "id": "PR03-PFp",
+   "quantity": "as a percent",
+   "value": "23.08%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR03-PD",
+   "quantity": "P(doubles)",
+   "value": "1/6",
+   "computedBy": "list",
+   "checkedBy": "six doubles",
+   "passed": true
+  },
+  {
+   "id": "PR03-P12",
+   "quantity": "P(sum 12)",
+   "value": "1/36",
+   "computedBy": "list",
+   "checkedBy": "only (6,6)",
+   "passed": true
+  },
+  {
+   "id": "PR03-P13",
+   "quantity": "P(sum 13)",
+   "value": "0",
+   "computedBy": "list",
+   "checkedBy": "impossible",
+   "passed": true
+  },
+  {
+   "id": "PR03-H10",
+   "quantity": "Simulation, seed 105: sums of 7 in 10 trials",
+   "value": "1",
+   "computedBy": "mulberry32 (Python port)",
+   "checkedBy": "second implementation (C 32-bit arithmetic)",
+   "passed": true
+  },
+  {
+   "id": "PR03-H100",
+   "quantity": "Simulation: sums of 7 in 100 trials",
+   "value": "11",
+   "computedBy": "port",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-H1000",
+   "quantity": "Simulation: sums of 7 in 1,000 trials",
+   "value": "170",
+   "computedBy": "port",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-E10",
+   "quantity": "Empirical probability after 10 trials",
+   "value": "0.1000",
+   "computedBy": "hits/trials",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-E100",
+   "quantity": "Empirical probability after 100 trials",
+   "value": "0.1100",
+   "computedBy": "hits/trials",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-E1000",
+   "quantity": "Empirical probability after 1,000 trials",
+   "value": "0.1700",
+   "computedBy": "hits/trials",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-T7",
+   "quantity": "Theoretical P(sum 7) to 4 decimals",
+   "value": "0.1667",
+   "computedBy": "decimal",
+   "checkedBy": "fraction",
+   "passed": true
+  },
+  {
+   "id": "PR03-C10",
+   "quantity": "Coin simulation (seed 105): heads in 10 flips",
+   "value": "4",
+   "computedBy": "port",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-C1000",
+   "quantity": "Coin simulation: heads in 1,000 flips",
+   "value": "497",
+   "computedBy": "port",
+   "checkedBy": "second implementation",
+   "passed": true
+  },
+  {
+   "id": "PR03-eP",
+   "quantity": "Exit: P(sum at least 10)",
+   "value": "1/6",
+   "computedBy": "list",
+   "checkedBy": "(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)",
+   "passed": true
+  },
+  {
+   "id": "PR03-ePp",
+   "quantity": "as a percent",
+   "value": "16.67%",
+   "computedBy": "decimal",
+   "checkedBy": "hand",
+   "passed": true
+  },
+  {
+   "id": "PR03-eR",
+   "quantity": "Exit: P(red card)",
+   "value": "1/2",
+   "computedBy": "count",
+   "checkedBy": "two red suits",
+   "passed": true
+  }
+ ],
+ "review": {
+  "status": "Written at release (2026-12-10); math checked",
+  "mathChecked": true,
+  "checks": 23
+ }
+}

@@ -1,0 +1,5574 @@
+{
+ "schemaVersion": "1.0",
+ "generated": "2026-12-10",
+ "presets": [
+  {
+   "tool": "Growth Explorer",
+   "id": "two-towns",
+   "title": "Two towns: +800 per year vs +3% per year",
+   "lesson": "GF-04",
+   "inputs": {
+    "P0": 20000,
+    "d": 800,
+    "r": 0.03,
+    "steps": 30
+   },
+   "expectedSummary": {
+    "explain": "Shows P_t = 20,000 + 800t and P_t = 20,000(1.03)^t with each substitution, and the recursive steps for years 1–3. Populations are rounded to the nearest person.",
+    "interpret": "\"During which year does Town B first have more people than Town A?\" (Year 20; the curves cross at about t = 19.53.)"
+   },
+   "mathCheckIds": [
+    "GF04-A5",
+    "GF04-B1",
+    "GF04-B2",
+    "GF04-B3",
+    "GF04-B4",
+    "GF04-B5",
+    "GF04-A10",
+    "GF04-B10",
+    "GF04-A20",
+    "GF04-B20",
+    "GF04-A30",
+    "GF04-B30",
+    "GF04-B19",
+    "GF04-A19",
+    "GF04-YR",
+    "GF04-CR",
+    "GF04-R1",
+    "GF04-R2",
+    "GF04-E10L",
+    "GF04-E10E",
+    "GF04-E3E",
+    "GF04-E2E",
+    "GF04-D3",
+    "GF04-W1",
+    "GF04-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "classify-tables",
+   "title": "Linear or exponential?",
+   "lesson": "GF-04",
+   "inputs": {
+    "tables": [
+     [
+      50,
+      60,
+      72,
+      86.4
+     ],
+     [
+      50,
+      60,
+      70,
+      80
+     ]
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Computes differences and ratios for each table.",
+    "interpret": "Which table has a constant ratio? What is r?"
+   },
+   "mathCheckIds": [
+    "GF04-A5",
+    "GF04-B1",
+    "GF04-B2",
+    "GF04-B3",
+    "GF04-B4",
+    "GF04-B5",
+    "GF04-A10",
+    "GF04-B10",
+    "GF04-A20",
+    "GF04-B20",
+    "GF04-A30",
+    "GF04-B30",
+    "GF04-B19",
+    "GF04-A19",
+    "GF04-YR",
+    "GF04-CR",
+    "GF04-R1",
+    "GF04-R2",
+    "GF04-E10L",
+    "GF04-E10E",
+    "GF04-E3E",
+    "GF04-E2E",
+    "GF04-D3",
+    "GF04-W1",
+    "GF04-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "steady-saver",
+   "title": "$150 a month at 4.8% for 25 years",
+   "lesson": "GF-08",
+   "inputs": {
+    "deposit": 150,
+    "r": 0.048,
+    "n": 12,
+    "t": 25
+   },
+   "expectedSummary": {
+    "explain": "Shows the first three months step by step, then the formula with every substitution.",
+    "interpret": "\"How much of the $86,706.72 is interest?\" ($41,706.72)"
+   },
+   "mathCheckIds": [
+    "GF08-M1",
+    "GF08-M2",
+    "GF08-M3",
+    "GF08-I",
+    "GF08-FV",
+    "GF08-DEP",
+    "GF08-INT",
+    "GF08-LUMP",
+    "GF08-LUMPI",
+    "GF08-E22",
+    "GF08-E32",
+    "GF08-D22",
+    "GF08-D32",
+    "GF08-GAP",
+    "GF08-GOAL",
+    "GF08-GOALCHK",
+    "GF08-XF",
+    "GF08-XD",
+    "GF08-XI",
+    "GF08-W1",
+    "GF08-W1D",
+    "GF08-W1M3",
+    "GF08-W2",
+    "GF08-W3",
+    "GF08-C1",
+    "GF08-C1I"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "lump-vs-monthly",
+   "title": "One-time deposit vs monthly deposits",
+   "lesson": "GF-08",
+   "inputs": {
+    "lump": 45000,
+    "deposit": 150,
+    "r": 0.048,
+    "n": 12,
+    "t": 25
+   },
+   "expectedSummary": {
+    "explain": "One-time: 45,000(1.004)^300 = $149,048.07. Monthly: $86,706.72.",
+    "interpret": "Why is the lump sum worth more?"
+   },
+   "mathCheckIds": [
+    "GF08-M1",
+    "GF08-M2",
+    "GF08-M3",
+    "GF08-I",
+    "GF08-FV",
+    "GF08-DEP",
+    "GF08-INT",
+    "GF08-LUMP",
+    "GF08-LUMPI",
+    "GF08-E22",
+    "GF08-E32",
+    "GF08-D22",
+    "GF08-D32",
+    "GF08-GAP",
+    "GF08-GOAL",
+    "GF08-GOALCHK",
+    "GF08-XF",
+    "GF08-XD",
+    "GF08-XI",
+    "GF08-W1",
+    "GF08-W1D",
+    "GF08-W1M3",
+    "GF08-W2",
+    "GF08-W3",
+    "GF08-C1",
+    "GF08-C1I"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "early-vs-late",
+   "title": "Start at 22 or at 32",
+   "lesson": "GF-08",
+   "inputs": {
+    "deposit": 150,
+    "r": 0.048,
+    "n": 12,
+    "t": [
+     43,
+     33
+    ]
+   },
+   "expectedSummary": {
+    "explain": "43 years: $256,689.44 from $77,400.00 deposited; 33 years: $144,713.92 from $59,400.00 deposited.",
+    "interpret": "Starting 10 years earlier adds $111,975.52."
+   },
+   "mathCheckIds": [
+    "GF08-M1",
+    "GF08-M2",
+    "GF08-M3",
+    "GF08-I",
+    "GF08-FV",
+    "GF08-DEP",
+    "GF08-INT",
+    "GF08-LUMP",
+    "GF08-LUMPI",
+    "GF08-E22",
+    "GF08-E32",
+    "GF08-D22",
+    "GF08-D32",
+    "GF08-GAP",
+    "GF08-GOAL",
+    "GF08-GOALCHK",
+    "GF08-XF",
+    "GF08-XD",
+    "GF08-XI",
+    "GF08-W1",
+    "GF08-W1D",
+    "GF08-W1M3",
+    "GF08-W2",
+    "GF08-W3",
+    "GF08-C1",
+    "GF08-C1I"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "goal-deposit",
+   "title": "Monthly deposit for a goal",
+   "lesson": "GF-08",
+   "inputs": {
+    "goal": 250000,
+    "r": 0.048,
+    "n": 12,
+    "t": 30
+   },
+   "expectedSummary": {
+    "explain": "Solves the annuity formula for the deposit, one step at a time.",
+    "interpret": "\"About $311.66 a month reaches $250,000 in 30 years at 4.8%.\""
+   },
+   "mathCheckIds": [
+    "GF08-M1",
+    "GF08-M2",
+    "GF08-M3",
+    "GF08-I",
+    "GF08-FV",
+    "GF08-DEP",
+    "GF08-INT",
+    "GF08-LUMP",
+    "GF08-LUMPI",
+    "GF08-E22",
+    "GF08-E32",
+    "GF08-D22",
+    "GF08-D32",
+    "GF08-GAP",
+    "GF08-GOAL",
+    "GF08-GOALCHK",
+    "GF08-XF",
+    "GF08-XD",
+    "GF08-XI",
+    "GF08-W1",
+    "GF08-W1D",
+    "GF08-W1M3",
+    "GF08-W2",
+    "GF08-W3",
+    "GF08-C1",
+    "GF08-C1I"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "car-three-offers",
+   "title": "$24,000 car loan: three offers",
+   "lesson": "GF-09",
+   "inputs": {
+    "P0": 24000,
+    "offers": [
+     {
+      "r": 0.059,
+      "t": 4
+     },
+     {
+      "r": 0.064,
+      "t": 5
+     },
+     {
+      "r": 0.072,
+      "t": 6
+     }
+    ],
+    "n": 12
+   },
+   "expectedSummary": {
+    "explain": "Substitutes each offer into PMT = P_0(r/n)/(1 − (1 + r/n)^(−nt)), then total paid = PMT·n·t and interest = total − P_0.",
+    "interpret": "Which offer has the lowest payment? The lowest total cost? Why are they different?"
+   },
+   "mathCheckIds": [
+    "GF09-OAP",
+    "GF09-OAT",
+    "GF09-OAI",
+    "GF09-OBP",
+    "GF09-OBT",
+    "GF09-OBI",
+    "GF09-OCP",
+    "GF09-OCT",
+    "GF09-OCI",
+    "GF09-DIFF",
+    "GF09-PDIFF",
+    "GF09-M30P",
+    "GF09-M30T",
+    "GF09-M30I",
+    "GF09-M15P",
+    "GF09-M15T",
+    "GF09-M15I",
+    "GF09-MD",
+    "GF09-MPD",
+    "GF09-AF",
+    "GF09-SL1",
+    "GF09-SL4",
+    "GF09-SLT",
+    "GF09-CP",
+    "GF09-CT",
+    "GF09-XP1",
+    "GF09-XP2",
+    "GF09-XI1",
+    "GF09-XI2",
+    "GF09-W1",
+    "GF09-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "mortgage-15-vs-30",
+   "title": "$280,000 mortgage: 15 years vs 30 years",
+   "lesson": "GF-09",
+   "inputs": {
+    "P0": 280000,
+    "offers": [
+     {
+      "r": 0.0625,
+      "t": 30
+     },
+     {
+      "r": 0.0565,
+      "t": 15
+     }
+    ],
+    "n": 12
+   },
+   "expectedSummary": {
+    "explain": "Same formula; shows nt = 360 and nt = 180.",
+    "interpret": "The 15-year loan costs $586.17 more each month but saves $204,811.20 in interest."
+   },
+   "mathCheckIds": [
+    "GF09-OAP",
+    "GF09-OAT",
+    "GF09-OAI",
+    "GF09-OBP",
+    "GF09-OBT",
+    "GF09-OBI",
+    "GF09-OCP",
+    "GF09-OCT",
+    "GF09-OCI",
+    "GF09-DIFF",
+    "GF09-PDIFF",
+    "GF09-M30P",
+    "GF09-M30T",
+    "GF09-M30I",
+    "GF09-M15P",
+    "GF09-M15T",
+    "GF09-M15I",
+    "GF09-MD",
+    "GF09-MPD",
+    "GF09-AF",
+    "GF09-SL1",
+    "GF09-SL4",
+    "GF09-SLT",
+    "GF09-CP",
+    "GF09-CT",
+    "GF09-XP1",
+    "GF09-XP2",
+    "GF09-XI1",
+    "GF09-XI2",
+    "GF09-W1",
+    "GF09-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "max-loan-for-payment",
+   "title": "How much can I borrow?",
+   "lesson": "GF-09",
+   "inputs": {
+    "PMT": 450,
+    "r": 0.064,
+    "n": 12,
+    "t": 5
+   },
+   "expectedSummary": {
+    "explain": "Solves the PMT formula for P_0 step by step.",
+    "interpret": "A $450 payment supports a loan of about $23,054.06."
+   },
+   "mathCheckIds": [
+    "GF09-OAP",
+    "GF09-OAT",
+    "GF09-OAI",
+    "GF09-OBP",
+    "GF09-OBT",
+    "GF09-OBI",
+    "GF09-OCP",
+    "GF09-OCT",
+    "GF09-OCI",
+    "GF09-DIFF",
+    "GF09-PDIFF",
+    "GF09-M30P",
+    "GF09-M30T",
+    "GF09-M30I",
+    "GF09-M15P",
+    "GF09-M15T",
+    "GF09-M15I",
+    "GF09-MD",
+    "GF09-MPD",
+    "GF09-AF",
+    "GF09-SL1",
+    "GF09-SL4",
+    "GF09-SLT",
+    "GF09-CP",
+    "GF09-CT",
+    "GF09-XP1",
+    "GF09-XP2",
+    "GF09-XI1",
+    "GF09-XI2",
+    "GF09-W1",
+    "GF09-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "student-loan-semesters",
+   "title": "Optional: student-loan interest semester by semester (CR-04)",
+   "lesson": "GF-09",
+   "inputs": {
+    "perSemester": 3000,
+    "r": 0.065,
+    "semesters": 8,
+    "semesterLengthYears": 0.5
+   },
+   "expectedSummary": {
+    "explain": "Each semester: interest = balance × 0.065 × 0.5 (simple interest; not added to the balance in this simplified example).",
+    "interpret": "After 8 semesters, $3,510.00 of interest has been charged on $24,000 borrowed, before the first payment."
+   },
+   "mathCheckIds": [
+    "GF09-OAP",
+    "GF09-OAT",
+    "GF09-OAI",
+    "GF09-OBP",
+    "GF09-OBT",
+    "GF09-OBI",
+    "GF09-OCP",
+    "GF09-OCT",
+    "GF09-OCI",
+    "GF09-DIFF",
+    "GF09-PDIFF",
+    "GF09-M30P",
+    "GF09-M30T",
+    "GF09-M30I",
+    "GF09-M15P",
+    "GF09-M15T",
+    "GF09-M15I",
+    "GF09-MD",
+    "GF09-MPD",
+    "GF09-AF",
+    "GF09-SL1",
+    "GF09-SL4",
+    "GF09-SLT",
+    "GF09-CP",
+    "GF09-CT",
+    "GF09-XP1",
+    "GF09-XP2",
+    "GF09-XI1",
+    "GF09-XI2",
+    "GF09-W1",
+    "GF09-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer (normal distribution)",
+   "id": "battery-life",
+   "title": "Model A battery life: mean 34 hours, SD 8 hours (made-up data)",
+   "lesson": "ST-06",
+   "inputs": {
+    "mu": 34,
+    "sigma": 8,
+    "tableMode": true
+   },
+   "expectedSummary": {
+    "explain": "Shows z = (x − μ)/σ, the rounded z, the table area, and the final percent.",
+    "interpret": "\"46 hours is at about the 93rd percentile: it lasts longer than about 93.32% of phones.\""
+   },
+   "mathCheckIds": [
+    "ST06-Z46",
+    "ST06-A46",
+    "ST06-P46",
+    "ST06-U46",
+    "ST06-Z30",
+    "ST06-A30",
+    "ST06-BTW",
+    "ST06-WRONG",
+    "ST06-Z50",
+    "ST06-U50",
+    "ST06-N50",
+    "ST06-E50",
+    "ST06-ZB",
+    "ST06-AB",
+    "ST06-Z90",
+    "ST06-X90",
+    "ST06-ER1",
+    "ST06-ER2",
+    "ST06-C1Z",
+    "ST06-C1A",
+    "ST06-C2",
+    "ST06-XZ",
+    "ST06-XA",
+    "ST06-A38",
+    "ST06-A18",
+    "ST06-XB"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer (normal distribution)",
+   "id": "compare-models",
+   "title": "Which battery is more unusual?",
+   "lesson": "ST-06",
+   "inputs": {
+    "A": {
+     "mu": 34,
+     "sigma": 8,
+     "x": 46
+    },
+    "B": {
+     "mu": 25,
+     "sigma": 5,
+     "x": 33
+    }
+   },
+   "expectedSummary": {
+    "explain": "Model A: z = 1.50; model B: z = 1.60.",
+    "interpret": "Model B's 33 hours is more unusual (percentile 94.52% vs 93.32%)."
+   },
+   "mathCheckIds": [
+    "ST06-Z46",
+    "ST06-A46",
+    "ST06-P46",
+    "ST06-U46",
+    "ST06-Z30",
+    "ST06-A30",
+    "ST06-BTW",
+    "ST06-WRONG",
+    "ST06-Z50",
+    "ST06-U50",
+    "ST06-N50",
+    "ST06-E50",
+    "ST06-ZB",
+    "ST06-AB",
+    "ST06-Z90",
+    "ST06-X90",
+    "ST06-ER1",
+    "ST06-ER2",
+    "ST06-C1Z",
+    "ST06-C1A",
+    "ST06-C2",
+    "ST06-XZ",
+    "ST06-XA",
+    "ST06-A38",
+    "ST06-A18",
+    "ST06-XB"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer (normal distribution)",
+   "id": "predict-shipment",
+   "title": "Predicting a shipment of 1,200 phones",
+   "lesson": "ST-06",
+   "inputs": {
+    "mu": 34,
+    "sigma": 8,
+    "n": 1200,
+    "threshold": 50
+   },
+   "expectedSummary": {
+    "explain": "Area above 50 hours = 2.28%; 1,200 × 2.28% ≈ 27.4 phones.",
+    "interpret": "About 27 phones, assuming the new phones follow the same model."
+   },
+   "mathCheckIds": [
+    "ST06-Z46",
+    "ST06-A46",
+    "ST06-P46",
+    "ST06-U46",
+    "ST06-Z30",
+    "ST06-A30",
+    "ST06-BTW",
+    "ST06-WRONG",
+    "ST06-Z50",
+    "ST06-U50",
+    "ST06-N50",
+    "ST06-E50",
+    "ST06-ZB",
+    "ST06-AB",
+    "ST06-Z90",
+    "ST06-X90",
+    "ST06-ER1",
+    "ST06-ER2",
+    "ST06-C1Z",
+    "ST06-C1A",
+    "ST06-C2",
+    "ST06-XZ",
+    "ST06-XA",
+    "ST06-A38",
+    "ST06-A18",
+    "ST06-XB"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench (contingency table)",
+   "id": "commute-survey",
+   "title": "Commute and lateness survey (made-up data, 400 students)",
+   "lesson": "PR-05",
+   "inputs": {
+    "caption": "Made-up survey of 400 students: how they usually get to campus, and whether they were late to an 8 a.m. class at least once this month",
+    "columns": [
+     "Late at least once",
+     "Not late",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Drive",
+      90,
+      150,
+      240
+     ],
+     [
+      "Public transit",
+      45,
+      55,
+      100
+     ],
+     [
+      "Walk or bike",
+      15,
+      45,
+      60
+     ],
+     [
+      "Total",
+      150,
+      250,
+      400
+     ]
+    ]
+   },
+   "expectedSummary": {
+    "explain": "For \"given\" questions, the tool dims every row or column outside the given group and shows the new denominator.",
+    "interpret": "\"Among transit riders, 45.0% were late; among late students, 30.0% ride transit.\""
+   },
+   "mathCheckIds": [
+    "PR05-PL",
+    "PR05-PLd",
+    "PR05-PT",
+    "PR05-LgT",
+    "PR05-LgTd",
+    "PR05-TgL",
+    "PR05-TgLd",
+    "PR05-LgD",
+    "PR05-LgW",
+    "PR05-ANDt",
+    "PR05-ANDm",
+    "PR05-ANDd",
+    "PR05-WI",
+    "PR05-IND",
+    "PR05-DEP",
+    "PR05-B2",
+    "PR05-B2b",
+    "PR05-B2r",
+    "PR05-OR",
+    "PR05-C1",
+    "PR05-C2",
+    "PR05-X1",
+    "PR05-X2",
+    "PR05-X3",
+    "PR05-X4"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench (contingency table)",
+   "id": "both-late",
+   "title": "Choosing two students without replacement",
+   "lesson": "PR-05",
+   "inputs": {
+    "total": 400,
+    "late": 150,
+    "picks": 2
+   },
+   "expectedSummary": {
+    "explain": "Without replacement: 150/400 × 149/399 ≈ 0.1400. With replacement: 0.1406.",
+    "interpret": "Why is the difference so small here? When would it be large?"
+   },
+   "mathCheckIds": [
+    "PR05-PL",
+    "PR05-PLd",
+    "PR05-PT",
+    "PR05-LgT",
+    "PR05-LgTd",
+    "PR05-TgL",
+    "PR05-TgLd",
+    "PR05-LgD",
+    "PR05-LgW",
+    "PR05-ANDt",
+    "PR05-ANDm",
+    "PR05-ANDd",
+    "PR05-WI",
+    "PR05-IND",
+    "PR05-DEP",
+    "PR05-B2",
+    "PR05-B2b",
+    "PR05-B2r",
+    "PR05-OR",
+    "PR05-C1",
+    "PR05-C2",
+    "PR05-X1",
+    "PR05-X2",
+    "PR05-X3",
+    "PR05-X4"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench (contingency table)",
+   "id": "coffee-exam",
+   "title": "Exit-ticket table (made-up data)",
+   "lesson": "PR-05",
+   "inputs": {
+    "caption": "Made-up data: 200 students, coffee before the exam, and whether they passed",
+    "columns": [
+     "Passed",
+     "Did not pass",
+     "Total"
+    ],
+    "rows": [
+     [
+      "Coffee",
+      52,
+      28,
+      80
+     ],
+     [
+      "No coffee",
+      78,
+      42,
+      120
+     ],
+     [
+      "Total",
+      130,
+      70,
+      200
+     ]
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Same steps as \"commute-survey\".",
+    "interpret": "Is coffee related to passing in this table?"
+   },
+   "mathCheckIds": [
+    "PR05-PL",
+    "PR05-PLd",
+    "PR05-PT",
+    "PR05-LgT",
+    "PR05-LgTd",
+    "PR05-TgL",
+    "PR05-TgLd",
+    "PR05-LgD",
+    "PR05-LgW",
+    "PR05-ANDt",
+    "PR05-ANDm",
+    "PR05-ANDd",
+    "PR05-WI",
+    "PR05-IND",
+    "PR05-DEP",
+    "PR05-B2",
+    "PR05-B2b",
+    "PR05-B2r",
+    "PR05-OR",
+    "PR05-C1",
+    "PR05-C2",
+    "PR05-X1",
+    "PR05-X2",
+    "PR05-X3",
+    "PR05-X4"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "spring-event",
+   "title": "Spring event: 29 voters, four options",
+   "lesson": "VA-02",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "ACDB",
+      "count": 2
+     },
+     {
+      "rank": "CDAB",
+      "count": 9
+     },
+     {
+      "rank": "BADC",
+      "count": 13
+     },
+     {
+      "rank": "DCAB",
+      "count": 5
+     }
+    ],
+    "names": {
+     "A": "Arcade night",
+     "B": "Bowling",
+     "C": "Comedy show",
+     "D": "Dance"
+    }
+   },
+   "expectedSummary": {
+    "explain": "Each round lists the first-place counts, the eliminated candidate, and where each transferred ballot goes; each matchup lists the ballot columns for each side.",
+    "interpret": "Plurality: B (13 votes, short of the 15 needed for a majority); Borda count: D (77 points); plurality with elimination: C; pairwise comparison: A (3 points)."
+   },
+   "mathCheckIds": [
+    "VA02-PLB",
+    "VA02-MAJ",
+    "VA02-BOA",
+    "VA02-BOB",
+    "VA02-BOC",
+    "VA02-BOD",
+    "VA02-R1",
+    "VA02-R2",
+    "VA02-R3",
+    "VA02-WPE",
+    "VA02-HAB",
+    "VA02-HAC",
+    "VA02-HAD",
+    "VA02-HBC",
+    "VA02-HBD",
+    "VA02-HCD",
+    "VA02-PTA",
+    "VA02-PTB",
+    "VA02-PTC",
+    "VA02-PTD",
+    "VA02-W4",
+    "VA02-XPE",
+    "VA02-XPW",
+    "VA02-XPL",
+    "VA02-XR2",
+    "VA02-XYX",
+    "VA02-XYZ",
+    "VA02-XBO"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "exit-check",
+   "title": "Exit-ticket schedule (for self-check after the ticket)",
+   "lesson": "VA-02",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "XYZ",
+      "count": 7
+     },
+     {
+      "rank": "YZX",
+      "count": 5
+     },
+     {
+      "rank": "ZYX",
+      "count": 4
+     }
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Same steps as above.",
+    "interpret": "Plurality picks X; the other methods pick Y."
+   },
+   "mathCheckIds": [
+    "VA02-PLB",
+    "VA02-MAJ",
+    "VA02-BOA",
+    "VA02-BOB",
+    "VA02-BOC",
+    "VA02-BOD",
+    "VA02-R1",
+    "VA02-R2",
+    "VA02-R3",
+    "VA02-WPE",
+    "VA02-HAB",
+    "VA02-HAC",
+    "VA02-HAD",
+    "VA02-HBC",
+    "VA02-HBD",
+    "VA02-HCD",
+    "VA02-PTA",
+    "VA02-PTB",
+    "VA02-PTC",
+    "VA02-PTD",
+    "VA02-W4",
+    "VA02-XPE",
+    "VA02-XPW",
+    "VA02-XPL",
+    "VA02-XR2",
+    "VA02-XYX",
+    "VA02-XYZ",
+    "VA02-XBO"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "tutors-hamilton",
+   "title": "30 tutors, five courses (made-up enrollments)",
+   "lesson": "VA-04",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Intro Statistics",
+      "population": 690
+     },
+     {
+      "name": "Biology I",
+      "population": 110
+     },
+     {
+      "name": "Chemistry I",
+      "population": 80
+     },
+     {
+      "name": "Economics I",
+      "population": 70
+     },
+     {
+      "name": "Physics I",
+      "population": 40
+     }
+    ],
+    "seats": 30,
+    "method": "Hamilton"
+   },
+   "expectedSummary": {
+    "explain": "Standard divisor 33.00; quotas 20.91, 3.33, 2.42, 2.12, 1.21; lower quotas total 28; leftover tutors go to the largest fractional parts.",
+    "interpret": "Hamilton result: 21, 3, 3, 2, 1. Each course gets its lower or upper quota."
+   },
+   "mathCheckIds": [
+    "VA04-SD",
+    "VA04-Q0",
+    "VA04-Q1",
+    "VA04-Q2",
+    "VA04-Q3",
+    "VA04-Q4",
+    "VA04-LQS",
+    "VA04-RQS",
+    "VA04-HAM",
+    "VA04-HOK",
+    "VA04-JEF",
+    "VA04-JOK",
+    "VA04-FR",
+    "VA04-XSD",
+    "VA04-XQ0",
+    "VA04-XQ1",
+    "VA04-XQ2",
+    "VA04-XH",
+    "VA04-CSD",
+    "VA04-CQ0",
+    "VA04-CQ1",
+    "VA04-CQ2",
+    "VA04-CH",
+    "VA04-CRS",
+    "VA04-W1",
+    "VA04-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "tutors-compare",
+   "title": "Teaser: a method that breaks the quota rule",
+   "lesson": "VA-04",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Intro Statistics",
+      "population": 690
+     },
+     {
+      "name": "Biology I",
+      "population": 110
+     },
+     {
+      "name": "Chemistry I",
+      "population": 80
+     },
+     {
+      "name": "Economics I",
+      "population": 70
+     },
+     {
+      "name": "Physics I",
+      "population": 40
+     }
+    ],
+    "seats": 30,
+    "methods": [
+     "Hamilton",
+     "Jefferson"
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Jefferson gives 22, 3, 2, 2, 1.",
+    "interpret": "Intro Statistics receives 22 tutors under Jefferson's method, above its upper quota of 21, so the quota rule is broken."
+   },
+   "mathCheckIds": [
+    "VA04-SD",
+    "VA04-Q0",
+    "VA04-Q1",
+    "VA04-Q2",
+    "VA04-Q3",
+    "VA04-Q4",
+    "VA04-LQS",
+    "VA04-RQS",
+    "VA04-HAM",
+    "VA04-HOK",
+    "VA04-JEF",
+    "VA04-JOK",
+    "VA04-FR",
+    "VA04-XSD",
+    "VA04-XQ0",
+    "VA04-XQ1",
+    "VA04-XQ2",
+    "VA04-XH",
+    "VA04-CSD",
+    "VA04-CQ0",
+    "VA04-CQ1",
+    "VA04-CQ2",
+    "VA04-CH",
+    "VA04-CRS",
+    "VA04-W1",
+    "VA04-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "dorm-check",
+   "title": "Check for understanding: 12 study rooms for three dorm floors",
+   "lesson": "VA-04",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Floor 1",
+      "population": 125
+     },
+     {
+      "name": "Floor 2",
+      "population": 205
+     },
+     {
+      "name": "Floor 3",
+      "population": 70
+     }
+    ],
+    "seats": 12,
+    "method": "Hamilton"
+   },
+   "expectedSummary": {
+    "explain": "Same steps as the main preset.",
+    "interpret": "Hamilton: 4, 6, 2."
+   },
+   "mathCheckIds": [
+    "VA04-SD",
+    "VA04-Q0",
+    "VA04-Q1",
+    "VA04-Q2",
+    "VA04-Q3",
+    "VA04-Q4",
+    "VA04-LQS",
+    "VA04-RQS",
+    "VA04-HAM",
+    "VA04-HOK",
+    "VA04-JEF",
+    "VA04-JOK",
+    "VA04-FR",
+    "VA04-XSD",
+    "VA04-XQ0",
+    "VA04-XQ1",
+    "VA04-XQ2",
+    "VA04-XH",
+    "VA04-CSD",
+    "VA04-CQ0",
+    "VA04-CQ1",
+    "VA04-CQ2",
+    "VA04-CH",
+    "VA04-CRS",
+    "VA04-W1",
+    "VA04-W2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (continuous)",
+   "id": "cake-divider-chooser",
+   "title": "Opener: Divider-Chooser with Fay and Eli",
+   "lesson": "FD-02",
+   "inputs": {
+    "segments": [
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "values": {
+     "Fay": [
+      3,
+      9,
+      6
+     ],
+     "Eli": [
+      9,
+      3,
+      3
+     ]
+    },
+    "divider": "Fay"
+   },
+   "expectedSummary": {
+    "explain": "Fay cuts at 6.67 inches so each side is worth $9.00 to her; Eli values the sides at $11.00 and $4.00 and picks the left.",
+    "interpret": "Both get at least half of the cake by their own values."
+   },
+   "mathCheckIds": [
+    "FD02-FSDana",
+    "FD02-FSEli",
+    "FD02-FSFay",
+    "FD02-FSGia",
+    "FD02-C1",
+    "FD02-C2",
+    "FD02-LEN1",
+    "FD02-LEN2",
+    "FD02-LEN3",
+    "FD02-VDana1",
+    "FD02-PDana1",
+    "FD02-VDana2",
+    "FD02-PDana2",
+    "FD02-VDana3",
+    "FD02-PDana3",
+    "FD02-VEli1",
+    "FD02-PEli1",
+    "FD02-VEli2",
+    "FD02-PEli2",
+    "FD02-VEli3",
+    "FD02-PEli3",
+    "FD02-VFay1",
+    "FD02-PFay1",
+    "FD02-VFay2",
+    "FD02-PFay2",
+    "FD02-VFay3",
+    "FD02-PFay3",
+    "FD02-VGia1",
+    "FD02-PGia1",
+    "FD02-VGia2",
+    "FD02-PGia2",
+    "FD02-VGia3",
+    "FD02-PGia3",
+    "FD02-DE",
+    "FD02-DF",
+    "FD02-DG",
+    "FD02-GC",
+    "FD02-GCUT",
+    "FD02-EX",
+    "FD02-EY",
+    "FD02-GY",
+    "FD02-EXP",
+    "FD02-GYP",
+    "FD02-ALT",
+    "FD02-ALTE",
+    "FD02-FCUT",
+    "FD02-FL",
+    "FD02-FR",
+    "FD02-XD1",
+    "FD02-XD2",
+    "FD02-XC"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (continuous)",
+   "id": "cake-lone-divider-A",
+   "title": "Scenario A: Lone Divider with Dana (divider), Eli, and Fay — no conflict",
+   "lesson": "FD-02",
+   "inputs": {
+    "segments": [
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "values": {
+     "Dana": [
+      4,
+      4,
+      10
+     ],
+     "Eli": [
+      9,
+      3,
+      3
+     ],
+     "Fay": [
+      3,
+      9,
+      6
+     ]
+    },
+    "divider": "Dana"
+   },
+   "expectedSummary": {
+    "explain": "Cuts at 6.0 in and 9.6 in. Eli declares piece 1; Fay declares pieces 1 and 2. Eli gets piece 1, Fay piece 2, Dana piece 3.",
+    "interpret": "Final values: Eli $10.50 (fair share $5.00), Fay $6.90 (fair share $6.00), Dana $6.00 (fair share $6.00)."
+   },
+   "mathCheckIds": [
+    "FD02-FSDana",
+    "FD02-FSEli",
+    "FD02-FSFay",
+    "FD02-FSGia",
+    "FD02-C1",
+    "FD02-C2",
+    "FD02-LEN1",
+    "FD02-LEN2",
+    "FD02-LEN3",
+    "FD02-VDana1",
+    "FD02-PDana1",
+    "FD02-VDana2",
+    "FD02-PDana2",
+    "FD02-VDana3",
+    "FD02-PDana3",
+    "FD02-VEli1",
+    "FD02-PEli1",
+    "FD02-VEli2",
+    "FD02-PEli2",
+    "FD02-VEli3",
+    "FD02-PEli3",
+    "FD02-VFay1",
+    "FD02-PFay1",
+    "FD02-VFay2",
+    "FD02-PFay2",
+    "FD02-VFay3",
+    "FD02-PFay3",
+    "FD02-VGia1",
+    "FD02-PGia1",
+    "FD02-VGia2",
+    "FD02-PGia2",
+    "FD02-VGia3",
+    "FD02-PGia3",
+    "FD02-DE",
+    "FD02-DF",
+    "FD02-DG",
+    "FD02-GC",
+    "FD02-GCUT",
+    "FD02-EX",
+    "FD02-EY",
+    "FD02-GY",
+    "FD02-EXP",
+    "FD02-GYP",
+    "FD02-ALT",
+    "FD02-ALTE",
+    "FD02-FCUT",
+    "FD02-FL",
+    "FD02-FR",
+    "FD02-XD1",
+    "FD02-XD2",
+    "FD02-XC"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (continuous)",
+   "id": "cake-lone-divider-B",
+   "title": "Scenario B: Gia replaces Fay — a conflict",
+   "lesson": "FD-02",
+   "inputs": {
+    "segments": [
+     [
+      0,
+      4
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      8,
+      12
+     ]
+    ],
+    "values": {
+     "Dana": [
+      4,
+      4,
+      10
+     ],
+     "Eli": [
+      9,
+      3,
+      3
+     ],
+     "Gia": [
+      6,
+      6,
+      6
+     ]
+    },
+    "divider": "Dana"
+   },
+   "expectedSummary": {
+    "explain": "Eli and Gia both declare only piece 1. Dana takes uncontested piece 2 (coin flip between 2 and 3). Pieces 1 and 3 are combined (worth $12.60 to Gia); Gia, chosen as divider by a coin flip, cuts at 4.2 in so each part is worth $6.30 to her; Eli values part X at $9.15 and part Y at $3.15, so he takes X.",
+    "interpret": "Final: Dana $6.00, Eli $9.15 (61.0% of his total), Gia $6.30 (35.0% of hers). Everyone has at least a fair share."
+   },
+   "mathCheckIds": [
+    "FD02-FSDana",
+    "FD02-FSEli",
+    "FD02-FSFay",
+    "FD02-FSGia",
+    "FD02-C1",
+    "FD02-C2",
+    "FD02-LEN1",
+    "FD02-LEN2",
+    "FD02-LEN3",
+    "FD02-VDana1",
+    "FD02-PDana1",
+    "FD02-VDana2",
+    "FD02-PDana2",
+    "FD02-VDana3",
+    "FD02-PDana3",
+    "FD02-VEli1",
+    "FD02-PEli1",
+    "FD02-VEli2",
+    "FD02-PEli2",
+    "FD02-VEli3",
+    "FD02-PEli3",
+    "FD02-VFay1",
+    "FD02-PFay1",
+    "FD02-VFay2",
+    "FD02-PFay2",
+    "FD02-VFay3",
+    "FD02-PFay3",
+    "FD02-VGia1",
+    "FD02-PGia1",
+    "FD02-VGia2",
+    "FD02-PGia2",
+    "FD02-VGia3",
+    "FD02-PGia3",
+    "FD02-DE",
+    "FD02-DF",
+    "FD02-DG",
+    "FD02-GC",
+    "FD02-GCUT",
+    "FD02-EX",
+    "FD02-EY",
+    "FD02-GY",
+    "FD02-EXP",
+    "FD02-GYP",
+    "FD02-ALT",
+    "FD02-ALTE",
+    "FD02-FCUT",
+    "FD02-FL",
+    "FD02-FR",
+    "FD02-XD1",
+    "FD02-XD2",
+    "FD02-XC"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (discrete)",
+   "id": "cabin-sealed-bids",
+   "title": "Three cousins, four items (made-up bids)",
+   "lesson": "FD-04",
+   "inputs": {
+    "players": [
+     "Ava",
+     "Ben",
+     "Cam"
+    ],
+    "items": [
+     "Boat",
+     "Piano",
+     "Kayaks",
+     "Painting"
+    ],
+    "bids": {
+     "Ava": {
+      "Boat": 9000,
+      "Piano": 2400,
+      "Kayaks": 900,
+      "Painting": 1200
+     },
+     "Ben": {
+      "Boat": 7500,
+      "Piano": 3300,
+      "Kayaks": 1200,
+      "Painting": 600
+     },
+     "Cam": {
+      "Boat": 8400,
+      "Piano": 2700,
+      "Kayaks": 1500,
+      "Painting": 900
+     }
+    }
+   },
+   "expectedSummary": {
+    "explain": "Fair shares $4,500, $4,200, $4,500; winners Ava, Ben, Cam, Ava; initial payments Ava pays $5,700, Ben takes $900, Cam takes $3,000; surplus $1,800, $600 each.",
+    "interpret": "Final: Ava keeps the boat and painting and pays $5,100; Ben keeps the piano and receives $1,500; Cam keeps the kayaks and receives $3,600. Each ends $600 above a fair share by their own bids."
+   },
+   "mathCheckIds": [
+    "FD04-TOTAva",
+    "FD04-TOTBen",
+    "FD04-TOTCam",
+    "FD04-FSAva",
+    "FD04-FSBen",
+    "FD04-FSCam",
+    "FD04-WIN",
+    "FD04-RECVAva",
+    "FD04-RECVBen",
+    "FD04-RECVCam",
+    "FD04-PAYAva",
+    "FD04-PAYBen",
+    "FD04-PAYCam",
+    "FD04-SUR",
+    "FD04-SH",
+    "FD04-CASHAva",
+    "FD04-CASHBen",
+    "FD04-CASHCam",
+    "FD04-FVAva",
+    "FD04-FVBen",
+    "FD04-FVCam",
+    "FD04-ALLB",
+    "FD04-ALL3",
+    "FD04-ZERO",
+    "FD04-HON",
+    "FD04-S84",
+    "FD04-G84",
+    "FD04-S93",
+    "FD04-L93",
+    "FD04-W93",
+    "FD04-C93",
+    "FD04-XFS1",
+    "FD04-XFS2",
+    "FD04-XW",
+    "FD04-XSUR",
+    "FD04-XC1",
+    "FD04-XC2",
+    "FD04-XP2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (discrete)",
+   "id": "cabin-strategic-bid",
+   "title": "Ben shades his boat bid",
+   "lesson": "FD-04",
+   "inputs": {
+    "truth": {
+     "Ava": {
+      "Boat": 9000,
+      "Piano": 2400,
+      "Kayaks": 900,
+      "Painting": 1200
+     },
+     "Ben": {
+      "Boat": 7500,
+      "Piano": 3300,
+      "Kayaks": 1200,
+      "Painting": 600
+     },
+     "Cam": {
+      "Boat": 8400,
+      "Piano": 2700,
+      "Kayaks": 1500,
+      "Painting": 900
+     }
+    },
+    "player": "Ben",
+    "item": "Boat",
+    "bidsToTry": [
+     7500,
+     8400,
+     9300
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Honest: $4,800. Bid $8,400: $5,000 (a $200 gain, because Ava still wins the boat). Bid $9,300: Ben wins the boat and ends at $3,500.",
+    "interpret": "Overbidding helps only if you guess the others' bids correctly; guessing wrong costs Ben $1,300 here (FD-D4)."
+   },
+   "mathCheckIds": [
+    "FD04-TOTAva",
+    "FD04-TOTBen",
+    "FD04-TOTCam",
+    "FD04-FSAva",
+    "FD04-FSBen",
+    "FD04-FSCam",
+    "FD04-WIN",
+    "FD04-RECVAva",
+    "FD04-RECVBen",
+    "FD04-RECVCam",
+    "FD04-PAYAva",
+    "FD04-PAYBen",
+    "FD04-PAYCam",
+    "FD04-SUR",
+    "FD04-SH",
+    "FD04-CASHAva",
+    "FD04-CASHBen",
+    "FD04-CASHCam",
+    "FD04-FVAva",
+    "FD04-FVBen",
+    "FD04-FVCam",
+    "FD04-ALLB",
+    "FD04-ALL3",
+    "FD04-ZERO",
+    "FD04-HON",
+    "FD04-S84",
+    "FD04-G84",
+    "FD04-S93",
+    "FD04-L93",
+    "FD04-W93",
+    "FD04-C93",
+    "FD04-XFS1",
+    "FD04-XFS2",
+    "FD04-XW",
+    "FD04-XSUR",
+    "FD04-XC1",
+    "FD04-XC2",
+    "FD04-XP2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab (discrete)",
+   "id": "roommates-check",
+   "title": "Exit-ticket self-check (two roommates)",
+   "lesson": "FD-04",
+   "inputs": {
+    "players": [
+     "Roommate 1",
+     "Roommate 2"
+    ],
+    "items": [
+     "TV",
+     "Couch",
+     "Desk",
+     "Gaming chair"
+    ],
+    "bids": {
+     "Roommate 1": {
+      "TV": 300,
+      "Couch": 240,
+      "Desk": 90,
+      "Gaming chair": 150
+     },
+     "Roommate 2": {
+      "TV": 360,
+      "Couch": 150,
+      "Desk": 120,
+      "Gaming chair": 90
+     }
+    }
+   },
+   "expectedSummary": {
+    "explain": "Same steps as above.",
+    "interpret": "Roommate 1 receives $60; Roommate 2 pays $60."
+   },
+   "mathCheckIds": [
+    "FD04-TOTAva",
+    "FD04-TOTBen",
+    "FD04-TOTCam",
+    "FD04-FSAva",
+    "FD04-FSBen",
+    "FD04-FSCam",
+    "FD04-WIN",
+    "FD04-RECVAva",
+    "FD04-RECVBen",
+    "FD04-RECVCam",
+    "FD04-PAYAva",
+    "FD04-PAYBen",
+    "FD04-PAYCam",
+    "FD04-SUR",
+    "FD04-SH",
+    "FD04-CASHAva",
+    "FD04-CASHBen",
+    "FD04-CASHCam",
+    "FD04-FVAva",
+    "FD04-FVBen",
+    "FD04-FVCam",
+    "FD04-ALLB",
+    "FD04-ALL3",
+    "FD04-ZERO",
+    "FD04-HON",
+    "FD04-S84",
+    "FD04-G84",
+    "FD04-S93",
+    "FD04-L93",
+    "FD04-W93",
+    "FD04-C93",
+    "FD04-XFS1",
+    "FD04-XFS2",
+    "FD04-XW",
+    "FD04-XSUR",
+    "FD04-XC1",
+    "FD04-XC2",
+    "FD04-XP2"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "entry-check",
+   "title": "Compound interest entry check: $5,000, 4.2%, monthly, 6 years",
+   "lesson": "T-01",
+   "inputs": {
+    "P0": 5000,
+    "r": 0.042,
+    "n": 12,
+    "t": 6
+   },
+   "expectedSummary": {
+    "explain": "r/n = 0.0035; nt = 72; 1.0035^72 then × 5,000 = $6,430.15.",
+    "interpret": "Which intermediate value did your work get wrong (if any)?"
+   },
+   "mathCheckIds": [
+    "T01-I",
+    "T01-N",
+    "T01-OK",
+    "T01-E1",
+    "T01-E2",
+    "T01-E3",
+    "T01-E4",
+    "T01-E5",
+    "T01-E5D",
+    "T01-AOK",
+    "T01-AE",
+    "T01-LOK",
+    "T01-LE",
+    "T01-X1",
+    "T01-X1i",
+    "T01-X2b",
+    "T01-X2c",
+    "T01-WU"
+   ],
+   "verifiedBy": "Gate 3 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab",
+   "id": "halves-ana-ben",
+   "title": "Cut in half, Ana chooses first (Ana and Ben)",
+   "lesson": "FD-01",
+   "inputs": {
+    "values": {
+     "Ana": [
+      6,
+      3,
+      3
+     ],
+     "Ben": [
+      2,
+      2,
+      8
+     ]
+    }
+   },
+   "state": {
+    "module": "unfair",
+    "values": {
+     "Ana": [
+      6,
+      3,
+      3
+     ],
+     "Ben": [
+      2,
+      2,
+      8
+     ]
+    }
+   },
+   "expectedSummary": {
+    "explain": "The cake is cut into equal halves; Ana takes the half she values more; Ben gets the other half.",
+    "interpret": "\"Did each person get a fair share in their own eyes?\" (Yes: Ana 7.50 ≥ 6; Ben 9 ≥ 6.)"
+   },
+   "mathCheckIds": [
+    "FD01-TA",
+    "FD01-FA",
+    "FD01-FA3",
+    "FD01-P06",
+    "FD01-P612",
+    "FD01-B06",
+    "FD01-B612",
+    "FD01-PA",
+    "FD01-PB",
+    "FD01-CA",
+    "FD01-DA",
+    "FD01-DB",
+    "FD01-eT",
+    "FD01-eF",
+    "FD01-eP"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab",
+   "id": "ld-four",
+   "title": "Last Diminisher with four people (made-up values)",
+   "lesson": "FD-03",
+   "inputs": {
+    "values": {
+     "Ana": [
+      6,
+      3,
+      3
+     ],
+     "Ben": [
+      2,
+      2,
+      8
+     ],
+     "Cy": [
+      4,
+      4,
+      4
+     ],
+     "Dee": [
+      9,
+      0,
+      3
+     ]
+    }
+   },
+   "state": {
+    "module": "ld",
+    "values": {
+     "Ana": [
+      6,
+      3,
+      3
+     ],
+     "Ben": [
+      2,
+      2,
+      8
+     ],
+     "Cy": [
+      4,
+      4,
+      4
+     ],
+     "Dee": [
+      9,
+      0,
+      3
+     ]
+    }
+   },
+   "expectedSummary": {
+    "explain": "Each round, players in turn trim the piece to their fair share if it is worth more to them.",
+    "interpret": "\"Does everyone get at least a fair share in their own eyes?\" (Yes: Ana 3.00, Ben 5.17, Cy 6.08, Dee 3.00; fair share 3 each.)"
+   },
+   "mathCheckIds": [
+    "FD03-LAna",
+    "FD03-LBen",
+    "FD03-LCy",
+    "FD03-LDee",
+    "FD03-LDf",
+    "FD03-C1",
+    "FD03-DeeV",
+    "FD03-C2",
+    "FD03-KDana",
+    "FD03-KEli",
+    "FD03-KFay",
+    "FD03-KfDana",
+    "FD03-KfEli",
+    "FD03-KfFay",
+    "FD03-K1",
+    "FD03-UXia",
+    "FD03-UYu",
+    "FD03-UZed",
+    "FD03-UFf",
+    "FD03-eC",
+    "FD03-eF",
+    "FD03-eH",
+    "FD03-eHf"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab",
+   "id": "knife-three",
+   "title": "Moving Knife with three people (the FD-02 players)",
+   "lesson": "FD-03",
+   "inputs": {
+    "values": {
+     "Dana": [
+      4,
+      4,
+      10
+     ],
+     "Eli": [
+      9,
+      3,
+      3
+     ],
+     "Fay": [
+      3,
+      9,
+      6
+     ]
+    }
+   },
+   "state": {
+    "module": "knife",
+    "values": {
+     "Dana": [
+      4,
+      4,
+      10
+     ],
+     "Eli": [
+      9,
+      3,
+      3
+     ],
+     "Fay": [
+      3,
+      9,
+      6
+     ]
+    }
+   },
+   "expectedSummary": {
+    "explain": "Each player's stop point is where the piece reaches their fair share; the earliest stop wins.",
+    "interpret": "\"Who calls stop first, and where?\" (Eli at 2.22 inches.)"
+   },
+   "mathCheckIds": [
+    "FD03-LAna",
+    "FD03-LBen",
+    "FD03-LCy",
+    "FD03-LDee",
+    "FD03-LDf",
+    "FD03-C1",
+    "FD03-DeeV",
+    "FD03-C2",
+    "FD03-KDana",
+    "FD03-KEli",
+    "FD03-KFay",
+    "FD03-KfDana",
+    "FD03-KfEli",
+    "FD03-KfFay",
+    "FD03-K1",
+    "FD03-UXia",
+    "FD03-UYu",
+    "FD03-UZed",
+    "FD03-UFf",
+    "FD03-eC",
+    "FD03-eF",
+    "FD03-eH",
+    "FD03-eHf"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab",
+   "id": "equal-pieces-fail",
+   "title": "A method that fails: equal thirds, chosen in order",
+   "lesson": "FD-03",
+   "inputs": {
+    "values": {
+     "Xia": [
+      2,
+      2,
+      8
+     ],
+     "Yu": [
+      1,
+      1,
+      10
+     ],
+     "Zed": [
+      3,
+      3,
+      6
+     ]
+    }
+   },
+   "state": {
+    "module": "unfair",
+    "values": {
+     "Xia": [
+      2,
+      2,
+      8
+     ],
+     "Yu": [
+      1,
+      1,
+      10
+     ],
+     "Zed": [
+      3,
+      3,
+      6
+     ]
+    }
+   },
+   "expectedSummary": {
+    "explain": "Equal thirds; Xia chooses first, then Yu; Zed gets the last piece.",
+    "interpret": "\"Who does not get a fair share?\" (Yu: 1; Zed: 3; fair share 4.)"
+   },
+   "mathCheckIds": [
+    "FD03-LAna",
+    "FD03-LBen",
+    "FD03-LCy",
+    "FD03-LDee",
+    "FD03-LDf",
+    "FD03-C1",
+    "FD03-DeeV",
+    "FD03-C2",
+    "FD03-KDana",
+    "FD03-KEli",
+    "FD03-KFay",
+    "FD03-KfDana",
+    "FD03-KfEli",
+    "FD03-KfFay",
+    "FD03-K1",
+    "FD03-UXia",
+    "FD03-UYu",
+    "FD03-UZed",
+    "FD03-UFf",
+    "FD03-eC",
+    "FD03-eF",
+    "FD03-eH",
+    "FD03-eHf"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Fair Division Lab",
+   "id": "siblings-aw",
+   "title": "Two siblings, four items (made-up points)",
+   "lesson": "FD-05",
+   "inputs": {
+    "items": [
+     "Car",
+     "Piano",
+     "Bikes",
+     "Savings"
+    ],
+    "points": {
+     "P1": {
+      "Car": 35,
+      "Piano": 10,
+      "Bikes": 15,
+      "Savings": 40
+     },
+     "P2": {
+      "Car": 30,
+      "Piano": 25,
+      "Bikes": 20,
+      "Savings": 25
+     }
+    }
+   },
+   "state": {
+    "module": "aw",
+    "awItems": [
+     "Car",
+     "Piano",
+     "Bikes",
+     "Savings"
+    ],
+    "points": {
+     "P1": {
+      "Car": 35,
+      "Piano": 10,
+      "Bikes": 15,
+      "Savings": 40
+     },
+     "P2": {
+      "Car": 30,
+      "Piano": 25,
+      "Bikes": 20,
+      "Savings": 25
+     }
+    }
+   },
+   "expectedSummary": {
+    "explain": "P1 leads 75 to 45; the Car (smallest ratio) is split by solving 40 + 35x = 45 + 30(1 − x).",
+    "interpret": "\"What fraction of the Car does each sibling get, and what are the final totals?\" (P1 keeps 7/13; both end with 58.85 points.)"
+   },
+   "mathCheckIds": [
+    "FD05-IA",
+    "FD05-IB",
+    "FD05-RC",
+    "FD05-RS",
+    "FD05-X",
+    "FD05-XF",
+    "FD05-FP",
+    "FD05-FQ",
+    "FD05-Xp",
+    "FD05-eX",
+    "FD05-eP"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "food-pantry",
+   "title": "Food pantry: 240 cans, +35 cans per week",
+   "lesson": "GF-01",
+   "inputs": {
+    "P0": 240,
+    "d": 35,
+    "steps": 15
+   },
+   "state": {
+    "mode": "single",
+    "model": "linear",
+    "P0": 240,
+    "d": 35,
+    "steps": 15,
+    "label": "cans",
+    "unit": "week",
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "Shows the recursive form P_t = P_(t−1) + 35 and the explicit form P_t = 240 + 35t, with weeks 1–3 worked.",
+    "interpret": "\"What does d = 35 mean here?\" (The pantry gains 35 cans each week.) \"How many cans after a 15-week semester?\" (765)"
+   },
+   "mathCheckIds": [
+    "GF01-P1",
+    "GF01-P2",
+    "GF01-P3",
+    "GF01-P4",
+    "GF01-P5",
+    "GF01-P10",
+    "GF01-P15",
+    "GF01-W5",
+    "GF01-WM",
+    "GF01-D6",
+    "GF01-D10",
+    "GF01-D15",
+    "GF01-C10",
+    "GF01-E6",
+    "GF01-E3",
+    "GF01-B8",
+    "GF01-T4"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "dining-dollars",
+   "title": "Dining dollars: $480, spending $32 per week",
+   "lesson": "GF-01",
+   "inputs": {
+    "P0": 480,
+    "d": -32,
+    "steps": 15
+   },
+   "state": {
+    "mode": "single",
+    "model": "linear",
+    "P0": 480,
+    "d": -32,
+    "steps": 15,
+    "label": "dollars left",
+    "unit": "week",
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "Same two forms with d = −32: P_t = P_(t−1) − 32 and P_t = 480 − 32t.",
+    "interpret": "\"How much is left after 6 weeks?\" (288) \"After 10 weeks?\" (160)"
+   },
+   "mathCheckIds": [
+    "GF01-P1",
+    "GF01-P2",
+    "GF01-P3",
+    "GF01-P4",
+    "GF01-P5",
+    "GF01-P10",
+    "GF01-P15",
+    "GF01-W5",
+    "GF01-WM",
+    "GF01-D6",
+    "GF01-D10",
+    "GF01-D15",
+    "GF01-C10",
+    "GF01-E6",
+    "GF01-E3",
+    "GF01-B8",
+    "GF01-T4"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "pantry-target",
+   "title": "When will the pantry reach 1,000 cans?",
+   "lesson": "GF-02",
+   "inputs": {
+    "P0": 240,
+    "d": 35,
+    "target": 1000
+   },
+   "state": {
+    "mode": "single",
+    "model": "linear",
+    "P0": 240,
+    "d": 35,
+    "steps": 25,
+    "label": "cans",
+    "unit": "week",
+    "solveFor": "t",
+    "knownPt": 1000
+   },
+   "expectedSummary": {
+    "explain": "Shows t = (P_t − P_0)/d = (1,000 − 240)/35 and the rounding-up step.",
+    "interpret": "\"In which week does the pantry first have 1,000 cans?\" (Week 22: t = 21.71; week 21 has 975, week 22 has 1,010.)"
+   },
+   "mathCheckIds": [
+    "GF02-tP",
+    "GF02-wP",
+    "GF02-w21",
+    "GF02-w22",
+    "GF02-p25",
+    "GF02-dT",
+    "GF02-T10",
+    "GF02-P0s",
+    "GF02-tD",
+    "GF02-d2",
+    "GF02-p2",
+    "GF02-s12",
+    "GF02-Wd",
+    "GF02-eP",
+    "GF02-eT",
+    "GF02-eW",
+    "GF02-e15"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "town-rate",
+   "title": "A town grows from 8,400 to 9,600 in 6 years",
+   "lesson": "GF-02",
+   "inputs": {
+    "P0": 8400,
+    "Pt": 9600,
+    "t": 6
+   },
+   "state": {
+    "mode": "single",
+    "model": "linear",
+    "P0": 8400,
+    "steps": 10,
+    "label": "residents",
+    "unit": "year",
+    "solveFor": "rate",
+    "knownPt": 9600,
+    "knownT": 6
+   },
+   "expectedSummary": {
+    "explain": "Shows d = (P_t − P_0)/t = (9,600 − 8,400)/6.",
+    "interpret": "\"What does d = 200 mean?\" (The town adds about 200 residents per year.)"
+   },
+   "mathCheckIds": [
+    "GF02-tP",
+    "GF02-wP",
+    "GF02-w21",
+    "GF02-w22",
+    "GF02-p25",
+    "GF02-dT",
+    "GF02-T10",
+    "GF02-P0s",
+    "GF02-tD",
+    "GF02-d2",
+    "GF02-p2",
+    "GF02-s12",
+    "GF02-Wd",
+    "GF02-eP",
+    "GF02-eT",
+    "GF02-eW",
+    "GF02-e15"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "savings-start",
+   "title": "How much was in the jar at the start?",
+   "lesson": "GF-02",
+   "inputs": {
+    "d": 25,
+    "Pt": 410,
+    "t": 12
+   },
+   "state": {
+    "mode": "single",
+    "model": "linear",
+    "d": 25,
+    "steps": 12,
+    "label": "dollars",
+    "unit": "week",
+    "solveFor": "P0",
+    "knownPt": 410,
+    "knownT": 12
+   },
+   "expectedSummary": {
+    "explain": "Shows P_0 = P_t − d·t = 410 − 25·12.",
+    "interpret": "\"What does P_0 = 110 mean?\" (The jar held $110 before the weekly $25.)"
+   },
+   "mathCheckIds": [
+    "GF02-tP",
+    "GF02-wP",
+    "GF02-w21",
+    "GF02-w22",
+    "GF02-p25",
+    "GF02-dT",
+    "GF02-T10",
+    "GF02-P0s",
+    "GF02-tD",
+    "GF02-d2",
+    "GF02-p2",
+    "GF02-s12",
+    "GF02-Wd",
+    "GF02-eP",
+    "GF02-eT",
+    "GF02-eW",
+    "GF02-e15"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "savings-simple",
+   "title": "$2,500 at 4% simple interest for 3 years",
+   "lesson": "GF-03",
+   "inputs": {
+    "P0": 2500,
+    "r": 0.04,
+    "t": 3
+   },
+   "state": {
+    "module": "simple",
+    "P0": 2500,
+    "rPct": 4,
+    "t": 3,
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "Shows the rate conversion, I = P_0·r·t, and P_t = P_0 + I, and the linear form d = P_0·r.",
+    "interpret": "\"What does d = $100.00 per year mean?\" (The account earns $100.00 every year.) \"How does 6% compare?\" ($450.00 in interest)"
+   },
+   "mathCheckIds": [
+    "GF03-I1",
+    "GF03-T1",
+    "GF03-d1",
+    "GF03-R2",
+    "GF03-R6",
+    "GF03-IL",
+    "GF03-TL",
+    "GF03-IM",
+    "GF03-WM",
+    "GF03-W4",
+    "GF03-rK",
+    "GF03-P0",
+    "GF03-rr",
+    "GF03-tt",
+    "GF03-eI",
+    "GF03-eT",
+    "GF03-et",
+    "GF03-C1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "deposit-goal-simple",
+   "title": "Deposit needed for $5,000 in 4 years at 3.5%",
+   "lesson": "GF-03",
+   "inputs": {
+    "Pt": 5000,
+    "r": 0.035,
+    "t": 4
+   },
+   "state": {
+    "module": "simple",
+    "rPct": 3.5,
+    "t": 4,
+    "solveFor": "P0",
+    "knownPt": 5000
+   },
+   "expectedSummary": {
+    "explain": "Shows P_0 = P_t/(1 + r·t).",
+    "interpret": "\"How much must be deposited now?\" ($4,385.96)"
+   },
+   "mathCheckIds": [
+    "GF03-I1",
+    "GF03-T1",
+    "GF03-d1",
+    "GF03-R2",
+    "GF03-R6",
+    "GF03-IL",
+    "GF03-TL",
+    "GF03-IM",
+    "GF03-WM",
+    "GF03-W4",
+    "GF03-rK",
+    "GF03-P0",
+    "GF03-rr",
+    "GF03-tt",
+    "GF03-eI",
+    "GF03-eT",
+    "GF03-et",
+    "GF03-C1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "rate-from-growth",
+   "title": "What rate turns $1,200 into $1,344 in 3 years?",
+   "lesson": "GF-03",
+   "inputs": {
+    "P0": 1200,
+    "Pt": 1344,
+    "t": 3
+   },
+   "state": {
+    "module": "simple",
+    "P0": 1200,
+    "t": 3,
+    "solveFor": "r",
+    "knownPt": 1344
+   },
+   "expectedSummary": {
+    "explain": "Shows r = (P_t/P_0 − 1)/t.",
+    "interpret": "\"What simple interest rate is this?\" (4.0%)"
+   },
+   "mathCheckIds": [
+    "GF03-I1",
+    "GF03-T1",
+    "GF03-d1",
+    "GF03-R2",
+    "GF03-R6",
+    "GF03-IL",
+    "GF03-TL",
+    "GF03-IM",
+    "GF03-WM",
+    "GF03-W4",
+    "GF03-rK",
+    "GF03-P0",
+    "GF03-rr",
+    "GF03-tt",
+    "GF03-eI",
+    "GF03-eT",
+    "GF03-et",
+    "GF03-C1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "time-to-target",
+   "title": "How long for $4,000 at 5% to reach $5,000?",
+   "lesson": "GF-03",
+   "inputs": {
+    "P0": 4000,
+    "r": 0.05,
+    "Pt": 5000
+   },
+   "state": {
+    "module": "simple",
+    "P0": 4000,
+    "rPct": 5,
+    "solveFor": "t",
+    "knownPt": 5000
+   },
+   "expectedSummary": {
+    "explain": "Shows t = (P_t/P_0 − 1)/r.",
+    "interpret": "\"How many years?\" (5)"
+   },
+   "mathCheckIds": [
+    "GF03-I1",
+    "GF03-T1",
+    "GF03-d1",
+    "GF03-R2",
+    "GF03-R6",
+    "GF03-IL",
+    "GF03-TL",
+    "GF03-IM",
+    "GF03-WM",
+    "GF03-W4",
+    "GF03-rK",
+    "GF03-P0",
+    "GF03-rr",
+    "GF03-tt",
+    "GF03-eI",
+    "GF03-eT",
+    "GF03-et",
+    "GF03-C1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "views-target",
+   "title": "Video views: 5,000 growing 12% per day",
+   "lesson": "GF-05",
+   "inputs": {
+    "P0": 5000,
+    "r": 0.12,
+    "target": 50000
+   },
+   "state": {
+    "mode": "single",
+    "model": "exponential",
+    "P0": 5000,
+    "r": 12,
+    "steps": 25,
+    "label": "views",
+    "unit": "day",
+    "solveFor": "t",
+    "knownPt": 50000
+   },
+   "expectedSummary": {
+    "explain": "Shows (1.12)^t = 10 and t = log(10)/log(1.12).",
+    "interpret": "\"On which day are there first 50,000 views?\" (Day 21: t = 20.32; day 20 has 48,231, day 21 has 54,019.)"
+   },
+   "mathCheckIds": [
+    "GF05-tV",
+    "GF05-dV",
+    "GF05-v20",
+    "GF05-v21",
+    "GF05-rT",
+    "GF05-P0T",
+    "GF05-tC",
+    "GF05-c5",
+    "GF05-c6",
+    "GF05-dbl",
+    "GF05-tB",
+    "GF05-W1",
+    "GF05-W2",
+    "GF05-W3",
+    "GF05-eT",
+    "GF05-eY",
+    "GF05-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "tuition-rate",
+   "title": "Tuition: $9,800 to $12,400 in 6 years",
+   "lesson": "GF-05",
+   "inputs": {
+    "P0": 9800,
+    "Pt": 12400,
+    "t": 6
+   },
+   "state": {
+    "mode": "single",
+    "model": "exponential",
+    "P0": 9800,
+    "steps": 10,
+    "label": "dollars",
+    "unit": "year",
+    "solveFor": "rate",
+    "knownPt": 12400,
+    "knownT": 6
+   },
+   "expectedSummary": {
+    "explain": "Shows (1 + r)^6 = 12,400/9,800 and the 6th root.",
+    "interpret": "\"What yearly percent increase explains the change?\" (About 4.0% per year.)"
+   },
+   "mathCheckIds": [
+    "GF05-tV",
+    "GF05-dV",
+    "GF05-v20",
+    "GF05-v21",
+    "GF05-rT",
+    "GF05-P0T",
+    "GF05-tC",
+    "GF05-c5",
+    "GF05-c6",
+    "GF05-dbl",
+    "GF05-tB",
+    "GF05-W1",
+    "GF05-W2",
+    "GF05-W3",
+    "GF05-eT",
+    "GF05-eY",
+    "GF05-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "town-start",
+   "title": "A town of 30,000 after 8 years of 2.5% growth",
+   "lesson": "GF-05",
+   "inputs": {
+    "r": 0.025,
+    "Pt": 30000,
+    "t": 8
+   },
+   "state": {
+    "mode": "single",
+    "model": "exponential",
+    "r": 2.5,
+    "steps": 10,
+    "label": "people",
+    "unit": "year",
+    "solveFor": "P0",
+    "knownPt": 30000,
+    "knownT": 8
+   },
+   "expectedSummary": {
+    "explain": "Shows P_0 = 30,000/(1.025)^8.",
+    "interpret": "\"About how many people lived there 8 years ago?\" (About 24,622.)"
+   },
+   "mathCheckIds": [
+    "GF05-tV",
+    "GF05-dV",
+    "GF05-v20",
+    "GF05-v21",
+    "GF05-rT",
+    "GF05-P0T",
+    "GF05-tC",
+    "GF05-c5",
+    "GF05-c6",
+    "GF05-dbl",
+    "GF05-tB",
+    "GF05-W1",
+    "GF05-W2",
+    "GF05-W3",
+    "GF05-eT",
+    "GF05-eY",
+    "GF05-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Growth Explorer",
+   "id": "car-decay",
+   "title": "A $24,000 car losing 15% of its value each year",
+   "lesson": "GF-05",
+   "inputs": {
+    "P0": 24000,
+    "r": -0.15,
+    "target": 10000
+   },
+   "state": {
+    "mode": "single",
+    "model": "exponential",
+    "P0": 24000,
+    "r": -15,
+    "steps": 10,
+    "label": "dollars",
+    "unit": "year",
+    "solveFor": "t",
+    "knownPt": 10000
+   },
+   "expectedSummary": {
+    "explain": "Shows (0.85)^t = 10,000/24,000 and t = log(0.4167)/log(0.85).",
+    "interpret": "\"When is the car first worth less than $10,000?\" (t = 5.39: after 5 years it is $10,648.93; after 6 years, $9,051.59.)"
+   },
+   "mathCheckIds": [
+    "GF05-tV",
+    "GF05-dV",
+    "GF05-v20",
+    "GF05-v21",
+    "GF05-rT",
+    "GF05-P0T",
+    "GF05-tC",
+    "GF05-c5",
+    "GF05-c6",
+    "GF05-dbl",
+    "GF05-tB",
+    "GF05-W1",
+    "GF05-W2",
+    "GF05-W3",
+    "GF05-eT",
+    "GF05-eY",
+    "GF05-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "notes-monthly",
+   "title": "Course-notes example: $1,000 at 5% compounded monthly for 3 years",
+   "lesson": "GF-06",
+   "inputs": {
+    "P0": 1000,
+    "r": 0.05,
+    "n": 12,
+    "t": 3
+   },
+   "state": {
+    "module": "compound",
+    "P0": 1000,
+    "rPct": 5,
+    "n": 12,
+    "t": 3,
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "Shows r/n, nt, and the substitution into P_t = P_0(1 + r/n)^(nt).",
+    "interpret": "\"How much interest is earned?\" ($161.47) \"How much does daily compounding add over monthly?\" ($1,161.82 vs $1,161.47)"
+   },
+   "mathCheckIds": [
+    "GF06-N1",
+    "GF06-N2",
+    "GF06-N4",
+    "GF06-N12",
+    "GF06-N365",
+    "GF06-S3",
+    "GF06-SI",
+    "GF06-I12",
+    "GF06-Q",
+    "GF06-C30",
+    "GF06-S30",
+    "GF06-LN",
+    "GF06-R3",
+    "GF06-R6",
+    "GF06-I3",
+    "GF06-I6",
+    "GF06-K1",
+    "GF06-W1",
+    "GF06-W2",
+    "GF06-eC",
+    "GF06-eS",
+    "GF06-eD"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "quarterly-ten",
+   "title": "Course-notes example: $4,200 at 4% compounded quarterly for 10 years",
+   "lesson": "GF-06",
+   "inputs": {
+    "P0": 4200,
+    "r": 0.04,
+    "n": 4,
+    "t": 10
+   },
+   "state": {
+    "module": "compound",
+    "P0": 4200,
+    "rPct": 4,
+    "n": 4,
+    "t": 10,
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "r/n = 0.01 and nt = 40.",
+    "interpret": "\"What is the account worth after 10 years?\" ($6,253.23)"
+   },
+   "mathCheckIds": [
+    "GF06-N1",
+    "GF06-N2",
+    "GF06-N4",
+    "GF06-N12",
+    "GF06-N365",
+    "GF06-S3",
+    "GF06-SI",
+    "GF06-I12",
+    "GF06-Q",
+    "GF06-C30",
+    "GF06-S30",
+    "GF06-LN",
+    "GF06-R3",
+    "GF06-R6",
+    "GF06-I3",
+    "GF06-I6",
+    "GF06-K1",
+    "GF06-W1",
+    "GF06-W2",
+    "GF06-eC",
+    "GF06-eS",
+    "GF06-eD"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "simple-vs-compound-30",
+   "title": "Simple vs compound over 30 years",
+   "lesson": "GF-06",
+   "inputs": {
+    "P0": 1000,
+    "r": 0.05,
+    "n": 12,
+    "t": 30
+   },
+   "state": {
+    "module": "compound",
+    "P0": 1000,
+    "rPct": 5,
+    "n": 12,
+    "t": 30,
+    "solveFor": "none"
+   },
+   "expectedSummary": {
+    "explain": "Same formulas with t = 30.",
+    "interpret": "\"How far apart are the two after 30 years?\" (Compound $4,467.74; simple $2,500.00.)"
+   },
+   "mathCheckIds": [
+    "GF06-N1",
+    "GF06-N2",
+    "GF06-N4",
+    "GF06-N12",
+    "GF06-N365",
+    "GF06-S3",
+    "GF06-SI",
+    "GF06-I12",
+    "GF06-Q",
+    "GF06-C30",
+    "GF06-S30",
+    "GF06-LN",
+    "GF06-R3",
+    "GF06-R6",
+    "GF06-I3",
+    "GF06-I6",
+    "GF06-K1",
+    "GF06-W1",
+    "GF06-W2",
+    "GF06-eC",
+    "GF06-eS",
+    "GF06-eD"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "deposit-for-goal",
+   "title": "Deposit now for $10,000 in 6 years at 4.2% compounded monthly",
+   "lesson": "GF-07",
+   "inputs": {
+    "Pt": 10000,
+    "r": 0.042,
+    "n": 12,
+    "t": 6
+   },
+   "state": {
+    "module": "compound",
+    "rPct": 4.2,
+    "n": 12,
+    "t": 6,
+    "solveFor": "P0",
+    "knownPt": 10000
+   },
+   "expectedSummary": {
+    "explain": "Shows P_0 = P_t/(1 + r/n)^(nt) with r/n = 0.0035 and nt = 72.",
+    "interpret": "\"How much must be deposited now?\" ($7,775.87) \"With simple interest?\" ($7,987.22)"
+   },
+   "mathCheckIds": [
+    "GF07-P0",
+    "GF07-P0s",
+    "GF07-P0a",
+    "GF07-tG",
+    "GF07-g11",
+    "GF07-g12",
+    "GF07-rQ",
+    "GF07-dS",
+    "GF07-dC",
+    "GF07-W1",
+    "GF07-W2",
+    "GF07-W3",
+    "GF07-eP",
+    "GF07-eT"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "time-to-grow",
+   "title": "How long for $5,000 at 3.6% compounded monthly to reach $7,500?",
+   "lesson": "GF-07",
+   "inputs": {
+    "P0": 5000,
+    "r": 0.036,
+    "n": 12,
+    "Pt": 7500
+   },
+   "state": {
+    "module": "compound",
+    "P0": 5000,
+    "rPct": 3.6,
+    "n": 12,
+    "solveFor": "t",
+    "knownPt": 7500
+   },
+   "expectedSummary": {
+    "explain": "Shows (1.003)^(12t) = 1.5 and t = log(1.5)/(12·log 1.003).",
+    "interpret": "\"After how many whole years has the account passed $7,500?\" (12: after 11 years $7,424.94, after 12 years $7,696.70.)"
+   },
+   "mathCheckIds": [
+    "GF07-P0",
+    "GF07-P0s",
+    "GF07-P0a",
+    "GF07-tG",
+    "GF07-g11",
+    "GF07-g12",
+    "GF07-rQ",
+    "GF07-dS",
+    "GF07-dC",
+    "GF07-W1",
+    "GF07-W2",
+    "GF07-W3",
+    "GF07-eP",
+    "GF07-eT"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "rate-quarterly",
+   "title": "What rate turned $8,000 into $9,500 in 4 years (quarterly)?",
+   "lesson": "GF-07",
+   "inputs": {
+    "P0": 8000,
+    "Pt": 9500,
+    "n": 4,
+    "t": 4
+   },
+   "state": {
+    "module": "compound",
+    "P0": 8000,
+    "n": 4,
+    "t": 4,
+    "solveFor": "r",
+    "knownPt": 9500
+   },
+   "expectedSummary": {
+    "explain": "Shows (1 + r/4)^16 = 1.1875, the 16th root, and r = 4 × (root − 1).",
+    "interpret": "\"What annual rate did the account pay?\" (4.32%)"
+   },
+   "mathCheckIds": [
+    "GF07-P0",
+    "GF07-P0s",
+    "GF07-P0a",
+    "GF07-tG",
+    "GF07-g11",
+    "GF07-g12",
+    "GF07-rQ",
+    "GF07-dS",
+    "GF07-dC",
+    "GF07-W1",
+    "GF07-W2",
+    "GF07-W3",
+    "GF07-eP",
+    "GF07-eT"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "double-simple",
+   "title": "Doubling $1,000 at 6% simple interest",
+   "lesson": "GF-07",
+   "inputs": {
+    "P0": 1000,
+    "r": 0.06,
+    "Pt": 2000
+   },
+   "state": {
+    "module": "simple",
+    "P0": 1000,
+    "rPct": 6,
+    "solveFor": "t",
+    "knownPt": 2000
+   },
+   "expectedSummary": {
+    "explain": "Shows t = (P_t/P_0 − 1)/r.",
+    "interpret": "\"How much sooner does monthly compounding double the money?\" (16.67 vs 11.58 years)"
+   },
+   "mathCheckIds": [
+    "GF07-P0",
+    "GF07-P0s",
+    "GF07-P0a",
+    "GF07-tG",
+    "GF07-g11",
+    "GF07-g12",
+    "GF07-rQ",
+    "GF07-dS",
+    "GF07-dC",
+    "GF07-W1",
+    "GF07-W2",
+    "GF07-W3",
+    "GF07-eP",
+    "GF07-eT"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "card-trap",
+   "title": "$3,000 at 22% APR: minimum payments vs $150 a month (example rate and rule)",
+   "lesson": "GF-10",
+   "inputs": {
+    "balance": 3000,
+    "apr": 0.22,
+    "minPct": 0.02,
+    "minFixed": 25,
+    "fixedPay": 150
+   },
+   "state": {
+    "module": "card",
+    "balance": 3000,
+    "apr": 22,
+    "minFixed": 25,
+    "minPct": 2,
+    "fixedPay": 150
+   },
+   "expectedSummary": {
+    "explain": "Interest = balance × 0.22/12 each month; the minimum is the greater of $25 or 2% of the balance.",
+    "interpret": "\"How long do minimum payments take, and what do they cost?\" (566 months; $17,924.47 in interest.) \"And $150 a month?\" (26 months; $771.44.)"
+   },
+   "mathCheckIds": [
+    "GF10-M",
+    "GF10-MI",
+    "GF10-MY",
+    "GF10-Fm",
+    "GF10-FI",
+    "GF10-SV",
+    "GF10-r00",
+    "GF10-r01",
+    "GF10-r02",
+    "GF10-r03",
+    "GF10-r10",
+    "GF10-r11",
+    "GF10-r12",
+    "GF10-r13",
+    "GF10-r20",
+    "GF10-r21",
+    "GF10-r22",
+    "GF10-r23",
+    "GF10-EAR",
+    "GF10-eM",
+    "GF10-eI",
+    "GF10-eF",
+    "GF10-eFI"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Finance Studio",
+   "id": "card-exit",
+   "title": "Exit-ticket self-check: $1,200 at 24% APR",
+   "lesson": "GF-10",
+   "inputs": {
+    "balance": 1200,
+    "apr": 0.24,
+    "minPct": 0.02,
+    "minFixed": 25,
+    "fixedPay": 100
+   },
+   "state": {
+    "module": "card",
+    "balance": 1200,
+    "apr": 24,
+    "minFixed": 25,
+    "minPct": 2,
+    "fixedPay": 100
+   },
+   "expectedSummary": {
+    "explain": "Same rule with a 24% example APR.",
+    "interpret": "Minimum payments: 163 months and $2,863.94; fixed $100: 14 months and $185.98."
+   },
+   "mathCheckIds": [
+    "GF10-M",
+    "GF10-MI",
+    "GF10-MY",
+    "GF10-Fm",
+    "GF10-FI",
+    "GF10-SV",
+    "GF10-r00",
+    "GF10-r01",
+    "GF10-r02",
+    "GF10-r03",
+    "GF10-r10",
+    "GF10-r11",
+    "GF10-r12",
+    "GF10-r13",
+    "GF10-r20",
+    "GF10-r21",
+    "GF10-r22",
+    "GF10-r23",
+    "GF10-EAR",
+    "GF10-eM",
+    "GF10-eI",
+    "GF10-eF",
+    "GF10-eFI"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "outfits",
+   "title": "Outfits: 4 shirts, 3 pants, 2 pairs of shoes",
+   "lesson": "PR-01",
+   "inputs": {
+    "stages": [
+     4,
+     3,
+     2
+    ]
+   },
+   "state": {
+    "module": "counting",
+    "stages": "4, 3, 2",
+    "n": 4,
+    "r": 2
+   },
+   "expectedSummary": {
+    "explain": "Multiply the choices at each stage.",
+    "interpret": "\"How many outfits?\" (24) \"With 2 jackets too?\" (48)"
+   },
+   "mathCheckIds": [
+    "PR01-O2",
+    "PR01-O3",
+    "PR01-J",
+    "PR01-P4",
+    "PR01-P4n",
+    "PR01-LP",
+    "PR01-M1",
+    "PR01-M2",
+    "PR01-PW",
+    "PR01-W1",
+    "PR01-E1",
+    "PR01-E2",
+    "PR01-T1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "pin-codes",
+   "title": "Four-digit PINs with no repeated digit",
+   "lesson": "PR-01",
+   "inputs": {
+    "stages": [
+     10,
+     9,
+     8,
+     7
+    ]
+   },
+   "state": {
+    "module": "counting",
+    "stages": "10, 9, 8, 7",
+    "n": 10,
+    "r": 4
+   },
+   "expectedSummary": {
+    "explain": "Each stage has one fewer choice when digits cannot repeat.",
+    "interpret": "\"How many PINs are possible with and without repeats?\" (10,000 and 5,040)"
+   },
+   "mathCheckIds": [
+    "PR01-O2",
+    "PR01-O3",
+    "PR01-J",
+    "PR01-P4",
+    "PR01-P4n",
+    "PR01-LP",
+    "PR01-M1",
+    "PR01-M2",
+    "PR01-PW",
+    "PR01-W1",
+    "PR01-E1",
+    "PR01-E2",
+    "PR01-T1"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "officers-vs-committee",
+   "title": "12 club members: three officers vs a committee of three",
+   "lesson": "PR-02",
+   "inputs": {
+    "n": 12,
+    "r": 3
+   },
+   "state": {
+    "module": "counting",
+    "stages": "12, 11, 10",
+    "n": 12,
+    "r": 3
+   },
+   "expectedSummary": {
+    "explain": "P(n, r) = n!/(n − r)!; C(n, r) = n!/(r!(n − r)!).",
+    "interpret": "\"How many officer slates? How many committees?\" (1,320 and 220) \"Why is one 6 times the other?\""
+   },
+   "mathCheckIds": [
+    "PR02-OF",
+    "PR02-CM",
+    "PR02-RT",
+    "PR02-RC",
+    "PR02-TP",
+    "PR02-BK",
+    "PR02-F0",
+    "PR02-PL",
+    "PR02-TM",
+    "PR02-W1",
+    "PR02-E1",
+    "PR02-E2"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "toppings",
+   "title": "Choose 3 of 10 pizza toppings",
+   "lesson": "PR-02",
+   "inputs": {
+    "n": 10,
+    "r": 3
+   },
+   "state": {
+    "module": "counting",
+    "stages": "10, 9, 8",
+    "n": 10,
+    "r": 3
+   },
+   "expectedSummary": {
+    "explain": "Order of toppings does not matter: combinations.",
+    "interpret": "\"How many 3-topping pizzas?\" (120)"
+   },
+   "mathCheckIds": [
+    "PR02-OF",
+    "PR02-CM",
+    "PR02-RT",
+    "PR02-RC",
+    "PR02-TP",
+    "PR02-BK",
+    "PR02-F0",
+    "PR02-PL",
+    "PR02-TM",
+    "PR02-W1",
+    "PR02-E1",
+    "PR02-E2"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "two-dice-sum7",
+   "title": "Two dice: the sum is 7",
+   "lesson": "PR-03",
+   "inputs": {
+    "space": "dice2",
+    "event": "sum = 7"
+   },
+   "state": {
+    "module": "space",
+    "space": "dice2",
+    "rule": "sum",
+    "k": 7,
+    "complement": false
+   },
+   "expectedSummary": {
+    "explain": "Lists the sample space and counts the event.",
+    "interpret": "\"What is P(sum 7) as a percent?\" (16.67%) \"Which sum is least likely?\""
+   },
+   "mathCheckIds": [
+    "PR03-S2",
+    "PR03-S3",
+    "PR03-P7",
+    "PR03-P7p",
+    "PR03-PH",
+    "PR03-PHp",
+    "PR03-PF",
+    "PR03-PFp",
+    "PR03-PD",
+    "PR03-P12",
+    "PR03-P13",
+    "PR03-H10",
+    "PR03-H100",
+    "PR03-H1000",
+    "PR03-E10",
+    "PR03-E100",
+    "PR03-E1000",
+    "PR03-T7",
+    "PR03-C10",
+    "PR03-C1000",
+    "PR03-eP",
+    "PR03-ePp",
+    "PR03-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "three-coins",
+   "title": "Three coins: at least two heads",
+   "lesson": "PR-03",
+   "inputs": {
+    "space": "coins3",
+    "event": "at least 2 heads"
+   },
+   "state": {
+    "module": "space",
+    "space": "coins3",
+    "rule": "atleast",
+    "k": 2,
+    "complement": false
+   },
+   "expectedSummary": {
+    "explain": "HHH, HHT, HTH, THH are in the event.",
+    "interpret": "\"P(at least 2 heads)?\" (1/2, or 50.0%)"
+   },
+   "mathCheckIds": [
+    "PR03-S2",
+    "PR03-S3",
+    "PR03-P7",
+    "PR03-P7p",
+    "PR03-PH",
+    "PR03-PHp",
+    "PR03-PF",
+    "PR03-PFp",
+    "PR03-PD",
+    "PR03-P12",
+    "PR03-P13",
+    "PR03-H10",
+    "PR03-H100",
+    "PR03-H1000",
+    "PR03-E10",
+    "PR03-E100",
+    "PR03-E1000",
+    "PR03-T7",
+    "PR03-C10",
+    "PR03-C1000",
+    "PR03-eP",
+    "PR03-ePp",
+    "PR03-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "face-card",
+   "title": "One card: a face card",
+   "lesson": "PR-03",
+   "inputs": {
+    "space": "deck",
+    "event": "face card"
+   },
+   "state": {
+    "module": "space",
+    "space": "deck",
+    "rule": "face",
+    "k": 1,
+    "complement": false
+   },
+   "expectedSummary": {
+    "explain": "3 face cards in each of 4 suits.",
+    "interpret": "\"P(face card)?\" (3/13 = 23.08%)"
+   },
+   "mathCheckIds": [
+    "PR03-S2",
+    "PR03-S3",
+    "PR03-P7",
+    "PR03-P7p",
+    "PR03-PH",
+    "PR03-PHp",
+    "PR03-PF",
+    "PR03-PFp",
+    "PR03-PD",
+    "PR03-P12",
+    "PR03-P13",
+    "PR03-H10",
+    "PR03-H100",
+    "PR03-H1000",
+    "PR03-E10",
+    "PR03-E100",
+    "PR03-E1000",
+    "PR03-T7",
+    "PR03-C10",
+    "PR03-C1000",
+    "PR03-eP",
+    "PR03-ePp",
+    "PR03-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "sim-sum7",
+   "title": "Simulate rolling two dice 1,000 times (sum 7)",
+   "lesson": "PR-03",
+   "inputs": {
+    "space": "dice2",
+    "event": "sum = 7",
+    "trials": 1000,
+    "seed": 105
+   },
+   "state": {
+    "module": "sim",
+    "space": "dice2",
+    "rule": "sum",
+    "k": 7,
+    "complement": false,
+    "trials": 1000,
+    "seed": 105
+   },
+   "expectedSummary": {
+    "explain": "Empirical = hits/trials; theoretical = 6/36.",
+    "interpret": "\"How close is the simulation after 10, 100, and 1,000 trials?\" (0.1000, 0.1100, 0.1700 vs 0.1667)"
+   },
+   "mathCheckIds": [
+    "PR03-S2",
+    "PR03-S3",
+    "PR03-P7",
+    "PR03-P7p",
+    "PR03-PH",
+    "PR03-PHp",
+    "PR03-PF",
+    "PR03-PFp",
+    "PR03-PD",
+    "PR03-P12",
+    "PR03-P13",
+    "PR03-H10",
+    "PR03-H100",
+    "PR03-H1000",
+    "PR03-E10",
+    "PR03-E100",
+    "PR03-E1000",
+    "PR03-T7",
+    "PR03-C10",
+    "PR03-C1000",
+    "PR03-eP",
+    "PR03-ePp",
+    "PR03-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "sim-coin",
+   "title": "Simulate 10 coin flips",
+   "lesson": "PR-03",
+   "inputs": {
+    "space": "coins1",
+    "event": "heads",
+    "trials": 10,
+    "seed": 105
+   },
+   "state": {
+    "module": "sim",
+    "space": "coins1",
+    "rule": "heads",
+    "k": 1,
+    "complement": false,
+    "trials": 10,
+    "seed": 105
+   },
+   "expectedSummary": {
+    "explain": "Ten flips is a short run.",
+    "interpret": "\"Is the coin unfair?\" (No: 4 heads in 10 flips is common; 1,000 flips gave 497.)"
+   },
+   "mathCheckIds": [
+    "PR03-S2",
+    "PR03-S3",
+    "PR03-P7",
+    "PR03-P7p",
+    "PR03-PH",
+    "PR03-PHp",
+    "PR03-PF",
+    "PR03-PFp",
+    "PR03-PD",
+    "PR03-P12",
+    "PR03-P13",
+    "PR03-H10",
+    "PR03-H100",
+    "PR03-H1000",
+    "PR03-E10",
+    "PR03-E100",
+    "PR03-E1000",
+    "PR03-T7",
+    "PR03-C10",
+    "PR03-C1000",
+    "PR03-eP",
+    "PR03-ePp",
+    "PR03-eR"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "jobs-table",
+   "title": "Made-up survey of 300 students: class level and jobs",
+   "lesson": "PR-04",
+   "inputs": {
+    "columns": [
+     "Works a job",
+     "No job"
+    ],
+    "rows": [
+     [
+      "First-year",
+      60,
+      90
+     ],
+     [
+      "Upper-level",
+      105,
+      45
+     ]
+    ]
+   },
+   "state": {
+    "module": "table",
+    "cols": [
+     "Works a job",
+     "No job"
+    ],
+    "rows": [
+     {
+      "label": "First-year",
+      "cells": [
+       60,
+       90
+      ]
+     },
+     {
+      "label": "Upper-level",
+      "cells": [
+       105,
+       45
+      ]
+     }
+    ],
+    "ri": 0,
+    "cj": 0
+   },
+   "expectedSummary": {
+    "explain": "Shows the addition rule with the overlap subtracted.",
+    "interpret": "\"What is P(first-year or works)?\" (17/20 = 85.00%) \"P(NOT works)?\" (9/20 = 45.00%)"
+   },
+   "mathCheckIds": [
+    "PR04-TN",
+    "PR04-TW",
+    "PR04-TF",
+    "PR04-PO",
+    "PR04-POp",
+    "PR04-PNW",
+    "PR04-PNWp",
+    "PR04-PNF",
+    "PR04-WO",
+    "PR04-P7n",
+    "PR04-P7np",
+    "PR04-AH",
+    "PR04-HF",
+    "PR04-HFp",
+    "PR04-KQ",
+    "PR04-eO",
+    "PR04-eOp",
+    "PR04-eN"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "heart-or-face",
+   "title": "One card: heart or face card (as a table)",
+   "lesson": "PR-04",
+   "inputs": {
+    "columns": [
+     "Face card",
+     "Not a face card"
+    ],
+    "rows": [
+     [
+      "Heart",
+      3,
+      10
+     ],
+     [
+      "Not a heart",
+      9,
+      30
+     ]
+    ]
+   },
+   "state": {
+    "module": "table",
+    "cols": [
+     "Face card",
+     "Not a face card"
+    ],
+    "rows": [
+     {
+      "label": "Heart",
+      "cells": [
+       3,
+       10
+      ]
+     },
+     {
+      "label": "Not a heart",
+      "cells": [
+       9,
+       30
+      ]
+     }
+    ],
+    "ri": 0,
+    "cj": 0
+   },
+   "expectedSummary": {
+    "explain": "13 + 12 − 3 = 22 cards.",
+    "interpret": "\"P(heart or face card)?\" (11/26 = 42.31%)"
+   },
+   "mathCheckIds": [
+    "PR04-TN",
+    "PR04-TW",
+    "PR04-TF",
+    "PR04-PO",
+    "PR04-POp",
+    "PR04-PNW",
+    "PR04-PNWp",
+    "PR04-PNF",
+    "PR04-WO",
+    "PR04-P7n",
+    "PR04-P7np",
+    "PR04-AH",
+    "PR04-HF",
+    "PR04-HFp",
+    "PR04-KQ",
+    "PR04-eO",
+    "PR04-eOp",
+    "PR04-eN"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "not-sum7",
+   "title": "Two dice: NOT a sum of 7",
+   "lesson": "PR-04",
+   "inputs": {
+    "space": "dice2",
+    "event": "NOT sum 7"
+   },
+   "state": {
+    "module": "space",
+    "space": "dice2",
+    "rule": "sum",
+    "k": 7,
+    "complement": true
+   },
+   "expectedSummary": {
+    "explain": "P(NOT E) = 1 − P(E).",
+    "interpret": "\"P(not 7)?\" (5/6 = 83.33%)"
+   },
+   "mathCheckIds": [
+    "PR04-TN",
+    "PR04-TW",
+    "PR04-TF",
+    "PR04-PO",
+    "PR04-POp",
+    "PR04-PNW",
+    "PR04-PNWp",
+    "PR04-PNF",
+    "PR04-WO",
+    "PR04-P7n",
+    "PR04-P7np",
+    "PR04-AH",
+    "PR04-HF",
+    "PR04-HFp",
+    "PR04-KQ",
+    "PR04-eO",
+    "PR04-eOp",
+    "PR04-eN"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "committee-exactly-3",
+   "title": "A 5-person committee from 8 seniors and 6 juniors: exactly 3 seniors",
+   "lesson": "PR-06",
+   "inputs": {
+    "total": 14,
+    "group": 8,
+    "picks": 5,
+    "exact": 3
+   },
+   "state": {
+    "module": "draws",
+    "total": 14,
+    "group": 8,
+    "picks": 5,
+    "exact": 3
+   },
+   "expectedSummary": {
+    "explain": "Favorable = C(8, 3) × C(6, 2); total = C(14, 5).",
+    "interpret": "\"What is P(exactly 3 seniors)?\" (60/143 = 41.96%)"
+   },
+   "mathCheckIds": [
+    "PR06-T",
+    "PR06-A5",
+    "PR06-A5p",
+    "PR06-E3",
+    "PR06-E3p",
+    "PR06-C83",
+    "PR06-C62",
+    "PR06-C85",
+    "PR06-HH",
+    "PR06-HHp",
+    "PR06-LT",
+    "PR06-EVr",
+    "PR06-TOT",
+    "PR06-EVd",
+    "PR06-EV100",
+    "PR06-W1",
+    "PR06-eP",
+    "PR06-ePp",
+    "PR06-eEV"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "committee-all-seniors",
+   "title": "The same committee: all 5 are seniors",
+   "lesson": "PR-06",
+   "inputs": {
+    "total": 14,
+    "group": 8,
+    "picks": 5
+   },
+   "state": {
+    "module": "draws",
+    "total": 14,
+    "group": 8,
+    "picks": 5,
+    "exact": null
+   },
+   "expectedSummary": {
+    "explain": "C(8, 5)/C(14, 5) = 8/14 × 7/13 × 6/12 × 5/11 × 4/10.",
+    "interpret": "\"Is an all-senior committee likely by chance?\" (No: 4/143 = 2.80%.)"
+   },
+   "mathCheckIds": [
+    "PR06-T",
+    "PR06-A5",
+    "PR06-A5p",
+    "PR06-E3",
+    "PR06-E3p",
+    "PR06-C83",
+    "PR06-C62",
+    "PR06-C85",
+    "PR06-HH",
+    "PR06-HHp",
+    "PR06-LT",
+    "PR06-EVr",
+    "PR06-TOT",
+    "PR06-EVd",
+    "PR06-EV100",
+    "PR06-W1",
+    "PR06-eP",
+    "PR06-ePp",
+    "PR06-eEV"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "raffle-ev",
+   "title": "Club raffle: 500 tickets at $2; one $300 prize and two $50 prizes",
+   "lesson": "PR-06",
+   "inputs": {
+    "outcomes": [
+     [
+      298,
+      "1/500"
+     ],
+     [
+      48,
+      "2/500"
+     ],
+     [
+      -2,
+      "497/500"
+     ]
+    ]
+   },
+   "state": {
+    "module": "ev",
+    "ev": "298, 1/500\n48, 2/500\n-2, 497/500"
+   },
+   "expectedSummary": {
+    "explain": "EV = Σ value × probability.",
+    "interpret": "\"What does EV = −$1.20 mean?\" (On average a ticket loses $1.20; the club raises $600 from 500 tickets.)"
+   },
+   "mathCheckIds": [
+    "PR06-T",
+    "PR06-A5",
+    "PR06-A5p",
+    "PR06-E3",
+    "PR06-E3p",
+    "PR06-C83",
+    "PR06-C62",
+    "PR06-C85",
+    "PR06-HH",
+    "PR06-HHp",
+    "PR06-LT",
+    "PR06-EVr",
+    "PR06-TOT",
+    "PR06-EVd",
+    "PR06-EV100",
+    "PR06-W1",
+    "PR06-eP",
+    "PR06-ePp",
+    "PR06-eEV"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Probability Workbench",
+   "id": "dice-game-ev",
+   "title": "A neutral dice game: pay $2, win $10 on a 6",
+   "lesson": "PR-06",
+   "inputs": {
+    "outcomes": [
+     [
+      8,
+      "1/6"
+     ],
+     [
+      -2,
+      "5/6"
+     ]
+    ]
+   },
+   "state": {
+    "module": "ev",
+    "ev": "8, 1/6\n-2, 5/6"
+   },
+   "expectedSummary": {
+    "explain": "Net win $8 with probability 1/6; net loss $2 with probability 5/6.",
+    "interpret": "\"What happens over 300 plays?\" (About −$100.00 in total.)"
+   },
+   "mathCheckIds": [
+    "PR06-T",
+    "PR06-A5",
+    "PR06-A5p",
+    "PR06-E3",
+    "PR06-E3p",
+    "PR06-C83",
+    "PR06-C62",
+    "PR06-C85",
+    "PR06-HH",
+    "PR06-HHp",
+    "PR06-LT",
+    "PR06-EVr",
+    "PR06-TOT",
+    "PR06-EVd",
+    "PR06-EV100",
+    "PR06-W1",
+    "PR06-eP",
+    "PR06-ePp",
+    "PR06-eEV"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "work-hours",
+   "title": "Weekly hours worked by 20 students (made-up data)",
+   "lesson": "ST-01",
+   "inputs": {
+    "data": [
+     0,
+     0,
+     5,
+     8,
+     10,
+     12,
+     12,
+     15,
+     15,
+     16,
+     18,
+     20,
+     20,
+     20,
+     22,
+     24,
+     25,
+     28,
+     30,
+     35
+    ],
+    "start": 0,
+    "width": 10
+   },
+   "state": {
+    "module": "describe",
+    "data": "0 0 5 8 10 12 12 15 15 16 18 20 20 20 22 24 25 28 30 35",
+    "start": 0,
+    "width": 10,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "Lists the classes, frequencies, and relative frequencies; states the class rule.",
+    "interpret": "\"What percent of students work fewer than 20 hours?\" (11 of 20, or 20.0% + 35.0%.) \"Describe the shape.\""
+   },
+   "mathCheckIds": [
+    "ST01-F0",
+    "ST01-F1",
+    "ST01-F2",
+    "ST01-F3",
+    "ST01-RF0",
+    "ST01-RF1",
+    "ST01-RF2",
+    "ST01-RF3",
+    "ST01-N",
+    "ST01-U20",
+    "ST01-MN",
+    "ST01-ra",
+    "ST01-ap",
+    "ST01-wf",
+    "ST01-ww",
+    "ST01-sc",
+    "ST01-pa",
+    "ST01-eRF"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "truncated-axis",
+   "title": "A truncated axis (made-up values: 52, 54, 55, 57)",
+   "lesson": "ST-01",
+   "inputs": {
+    "data": [
+     52,
+     54,
+     55,
+     57
+    ],
+    "baseline": 50
+   },
+   "state": {
+    "module": "misleading",
+    "data": "52 54 55 57",
+    "distortion": "truncated",
+    "baseline": 50
+   },
+   "expectedSummary": {
+    "explain": "Compares the honest ratio with the ratio of bar heights.",
+    "interpret": "\"How many times larger is 57 than 52, really?\" (1.10) \"How many times taller does its bar look?\" (3.50)"
+   },
+   "mathCheckIds": [
+    "ST01-F0",
+    "ST01-F1",
+    "ST01-F2",
+    "ST01-F3",
+    "ST01-RF0",
+    "ST01-RF1",
+    "ST01-RF2",
+    "ST01-RF3",
+    "ST01-N",
+    "ST01-U20",
+    "ST01-MN",
+    "ST01-ra",
+    "ST01-ap",
+    "ST01-wf",
+    "ST01-ww",
+    "ST01-sc",
+    "ST01-pa",
+    "ST01-eRF"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "cherry-window",
+   "title": "A cherry-picked window (made-up monthly club attendance)",
+   "lesson": "ST-01",
+   "inputs": {
+    "data": [
+     40,
+     44,
+     47,
+     52,
+     55,
+     53,
+     50,
+     48
+    ],
+    "window": [
+     4,
+     8
+    ]
+   },
+   "state": {
+    "module": "misleading",
+    "data": "40 44 47 52 55 53 50 48",
+    "distortion": "window",
+    "winFrom": 4,
+    "winTo": 8
+   },
+   "expectedSummary": {
+    "explain": "Compares the whole-series change with the window change.",
+    "interpret": "\"Did attendance rise or fall?\" (Whole series: +8; months 4 to 8: −4.)"
+   },
+   "mathCheckIds": [
+    "ST01-F0",
+    "ST01-F1",
+    "ST01-F2",
+    "ST01-F3",
+    "ST01-RF0",
+    "ST01-RF1",
+    "ST01-RF2",
+    "ST01-RF3",
+    "ST01-N",
+    "ST01-U20",
+    "ST01-MN",
+    "ST01-ra",
+    "ST01-ap",
+    "ST01-wf",
+    "ST01-ww",
+    "ST01-sc",
+    "ST01-pa",
+    "ST01-eRF"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "stretched-scale",
+   "title": "A stretched scale (made-up weekly averages 62, 63, 63, 64, 65)",
+   "lesson": "ST-01",
+   "inputs": {
+    "data": [
+     62,
+     63,
+     63,
+     64,
+     65
+    ]
+   },
+   "state": {
+    "module": "misleading",
+    "data": "62 63 63 64 65",
+    "distortion": "stretched"
+   },
+   "expectedSummary": {
+    "explain": "Computes the percent change and shows both vertical scales.",
+    "interpret": "\"How big is the change, really?\" (4.84% over five weeks.)"
+   },
+   "mathCheckIds": [
+    "ST01-F0",
+    "ST01-F1",
+    "ST01-F2",
+    "ST01-F3",
+    "ST01-RF0",
+    "ST01-RF1",
+    "ST01-RF2",
+    "ST01-RF3",
+    "ST01-N",
+    "ST01-U20",
+    "ST01-MN",
+    "ST01-ra",
+    "ST01-ap",
+    "ST01-wf",
+    "ST01-ww",
+    "ST01-sc",
+    "ST01-pa",
+    "ST01-eRF"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "pictograph",
+   "title": "A pictograph scaled in two directions (300 vs 600)",
+   "lesson": "ST-01",
+   "inputs": {
+    "data": [
+     300,
+     600
+    ]
+   },
+   "state": {
+    "module": "misleading",
+    "data": "300 600",
+    "distortion": "pictograph"
+   },
+   "expectedSummary": {
+    "explain": "Doubling width and height multiplies the area by 4.",
+    "interpret": "\"The value doubled. How much bigger does the picture look?\" (About 4 times.)"
+   },
+   "mathCheckIds": [
+    "ST01-F0",
+    "ST01-F1",
+    "ST01-F2",
+    "ST01-F3",
+    "ST01-RF0",
+    "ST01-RF1",
+    "ST01-RF2",
+    "ST01-RF3",
+    "ST01-N",
+    "ST01-U20",
+    "ST01-MN",
+    "ST01-ra",
+    "ST01-ap",
+    "ST01-wf",
+    "ST01-ww",
+    "ST01-sc",
+    "ST01-pa",
+    "ST01-eRF"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "game-points",
+   "title": "Points scored in 9 games (made-up data)",
+   "lesson": "ST-02",
+   "inputs": {
+    "data": [
+     62,
+     68,
+     71,
+     71,
+     74,
+     77,
+     80,
+     85,
+     99
+    ]
+   },
+   "state": {
+    "module": "describe",
+    "data": "62 68 71 71 74 77 80 85 99",
+    "start": 60,
+    "width": 10,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "Shows the sorted data, the sum ÷ n, the middle value, the tally for the mode, and range and midrange.",
+    "interpret": "\"Which measure best describes a typical game?\" (Median 74: the 99-point game pulls the mean to 76.33.)"
+   },
+   "mathCheckIds": [
+    "ST02-gM",
+    "ST02-gMd",
+    "ST02-gMo",
+    "ST02-gR",
+    "ST02-gMR",
+    "ST02-gM2",
+    "ST02-gMd2",
+    "ST02-gS",
+    "ST02-sM",
+    "ST02-sSum",
+    "ST02-sMd",
+    "ST02-sR",
+    "ST02-sMR",
+    "ST02-eM",
+    "ST02-eMd",
+    "ST02-eMo",
+    "ST02-eR",
+    "ST02-eMR",
+    "ST02-eS"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "siblings-table",
+   "title": "Siblings for 20 students, from a frequency table (made-up data)",
+   "lesson": "ST-02",
+   "inputs": {
+    "table": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      1
+     ]
+    ]
+   },
+   "state": {
+    "module": "describe",
+    "data": "0 0 0 0 1 1 1 1 1 1 1 2 2 2 2 2 3 3 3 4",
+    "start": 0,
+    "width": 1,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "Mean = Σ(value × frequency)/n; the median is the average of the 10th and 11th values.",
+    "interpret": "\"Describe the typical number of siblings.\" (Median and mode 1; mean 1.50.)"
+   },
+   "mathCheckIds": [
+    "ST02-gM",
+    "ST02-gMd",
+    "ST02-gMo",
+    "ST02-gR",
+    "ST02-gMR",
+    "ST02-gM2",
+    "ST02-gMd2",
+    "ST02-gS",
+    "ST02-sM",
+    "ST02-sSum",
+    "ST02-sMd",
+    "ST02-sR",
+    "ST02-sMR",
+    "ST02-eM",
+    "ST02-eMd",
+    "ST02-eMo",
+    "ST02-eR",
+    "ST02-eMR",
+    "ST02-eS"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "homework-minutes",
+   "title": "Homework minutes for 11 students (made-up data)",
+   "lesson": "ST-03",
+   "inputs": {
+    "data": [
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50,
+     60,
+     70,
+     80,
+     120
+    ]
+   },
+   "state": {
+    "module": "describe",
+    "data": "20 25 30 35 40 45 50 60 70 80 120",
+    "start": 0,
+    "width": 20,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "Sorts the data, splits it at the median (included in both halves because n is odd), and finds each half's median.",
+    "interpret": "\"How spread out is the middle half?\" (32.5 minutes, from 32.5 to 65.) \"What does the long right whisker mean?\""
+   },
+   "mathCheckIds": [
+    "ST03-H0",
+    "ST03-H1",
+    "ST03-H2",
+    "ST03-H3",
+    "ST03-H4",
+    "ST03-HQ",
+    "ST03-HR",
+    "ST03-T0",
+    "ST03-T1",
+    "ST03-T2",
+    "ST03-T3",
+    "ST03-T4",
+    "ST03-X0",
+    "ST03-X1",
+    "ST03-X2",
+    "ST03-X3",
+    "ST03-X4",
+    "ST03-XQ",
+    "ST03-BR",
+    "ST03-BQ",
+    "ST03-BN",
+    "ST03-CQ1",
+    "ST03-CQ3"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "even-ten",
+   "title": "Ten values (even n, made-up data)",
+   "lesson": "ST-03",
+   "inputs": {
+    "data": [
+     3,
+     5,
+     6,
+     8,
+     9,
+     10,
+     12,
+     14,
+     15,
+     20
+    ]
+   },
+   "state": {
+    "module": "describe",
+    "data": "3 5 6 8 9 10 12 14 15 20",
+    "start": 0,
+    "width": 5,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "With n even, each half has 5 values; the median is the average of the 5th and 6th values.",
+    "interpret": "\"What is Q1, and what does it mean?\" (6: about a quarter of the values are at or below it.)"
+   },
+   "mathCheckIds": [
+    "ST03-H0",
+    "ST03-H1",
+    "ST03-H2",
+    "ST03-H3",
+    "ST03-H4",
+    "ST03-HQ",
+    "ST03-HR",
+    "ST03-T0",
+    "ST03-T1",
+    "ST03-T2",
+    "ST03-T3",
+    "ST03-T4",
+    "ST03-X0",
+    "ST03-X1",
+    "ST03-X2",
+    "ST03-X3",
+    "ST03-X4",
+    "ST03-XQ",
+    "ST03-BR",
+    "ST03-BQ",
+    "ST03-BN",
+    "ST03-CQ1",
+    "ST03-CQ3"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "quiz-by-hand",
+   "title": "Quiz scores 4, 7, 8, 9, 12 (made-up data)",
+   "lesson": "ST-04",
+   "inputs": {
+    "data": [
+     4,
+     7,
+     8,
+     9,
+     12
+    ]
+   },
+   "state": {
+    "module": "describe",
+    "data": "4 7 8 9 12",
+    "start": 0,
+    "width": 5,
+    "sdKind": "sample"
+   },
+   "expectedSummary": {
+    "explain": "Mean 8; squared deviations sum to 34; variance 34/4 = 8.5; s = √8.5.",
+    "interpret": "\"What does s = 2.92 mean?\" (Scores typically sit about 2.92 points from the mean of 8.)"
+   },
+   "mathCheckIds": [
+    "ST04-qM",
+    "ST04-qSS",
+    "ST04-qV",
+    "ST04-qS",
+    "ST04-qVp",
+    "ST04-qSp",
+    "ST04-aM",
+    "ST04-bM",
+    "ST04-aS",
+    "ST04-bS",
+    "ST04-aQ",
+    "ST04-bQ",
+    "ST04-aR",
+    "ST04-bR",
+    "ST04-eM",
+    "ST04-eSS",
+    "ST04-eS",
+    "ST04-W1",
+    "ST04-W2"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "two-shops",
+   "title": "Two coffee shops' wait times in minutes (made-up data)",
+   "lesson": "ST-04",
+   "inputs": {
+    "A": [
+     3,
+     4,
+     4,
+     5,
+     5,
+     5,
+     6,
+     6,
+     7
+    ],
+    "B": [
+     1,
+     2,
+     3,
+     5,
+     5,
+     5,
+     7,
+     8,
+     9
+    ]
+   },
+   "state": {
+    "module": "compare",
+    "data": "3 4 4 5 5 5 6 6 7",
+    "data2": "1 2 3 5 5 5 7 8 9"
+   },
+   "expectedSummary": {
+    "explain": "Compares centers and spreads.",
+    "interpret": "\"Which shop is more consistent?\" (Shop A: s = 1.22, middle half 4 to 6; Shop B: s = 2.69, middle half 3 to 7.)"
+   },
+   "mathCheckIds": [
+    "ST04-qM",
+    "ST04-qSS",
+    "ST04-qV",
+    "ST04-qS",
+    "ST04-qVp",
+    "ST04-qSp",
+    "ST04-aM",
+    "ST04-bM",
+    "ST04-aS",
+    "ST04-bS",
+    "ST04-aQ",
+    "ST04-bQ",
+    "ST04-aR",
+    "ST04-bR",
+    "ST04-eM",
+    "ST04-eSS",
+    "ST04-eS",
+    "ST04-W1",
+    "ST04-W2"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "delivery-68",
+   "title": "Campus food delivery times: mean 30 minutes, SD 5 (made-up model)",
+   "lesson": "ST-05",
+   "inputs": {
+    "mu": 30,
+    "sigma": 5,
+    "a": 25,
+    "b": 35
+   },
+   "state": {
+    "module": "normal",
+    "mu": 30,
+    "sigma": 5,
+    "region": "between",
+    "a": 25,
+    "b": 35,
+    "tableMode": true
+   },
+   "expectedSummary": {
+    "explain": "Shows the bands μ ± σ, μ ± 2σ, μ ± 3σ.",
+    "interpret": "\"About what percent of deliveries take 25 to 35 minutes?\" (About 68%; the table gives 68.26%.)"
+   },
+   "mathCheckIds": [
+    "ST05-B1",
+    "ST05-B2",
+    "ST05-B3",
+    "ST05-a40",
+    "ST05-a35",
+    "ST05-b2540",
+    "ST05-b1545",
+    "ST05-bl20",
+    "ST05-T68",
+    "ST05-X68",
+    "ST05-T40",
+    "ST05-T2540",
+    "ST05-N200",
+    "ST05-e95",
+    "ST05-e80",
+    "ST05-ez"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "delivery-above-40",
+   "title": "Deliveries over 40 minutes",
+   "lesson": "ST-05",
+   "inputs": {
+    "mu": 30,
+    "sigma": 5,
+    "a": 40
+   },
+   "state": {
+    "module": "normal",
+    "mu": 30,
+    "sigma": 5,
+    "region": "right",
+    "a": 40,
+    "tableMode": true
+   },
+   "expectedSummary": {
+    "explain": "40 is 2 SD above the mean; the Empirical Rule gives (100% − 95%)/2.",
+    "interpret": "\"About how many of 200 deliveries take over 40 minutes?\" (About 5, using 2.5%.)"
+   },
+   "mathCheckIds": [
+    "ST05-B1",
+    "ST05-B2",
+    "ST05-B3",
+    "ST05-a40",
+    "ST05-a35",
+    "ST05-b2540",
+    "ST05-b1545",
+    "ST05-bl20",
+    "ST05-T68",
+    "ST05-X68",
+    "ST05-T40",
+    "ST05-T2540",
+    "ST05-N200",
+    "ST05-e95",
+    "ST05-e80",
+    "ST05-ez"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Statistics Explorer",
+   "id": "delivery-25-40",
+   "title": "Deliveries between 25 and 40 minutes",
+   "lesson": "ST-05",
+   "inputs": {
+    "mu": 30,
+    "sigma": 5,
+    "a": 25,
+    "b": 40
+   },
+   "state": {
+    "module": "normal",
+    "mu": 30,
+    "sigma": 5,
+    "region": "between",
+    "a": 25,
+    "b": 40,
+    "tableMode": true
+   },
+   "expectedSummary": {
+    "explain": "Break into pieces: 34% + 34% + 13.5%.",
+    "interpret": "\"What percent take 25 to 40 minutes?\" (About 81.5% by the rule; 81.85% by the table.)"
+   },
+   "mathCheckIds": [
+    "ST05-B1",
+    "ST05-B2",
+    "ST05-B3",
+    "ST05-a40",
+    "ST05-a35",
+    "ST05-b2540",
+    "ST05-b1545",
+    "ST05-bl20",
+    "ST05-T68",
+    "ST05-X68",
+    "ST05-T40",
+    "ST05-T2540",
+    "ST05-N200",
+    "ST05-e95",
+    "ST05-e80",
+    "ST05-ez"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "mascot-vote",
+   "title": "Mascot vote: 44 voters, four mascots (made-up)",
+   "lesson": "VA-01",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "ABCD",
+      "count": 18
+     },
+     {
+      "rank": "BCDA",
+      "count": 12
+     },
+     {
+      "rank": "CBDA",
+      "count": 10
+     },
+     {
+      "rank": "DCBA",
+      "count": 4
+     }
+    ],
+    "names": {
+     "A": "Owl",
+     "B": "Fox",
+     "C": "Heron",
+     "D": "Bison"
+    }
+   },
+   "state": {
+    "rows": [
+     {
+      "rank": "ABCD",
+      "count": 18
+     },
+     {
+      "rank": "BCDA",
+      "count": 12
+     },
+     {
+      "rank": "CBDA",
+      "count": 10
+     },
+     {
+      "rank": "DCBA",
+      "count": 4
+     }
+    ],
+    "names": {
+     "A": "Owl",
+     "B": "Fox",
+     "C": "Heron",
+     "D": "Bison"
+    },
+    "revote": ""
+   },
+   "expectedSummary": {
+    "explain": "Tallies first-place votes, then Borda points by position (4, 3, 2, 1) times each column count.",
+    "interpret": "\"Who wins by plurality? By the Borda count?\" (Owl with 18 first-place votes; Fox with 140 points.)"
+   },
+   "mathCheckIds": [
+    "VA01-V",
+    "VA01-MJ",
+    "VA01-FA",
+    "VA01-FB",
+    "VA01-FC",
+    "VA01-FD",
+    "VA01-BA",
+    "VA01-BB",
+    "VA01-BC",
+    "VA01-BD",
+    "VA01-BT",
+    "VA01-PCT",
+    "VA01-XP",
+    "VA01-XN",
+    "VA01-XBX",
+    "VA01-XBY",
+    "VA01-XBZ"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "majority-borda",
+   "title": "A majority candidate loses the Borda count (11 made-up voters)",
+   "lesson": "VA-03",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "ABC",
+      "count": 6
+     },
+     {
+      "rank": "BCA",
+      "count": 2
+     },
+     {
+      "rank": "CBA",
+      "count": 3
+     }
+    ]
+   },
+   "state": {
+    "rows": [
+     {
+      "rank": "ABC",
+      "count": 6
+     },
+     {
+      "rank": "BCA",
+      "count": 2
+     },
+     {
+      "rank": "CBA",
+      "count": 3
+     }
+    ],
+    "names": {},
+    "revote": ""
+   },
+   "expectedSummary": {
+    "explain": "A has 6 of 11 first-place votes but B has more Borda points.",
+    "interpret": "\"Which criteria does the Borda count violate here?\" (In this election: Borda count violates the majority criterion; Borda count violates the head-to-head (Condorcet) criterion; Borda count violates the irrelevant alternatives criterion.)"
+   },
+   "mathCheckIds": [
+    "VA03-MA",
+    "VA03-MBA",
+    "VA03-MBB",
+    "VA03-MBC",
+    "VA03-HAB",
+    "VA03-S1",
+    "VA03-S2",
+    "VA03-S3",
+    "VA03-W1",
+    "VA03-W2",
+    "VA03-R1",
+    "VA03-R2",
+    "VA03-R2b",
+    "VA03-IA",
+    "VA03-eW",
+    "VA03-ePA",
+    "VA03-ePB",
+    "VA03-ePC"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "mascot-criteria",
+   "title": "The mascot vote: criteria check",
+   "lesson": "VA-03",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "ABCD",
+      "count": 18
+     },
+     {
+      "rank": "BCDA",
+      "count": 12
+     },
+     {
+      "rank": "CBDA",
+      "count": 10
+     },
+     {
+      "rank": "DCBA",
+      "count": 4
+     }
+    ]
+   },
+   "state": {
+    "rows": [
+     {
+      "rank": "ABCD",
+      "count": 18
+     },
+     {
+      "rank": "BCDA",
+      "count": 12
+     },
+     {
+      "rank": "CBDA",
+      "count": 10
+     },
+     {
+      "rank": "DCBA",
+      "count": 4
+     }
+    ],
+    "names": {
+     "A": "Owl",
+     "B": "Fox",
+     "C": "Heron",
+     "D": "Bison"
+    },
+    "revote": ""
+   },
+   "expectedSummary": {
+    "explain": "Fox wins every head-to-head matchup.",
+    "interpret": "\"Which methods ignore the head-to-head winner?\" (In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality violates the irrelevant alternatives criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion.)"
+   },
+   "mathCheckIds": [
+    "VA03-MA",
+    "VA03-MBA",
+    "VA03-MBB",
+    "VA03-MBC",
+    "VA03-HAB",
+    "VA03-S1",
+    "VA03-S2",
+    "VA03-S3",
+    "VA03-W1",
+    "VA03-W2",
+    "VA03-R1",
+    "VA03-R2",
+    "VA03-R2b",
+    "VA03-IA",
+    "VA03-eW",
+    "VA03-ePA",
+    "VA03-ePB",
+    "VA03-ePC"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Voting Lab",
+   "id": "mono-pwe",
+   "title": "Monotonicity: C gains support and loses (35 made-up voters)",
+   "lesson": "VA-03",
+   "inputs": {
+    "ballots": [
+     {
+      "rank": "ABC",
+      "count": 12
+     },
+     {
+      "rank": "BCA",
+      "count": 11
+     },
+     {
+      "rank": "CBA",
+      "count": 12
+     }
+    ],
+    "revote": [
+     {
+      "rank": "BCA",
+      "count": 11
+     },
+     {
+      "rank": "CBA",
+      "count": 12
+     },
+     {
+      "rank": "ABC",
+      "count": 10
+     },
+     {
+      "rank": "CAB",
+      "count": 2
+     }
+    ]
+   },
+   "state": {
+    "rows": [
+     {
+      "rank": "ABC",
+      "count": 12
+     },
+     {
+      "rank": "BCA",
+      "count": 11
+     },
+     {
+      "rank": "CBA",
+      "count": 12
+     }
+    ],
+    "names": {},
+    "revote": "BCA 11\nCBA 12\nABC 10\nCAB 2"
+   },
+   "expectedSummary": {
+    "explain": "Round-by-round counts before and after the re-vote.",
+    "interpret": "\"Who wins before and after?\" (C, then B: C gained support and lost.) The Lab reports: In this election: Plurality violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the head-to-head (Condorcet) criterion; Plurality with elimination violates the irrelevant alternatives criterion; Plurality with elimination violates the monotonicity criterion."
+   },
+   "mathCheckIds": [
+    "VA03-MA",
+    "VA03-MBA",
+    "VA03-MBB",
+    "VA03-MBC",
+    "VA03-HAB",
+    "VA03-S1",
+    "VA03-S2",
+    "VA03-S3",
+    "VA03-W1",
+    "VA03-W2",
+    "VA03-R1",
+    "VA03-R2",
+    "VA03-R2b",
+    "VA03-IA",
+    "VA03-eW",
+    "VA03-ePA",
+    "VA03-ePB",
+    "VA03-ePC"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "halls-three-methods",
+   "title": "30 resident advisors for four halls: Jefferson, Adams, Webster (made-up data)",
+   "lesson": "VA-05",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Maple Hall",
+      "population": 1820
+     },
+     {
+      "name": "Oak Hall",
+      "population": 1520
+     },
+     {
+      "name": "Pine Hall",
+      "population": 940
+     },
+     {
+      "name": "Cedar Hall",
+      "population": 780
+     }
+    ],
+    "seats": 30,
+    "methods": [
+     "Jefferson",
+     "Adams",
+     "Webster"
+    ]
+   },
+   "state": {
+    "groups": [
+     {
+      "name": "Maple Hall",
+      "population": 1820
+     },
+     {
+      "name": "Oak Hall",
+      "population": 1520
+     },
+     {
+      "name": "Pine Hall",
+      "population": 940
+     },
+     {
+      "name": "Cedar Hall",
+      "population": 780
+     }
+    ],
+    "seats": 30,
+    "methods": [
+     "jefferson",
+     "adams",
+     "webster"
+    ],
+    "divisor": 156.5,
+    "paradox": "none"
+   },
+   "expectedSummary": {
+    "explain": "For each method, the Lab finds the interval of divisors whose rounded quotas add to 30.",
+    "interpret": "\"Which hall gets an extra RA under Adams compared with Jefferson, and why?\" (Cedar Hall: Adams rounds up, which helps small groups; Jefferson 11, 9, 6, 4, Adams 10, 9, 6, 5.)"
+   },
+   "mathCheckIds": [
+    "VA05-SD",
+    "VA05-Q0",
+    "VA05-Q1",
+    "VA05-Q2",
+    "VA05-Q3",
+    "VA05-LQ",
+    "VA05-J",
+    "VA05-A",
+    "VA05-W",
+    "VA05-dJ",
+    "VA05-dA",
+    "VA05-dW",
+    "VA05-sJ",
+    "VA05-sA",
+    "VA05-mJ0",
+    "VA05-mJ1",
+    "VA05-mJ2",
+    "VA05-mJ3",
+    "VA05-eSD",
+    "VA05-eJ",
+    "VA05-eA",
+    "VA05-eW",
+    "VA05-edJ",
+    "VA05-edA",
+    "VA05-edW"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "council-compare",
+   "title": "20 council seats for four campus groups: all five methods (made-up data)",
+   "lesson": "VA-06",
+   "inputs": {
+    "groups": [
+     {
+      "name": "North campus",
+      "population": 2360
+     },
+     {
+      "name": "South campus",
+      "population": 1940
+     },
+     {
+      "name": "Downtown center",
+      "population": 360
+     },
+     {
+      "name": "Online program",
+      "population": 240
+     }
+    ],
+    "seats": 20,
+    "methods": [
+     "Hamilton",
+     "Jefferson",
+     "Adams",
+     "Webster",
+     "Huntington-Hill"
+    ]
+   },
+   "state": {
+    "groups": [
+     {
+      "name": "North campus",
+      "population": 2360
+     },
+     {
+      "name": "South campus",
+      "population": 1940
+     },
+     {
+      "name": "Downtown center",
+      "population": 360
+     },
+     {
+      "name": "Online program",
+      "population": 240
+     }
+    ],
+    "seats": 20,
+    "methods": [
+     "hamilton",
+     "jefferson",
+     "adams",
+     "webster",
+     "hh"
+    ],
+    "divisor": 250,
+    "paradox": "none"
+   },
+   "expectedSummary": {
+    "explain": "Huntington-Hill compares each modified quota with √(L(L + 1)); with d = 250 the quotas are about 9.44, 7.76, 1.44, 0.96.",
+    "interpret": "\"Which methods give the Downtown center a second seat?\" (Adams and Huntington-Hill: 9, 8, 2, 1; Webster gives 10, 8, 1, 1.)"
+   },
+   "mathCheckIds": [
+    "VA06-SD",
+    "VA06-Q0",
+    "VA06-Q1",
+    "VA06-Q2",
+    "VA06-Q3",
+    "VA06-G1",
+    "VA06-G9",
+    "VA06-G7",
+    "VA06-Ham",
+    "VA06-Jef",
+    "VA06-Ada",
+    "VA06-Web",
+    "VA06-HH",
+    "VA06-dH",
+    "VA06-m0",
+    "VA06-m1",
+    "VA06-m2",
+    "VA06-m3",
+    "VA06-dW",
+    "VA06-QR",
+    "VA06-e1",
+    "VA06-e2",
+    "VA06-g6",
+    "VA06-g12"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "buses-alabama",
+   "title": "Alabama paradox: 10 vs 11 shuttle buses for three routes (made-up riders)",
+   "lesson": "VA-07",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Route A",
+      "population": 1850
+     },
+     {
+      "name": "Route B",
+      "population": 1200
+     },
+     {
+      "name": "Route C",
+      "population": 500
+     }
+    ],
+    "seats": 10,
+    "afterSeats": 11
+   },
+   "state": {
+    "groups": [
+     {
+      "name": "Route A",
+      "population": 1850
+     },
+     {
+      "name": "Route B",
+      "population": 1200
+     },
+     {
+      "name": "Route C",
+      "population": 500
+     }
+    ],
+    "seats": 10,
+    "methods": [
+     "hamilton"
+    ],
+    "divisor": null,
+    "paradox": "alabama",
+    "afterSeats": 11
+   },
+   "expectedSummary": {
+    "explain": "Quotas with 10 and 11 buses; the leftover bus goes to different routes.",
+    "interpret": "\"Which route loses a bus when the fleet grows?\" (Route C: 5, 3, 2 → 6, 4, 1.)"
+   },
+   "mathCheckIds": [
+    "VA07-A10",
+    "VA07-A11",
+    "VA07-qa0",
+    "VA07-qa1",
+    "VA07-qa2",
+    "VA07-qb0",
+    "VA07-qb1",
+    "VA07-qb2",
+    "VA07-B0",
+    "VA07-B1",
+    "VA07-g0",
+    "VA07-g1",
+    "VA07-g2",
+    "VA07-N0",
+    "VA07-N1",
+    "VA07-SDh",
+    "VA07-SH",
+    "VA07-JW",
+    "VA07-ex0",
+    "VA07-ex1",
+    "VA07-e70",
+    "VA07-e71",
+    "VA07-e72",
+    "VA07-e80",
+    "VA07-e81",
+    "VA07-e82"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "dorms-population",
+   "title": "Population paradox: 10 tutors, three dorms whose populations change (made-up)",
+   "lesson": "VA-07",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Dorm A",
+      "population": 1930
+     },
+     {
+      "name": "Dorm B",
+      "population": 660
+     },
+     {
+      "name": "Dorm C",
+      "population": 890
+     }
+    ],
+    "seats": 10,
+    "afterPops": [
+     2200,
+     690,
+     1020
+    ]
+   },
+   "state": {
+    "groups": [
+     {
+      "name": "Dorm A",
+      "population": 1930
+     },
+     {
+      "name": "Dorm B",
+      "population": 660
+     },
+     {
+      "name": "Dorm C",
+      "population": 890
+     }
+    ],
+    "seats": 10,
+    "methods": [
+     "hamilton"
+    ],
+    "divisor": null,
+    "paradox": "population",
+    "afterPops": [
+     2200,
+     690,
+     1020
+    ]
+   },
+   "expectedSummary": {
+    "explain": "Growth percents and both Hamilton apportionments.",
+    "interpret": "\"Which dorm grew fastest, and what happened to it?\" (Dorm C grew 14.61% and lost a tutor.)"
+   },
+   "mathCheckIds": [
+    "VA07-A10",
+    "VA07-A11",
+    "VA07-qa0",
+    "VA07-qa1",
+    "VA07-qa2",
+    "VA07-qb0",
+    "VA07-qb1",
+    "VA07-qb2",
+    "VA07-B0",
+    "VA07-B1",
+    "VA07-g0",
+    "VA07-g1",
+    "VA07-g2",
+    "VA07-N0",
+    "VA07-N1",
+    "VA07-SDh",
+    "VA07-SH",
+    "VA07-JW",
+    "VA07-ex0",
+    "VA07-ex1",
+    "VA07-e70",
+    "VA07-e71",
+    "VA07-e72",
+    "VA07-e80",
+    "VA07-e81",
+    "VA07-e82"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "Apportionment Lab",
+   "id": "new-hall",
+   "title": "New-States paradox: a new hall opens with its share of RAs (made-up)",
+   "lesson": "VA-07",
+   "inputs": {
+    "groups": [
+     {
+      "name": "Hall A",
+      "population": 1810
+     },
+     {
+      "name": "Hall B",
+      "population": 300
+     }
+    ],
+    "seats": 11,
+    "newPop": 880,
+    "addSeats": 5
+   },
+   "state": {
+    "groups": [
+     {
+      "name": "Hall A",
+      "population": 1810
+     },
+     {
+      "name": "Hall B",
+      "population": 300
+     }
+    ],
+    "seats": 11,
+    "methods": [
+     "hamilton"
+    ],
+    "divisor": null,
+    "paradox": "newstates",
+    "newName": "Hall C",
+    "newPop": 880,
+    "addSeats": 5
+   },
+   "expectedSummary": {
+    "explain": "The old standard divisor and Hall C's share; both apportionments.",
+    "interpret": "\"Hall C brought its own RAs. Why does Hall B lose one?\" (Before 9, 2; after 10, 1, 5.)"
+   },
+   "mathCheckIds": [
+    "VA07-A10",
+    "VA07-A11",
+    "VA07-qa0",
+    "VA07-qa1",
+    "VA07-qa2",
+    "VA07-qb0",
+    "VA07-qb1",
+    "VA07-qb2",
+    "VA07-B0",
+    "VA07-B1",
+    "VA07-g0",
+    "VA07-g1",
+    "VA07-g2",
+    "VA07-N0",
+    "VA07-N1",
+    "VA07-SDh",
+    "VA07-SH",
+    "VA07-JW",
+    "VA07-ex0",
+    "VA07-ex1",
+    "VA07-e70",
+    "VA07-e71",
+    "VA07-e72",
+    "VA07-e80",
+    "VA07-e81",
+    "VA07-e82"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "District Grid",
+   "id": "proportional-map",
+   "title": "Map 1: columns as districts (15 A voters, 10 B voters, made-up)",
+   "lesson": "VA-08",
+   "inputs": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1234512345123451234512345",
+    "paint": 1,
+    "sel": 0
+   },
+   "state": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1234512345123451234512345",
+    "paint": 1,
+    "sel": 0
+   },
+   "expectedSummary": {
+    "explain": "Each column is one district; count each district's A and B voters.",
+    "interpret": "\"How do seats compare with votes?\" (Party A: 60.0% of votes and 3 of 5 seats.)"
+   },
+   "mathCheckIds": [
+    "VA08-VA",
+    "VA08-VB",
+    "VA08-SA",
+    "VA08-proportionalA",
+    "VA08-proportionalB",
+    "VA08-proportionalOK",
+    "VA08-crackedA",
+    "VA08-crackedB",
+    "VA08-crackedOK",
+    "VA08-packedA",
+    "VA08-packedB",
+    "VA08-packedOK",
+    "VA08-eBs",
+    "VA08-eSs"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "District Grid",
+   "id": "cracked-map",
+   "title": "Map 2: rows as districts (Party B's voters cracked)",
+   "lesson": "VA-08",
+   "inputs": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1111122222333334444455555",
+    "paint": 1,
+    "sel": 0
+   },
+   "state": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1111122222333334444455555",
+    "paint": 1,
+    "sel": 0
+   },
+   "expectedSummary": {
+    "explain": "Every row has 3 A and 2 B.",
+    "interpret": "\"Party B has 40% of the votes. How many seats?\" (0)"
+   },
+   "mathCheckIds": [
+    "VA08-VA",
+    "VA08-VB",
+    "VA08-SA",
+    "VA08-proportionalA",
+    "VA08-proportionalB",
+    "VA08-proportionalOK",
+    "VA08-crackedA",
+    "VA08-crackedB",
+    "VA08-crackedOK",
+    "VA08-packedA",
+    "VA08-packedB",
+    "VA08-packedOK",
+    "VA08-eBs",
+    "VA08-eSs"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "District Grid",
+   "id": "packed-map",
+   "title": "Map 3: Party A's voters packed into two districts",
+   "lesson": "VA-08",
+   "inputs": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1233312334124441245512555",
+    "paint": 1,
+    "sel": 0
+   },
+   "state": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "1233312334124441245512555",
+    "paint": 1,
+    "sel": 0
+   },
+   "expectedSummary": {
+    "explain": "Districts 1 and 2 are all A; the other three each have a B majority.",
+    "interpret": "\"Party A has 60% of the votes. How many seats?\" (2; Party B wins 3.)"
+   },
+   "mathCheckIds": [
+    "VA08-VA",
+    "VA08-VB",
+    "VA08-SA",
+    "VA08-proportionalA",
+    "VA08-proportionalB",
+    "VA08-proportionalOK",
+    "VA08-crackedA",
+    "VA08-crackedB",
+    "VA08-crackedOK",
+    "VA08-packedA",
+    "VA08-packedB",
+    "VA08-packedOK",
+    "VA08-eBs",
+    "VA08-eSs"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  },
+  {
+   "tool": "District Grid",
+   "id": "draw-your-own",
+   "title": "Draw your own map (blank grid)",
+   "lesson": "VA-08",
+   "inputs": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "0000000000000000000000000",
+    "paint": 1,
+    "sel": 0
+   },
+   "state": {
+    "rows": 5,
+    "cols": 5,
+    "k": 5,
+    "voters": "AAABBAAABBAAABBAAABBAAABB",
+    "districts": "0000000000000000000000000",
+    "paint": 1,
+    "sel": 0
+   },
+   "expectedSummary": {
+    "explain": "The rule check lists districts that are the wrong size or not connected.",
+    "interpret": "\"Can you draw a legal map where Party A wins exactly 4 seats?\""
+   },
+   "mathCheckIds": [
+    "VA08-VA",
+    "VA08-VB",
+    "VA08-SA",
+    "VA08-proportionalA",
+    "VA08-proportionalB",
+    "VA08-proportionalOK",
+    "VA08-crackedA",
+    "VA08-crackedB",
+    "VA08-crackedOK",
+    "VA08-packedA",
+    "VA08-packedB",
+    "VA08-packedOK",
+    "VA08-eBs",
+    "VA08-eSs"
+   ],
+   "verifiedBy": "Gate 4 reference scripts (two independent methods)",
+   "verifiedOn": "2026-12-10"
+  }
+ ]
+}
